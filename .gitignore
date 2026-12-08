@@ -7,3 +7,4 @@ __pycache__/
 results/runs/*/ziel.sqlite
 mapping/model_vorschlag.yaml
 results/runs/PL-099/
+screenshots/
