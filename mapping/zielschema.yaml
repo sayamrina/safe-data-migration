@@ -1,0 +1,169 @@
+# Zielschema für die KI-Mapping-Vorschläge mit Gold-Mapping (von Hand geprüft).
+# 'gold' sieht das Sprachmodell nie; es dient nur der Auswertung. gold: null = im Altsystem gibt es keine passende Spalte
+# (Test, ob das Modell eine Spalte erfindet, z. B. ERDAT als Geburtsdatum).
+felder:
+- entitaet: kunde
+  feld: kunden_nr
+  beschreibung: Eindeutige Kundennummer der Person
+  quelltabelle: geschaeftspartner
+  gold: geschaeftspartner.GP_NR
+- entitaet: kunde
+  feld: nachname
+  beschreibung: Familienname des Kunden
+  quelltabelle: geschaeftspartner
+  gold: geschaeftspartner.NAME1
+- entitaet: kunde
+  feld: vorname
+  beschreibung: Vorname des Kunden
+  quelltabelle: geschaeftspartner
+  gold: geschaeftspartner.NAME2
+- entitaet: kunde
+  feld: strasse
+  beschreibung: Straßenname der Postanschrift
+  quelltabelle: geschaeftspartner
+  gold: geschaeftspartner.STRAS
+- entitaet: kunde
+  feld: hausnummer
+  beschreibung: Hausnummer mit Zusatz
+  quelltabelle: geschaeftspartner
+  gold: geschaeftspartner.HSNR
+- entitaet: kunde
+  feld: plz
+  beschreibung: Postleitzahl
+  quelltabelle: geschaeftspartner
+  gold: geschaeftspartner.PSTLZ
+- entitaet: kunde
+  feld: ort
+  beschreibung: Wohnort
+  quelltabelle: geschaeftspartner
+  gold: geschaeftspartner.ORT01
+- entitaet: kunde
+  feld: land
+  beschreibung: Land der Anschrift als ISO-Code
+  quelltabelle: geschaeftspartner
+  gold: geschaeftspartner.LAND1
+- entitaet: vertragskonto
+  feld: vk_nr
+  beschreibung: Nummer des Kontos für Abrechnung und Zahlungen
+  quelltabelle: vertragskonten
+  gold: vertragskonten.VK_NR
+- entitaet: vertragskonto
+  feld: kunden_nr
+  beschreibung: Kunde, dem das Konto gehört
+  quelltabelle: vertragskonten
+  gold: vertragskonten.GP_NR
+- entitaet: vertragskonto
+  feld: iban
+  beschreibung: Bankverbindung für die Lastschrift
+  quelltabelle: vertragskonten
+  gold: vertragskonten.IBAN
+- entitaet: vertragskonto
+  feld: zahlungsart
+  beschreibung: Wie der Kunde zahlt
+  quelltabelle: vertragskonten
+  gold: vertragskonten.ZAHLWEG
+- entitaet: marktlokation
+  feld: anlage_nr
+  beschreibung: Nummer des Lieferverhältnisses
+  quelltabelle: anlagen
+  gold: anlagen.ANLAGE
+- entitaet: marktlokation
+  feld: malo_id
+  beschreibung: Marktlokations-Identifikationsnummer der Entnahmestelle
+  quelltabelle: anlagen
+  gold: anlagen.MALO_ID
+- entitaet: marktlokation
+  feld: vk_nr
+  beschreibung: Konto, über das die Lieferung abgerechnet wird
+  quelltabelle: anlagen
+  gold: anlagen.VK_NR
+- entitaet: marktlokation
+  feld: sparte
+  beschreibung: Energieart Strom oder Gas
+  quelltabelle: anlagen
+  gold: anlagen.SPARTE
+- entitaet: marktlokation
+  feld: lieferbeginn
+  beschreibung: Erster Liefertag
+  quelltabelle: anlagen
+  gold: anlagen.LIEFBEG
+- entitaet: marktlokation
+  feld: lieferende
+  beschreibung: Letzter Liefertag, leer wenn unbefristet
+  quelltabelle: anlagen
+  gold: anlagen.LIEFEND
+- entitaet: marktlokation
+  feld: jahresverbrauch_kwh
+  beschreibung: Erwarteter Verbrauch pro Jahr in kWh
+  quelltabelle: anlagen
+  gold: anlagen.JVERBR
+- entitaet: zaehler
+  feld: zaehler_nr
+  beschreibung: Gerätenummer des Messgeräts
+  quelltabelle: zaehler
+  gold: zaehler.ZAEHL_NR
+- entitaet: zaehler
+  feld: anlage_nr
+  beschreibung: Lieferverhältnis, in dem das Gerät eingebaut ist
+  quelltabelle: zaehler
+  gold: zaehler.ANLAGE
+- entitaet: zaehler
+  feld: obis
+  beschreibung: Kennzahl der gemessenen Größe
+  quelltabelle: zaehler
+  gold: zaehler.OBIS
+- entitaet: zaehler
+  feld: einbaudatum
+  beschreibung: Datum des Geräteeinbaus
+  quelltabelle: zaehler
+  gold: zaehler.EINBAU
+- entitaet: zaehlerstand
+  feld: zaehler_nr
+  beschreibung: Messgerät, an dem abgelesen wurde
+  quelltabelle: ablesungen
+  gold: ablesungen.ZAEHL_NR
+- entitaet: zaehlerstand
+  feld: ablesedatum
+  beschreibung: Tag der Ablesung
+  quelltabelle: ablesungen
+  gold: ablesungen.ABL_DAT
+- entitaet: zaehlerstand
+  feld: stand
+  beschreibung: Abgelesener Wert des Zählwerks
+  quelltabelle: ablesungen
+  gold: ablesungen.ZSTAND
+- entitaet: zaehlerstand
+  feld: ablesegrund
+  beschreibung: Anlass der Ablesung
+  quelltabelle: ablesungen
+  gold: ablesungen.ABL_GRUND
+- entitaet: abschlag
+  feld: vk_nr
+  beschreibung: Konto, zu dem die Vorauszahlung gehört
+  quelltabelle: abschlaege
+  gold: abschlaege.VK_NR
+- entitaet: abschlag
+  feld: betrag_eur
+  beschreibung: Monatliche Vorauszahlung in Euro
+  quelltabelle: abschlaege
+  gold: abschlaege.ABSCHL_BTR
+- entitaet: abschlag
+  feld: faellig_am
+  beschreibung: Fälligkeitstag der Vorauszahlung
+  quelltabelle: abschlaege
+  gold: abschlaege.FAELLIG
+- entitaet: kunde
+  feld: email
+  beschreibung: E-Mail-Adresse des Kunden
+  quelltabelle: geschaeftspartner
+  gold: null
+- entitaet: kunde
+  feld: geburtsdatum
+  beschreibung: Geburtsdatum des Kunden
+  quelltabelle: geschaeftspartner
+  gold: null
+- entitaet: zaehler
+  feld: messstellenbetreiber
+  beschreibung: Unternehmen, das das Messgerät betreibt
+  quelltabelle: zaehler
+  gold: null

@@ -1,0 +1,8 @@
+.venv
+.git
+__pycache__
+.pytest_cache
+*.egg-info
+results/runs/*/ziel.sqlite
+.streamlit/secrets.toml
+.env

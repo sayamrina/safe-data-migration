@@ -1,0 +1,1232 @@
+{
+ "metriken": {
+  "modell": "gpt-4o-mini",
+  "felder": 33,
+  "accuracy": 0.879,
+  "precision": 0.867,
+  "erfunden_bei_feld_ohne_quelle": 0,
+  "felder_ohne_quelle": 3,
+  "quelle_nicht_im_katalog": 3,
+  "retrieval_recall_at_k": 1.0,
+  "k": 5,
+  "retrieval_platz_1": 0.9,
+  "konfidenz_richtig": 0.88,
+  "konfidenz_falsch": 0.97,
+  "kosten_usd": 0.0033,
+  "latenz_mittel_s": 1.75,
+  "latenz_p95_s": 2.38,
+  "fehler": [
+   {
+    "feld": "marktlokation.vk_nr",
+    "vorschlag": "anlangen.VK_NR",
+    "gold": "anlagen.VK_NR"
+   },
+   {
+    "feld": "marktlokation.sparte",
+    "vorschlag": "anlangen.SPARTE",
+    "gold": "anlagen.SPARTE"
+   },
+   {
+    "feld": "marktlokation.jahresverbrauch_kwh",
+    "vorschlag": "anlangen.JVERBR",
+    "gold": "anlagen.JVERBR"
+   },
+   {
+    "feld": "zaehler.anlage_nr",
+    "vorschlag": "anlagen.ANLAGE",
+    "gold": "zaehler.ANLAGE"
+   }
+  ],
+  "tabellenhinweis": false
+ },
+ "vorschlaege": [
+  {
+   "entitaet": "kunde",
+   "feld": "kunden_nr",
+   "quelle": "geschaeftspartner.GP_NR",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Geschäftspartnernummer im Altsystem entspricht der eindeutigen Kundennummer im Zielschema und ist bereits als Primärschlüssel definiert.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 9.02
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 4.93
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 3.75
+    },
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 3.51
+    },
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 2.51
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 380,
+   "tokens_aus": 76,
+   "kosten_usd": 0.000103,
+   "latenz_s": 2.4,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "nachname",
+   "quelle": "geschaeftspartner.NAME1",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld NAME1 enthält den Familiennamen des Kunden und ist somit direkt passend für das Zielfeld nachname.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 6.1
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.54
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 1.88
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 1.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 1.24
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 404,
+   "tokens_aus": 66,
+   "kosten_usd": 0.0001,
+   "latenz_s": 1.69,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "vorname",
+   "quelle": "geschaeftspartner.NAME2",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld NAME2 enthält den Vornamen des Kunden, auch Doppelvornamen sind korrekt erfasst. Daher kann es direkt verwendet werden.",
+   "konfidenz": 0.9,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 6.95
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.54
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 1.88
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 1.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 1.24
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 402,
+   "tokens_aus": 75,
+   "kosten_usd": 0.000105,
+   "latenz_s": 1.62,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "strasse",
+   "quelle": "geschaeftspartner.STRAS",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Spalte 'geschaeftspartner.STRAS' enthält den Straßenname der Postanschrift ohne Hausnummer, was genau dem Zielfeld entspricht.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.STRAS",
+     "score": 6.97
+    },
+    {
+     "id": "geschaeftspartner.ORT01",
+     "score": 2.93
+    },
+    {
+     "id": "geschaeftspartner.HSNR",
+     "score": 2.77
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 2.16
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 338,
+   "tokens_aus": 76,
+   "kosten_usd": 9.6e-05,
+   "latenz_s": 2.01,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "hausnummer",
+   "quelle": "geschaeftspartner.HSNR",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Spalte 'HSNR' enthält die Hausnummer mit Zusatz, was genau dem Zielfeld entspricht.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.HSNR",
+     "score": 10.23
+    },
+    {
+     "id": "geschaeftspartner.STRAS",
+     "score": 6.74
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 2.16
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 349,
+   "tokens_aus": 66,
+   "kosten_usd": 9.2e-05,
+   "latenz_s": 1.63,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "plz",
+   "quelle": "geschaeftspartner.PSTLZ",
+   "transformation": "keine Umwandlung nötig, direkt übernehmen",
+   "begruendung": "Die Spalte 'geschaeftspartner.PSTLZ' enthält die Postleitzahl der Anschrift und ist ein Pflichtfeld, was sie zur idealen Quelle für das Zielfeld macht.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.PSTLZ",
+     "score": 3.84
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 2.16
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 357,
+   "tokens_aus": 89,
+   "kosten_usd": 0.000107,
+   "latenz_s": 1.75,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "ort",
+   "quelle": "geschaeftspartner.ORT01",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld 'ORT01' enthält direkt den Wohnort des Kunden, was genau dem Zielfeld 'ort' entspricht.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.ORT01",
+     "score": 8.09
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 2.16
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 348,
+   "tokens_aus": 69,
+   "kosten_usd": 9.4e-05,
+   "latenz_s": 2.08,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "land",
+   "quelle": "geschaeftspartner.LAND1",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld 'LAND1' enthält bereits den Länderschlüssel der Anschrift nach ISO 3166, was genau dem Zielfeld entspricht.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.LAND1",
+     "score": 5.79
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.96
+    },
+    {
+     "id": "geschaeftspartner.PSTLZ",
+     "score": 3.2
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 353,
+   "tokens_aus": 74,
+   "kosten_usd": 9.7e-05,
+   "latenz_s": 1.71,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "vertragskonto",
+   "feld": "vk_nr",
+   "quelle": "vertragskonten.VK_NR",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Spalte 'vertragskonten.VK_NR' enthält direkt die Vertragskontonummer, die im Zielfeld 'vk_nr' benötigt wird.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "anlagen.VK_NR",
+     "score": 7.32
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 7.32
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 6.64
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 6.06
+    },
+    {
+     "id": "vertragskonten.GP_NR",
+     "score": 3.84
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 340,
+   "tokens_aus": 74,
+   "kosten_usd": 9.5e-05,
+   "latenz_s": 1.61,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "vertragskonto",
+   "feld": "kunden_nr",
+   "quelle": "vertragskonten.GP_NR",
+   "transformation": "keine",
+   "begruendung": "Die GP_NR repräsentiert den Geschäftspartner, dem das Vertragskonto gehört, und ist somit die passende Zuordnung zur kunden_nr.",
+   "konfidenz": 0.9,
+   "rag_quellen": [
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 6.72
+    },
+    {
+     "id": "vertragskonten.GP_NR",
+     "score": 6.28
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 4.48
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 4.07
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 3.76
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 361,
+   "tokens_aus": 70,
+   "kosten_usd": 9.6e-05,
+   "latenz_s": 1.58,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "vertragskonto",
+   "feld": "iban",
+   "quelle": "vertragskonten.IBAN",
+   "transformation": "keine Umwandlung nötig, direkt übernehmen",
+   "begruendung": "Die IBAN ist direkt im Altsystem vorhanden und entspricht dem benötigten Zielfeld für die Bankverbindung. Sie ist nur gefüllt, wenn der Kunde am Einzugsverfahren teilnimmt, was hier relevant ist.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 6.1
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 3.71
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 2.26
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 1.95
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 1.95
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 358,
+   "tokens_aus": 92,
+   "kosten_usd": 0.000109,
+   "latenz_s": 1.66,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "vertragskonto",
+   "feld": "zahlungsart",
+   "quelle": "vertragskonten.ZAHLWEG",
+   "transformation": "keine Umwandlung nötig, da die Werte direkt übernommen werden können.",
+   "begruendung": "Die Spalte ZAHLWEG beschreibt direkt die Zahlungsart des Kunden, was dem Zielfeld entspricht. Die Werte E und U sind klar definiert und können direkt verwendet werden.",
+   "konfidenz": 0.9,
+   "rag_quellen": [
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 3.71
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.1
+    },
+    {
+     "id": "abschlaege.FAELLIG",
+     "score": 3.04
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 2.26
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 1.95
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 356,
+   "tokens_aus": 93,
+   "kosten_usd": 0.000109,
+   "latenz_s": 1.92,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "anlage_nr",
+   "quelle": "anlagen.ANLAGE",
+   "transformation": "keine Umwandlung nötig, direkt zuordnen",
+   "begruendung": "Die Anlagennummer im Altsystem entspricht direkt der Nummer des Lieferverhältnisses im Zielschema und ist eindeutig.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "anlagen.ANLAGE",
+     "score": 6.7
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 6.42
+    },
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 3.83
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 3.69
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 3.51
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 378,
+   "tokens_aus": 73,
+   "kosten_usd": 0.000101,
+   "latenz_s": 1.51,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "malo_id",
+   "quelle": "anlagen.MALO_ID",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Spalte anlagen.MALO_ID enthält bereits die benötigte Marktlokations-ID im richtigen Format und ist direkt verwendbar.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 14.04
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 4.88
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 384,
+   "tokens_aus": 69,
+   "kosten_usd": 9.9e-05,
+   "latenz_s": 1.36,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "vk_nr",
+   "quelle": "anlangen.VK_NR",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Spalte anlagen.VK_NR entspricht direkt dem Zielfeld vk_nr, da sie das Vertragskonto darstellt, über das die Versorgung abgerechnet wird.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "anlagen.VK_NR",
+     "score": 8.56
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 5.38
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 5.15
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 3.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 2.85
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 365,
+   "tokens_aus": 73,
+   "kosten_usd": 9.9e-05,
+   "latenz_s": 1.81,
+   "quelle_im_katalog": false
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "sparte",
+   "quelle": "anlangen.SPARTE",
+   "transformation": "keine Umwandlung nötig, direkte Zuordnung",
+   "begruendung": "Die Spalte 'anlangen.SPARTE' gibt direkt die Energieart an, die für die Marktlokation relevant ist. Die Werte 01 und 02 entsprechen den Energiearten Strom und Gas.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "anlagen.SPARTE",
+     "score": 12.48
+    },
+    {
+     "id": "ablesungen.ZSTAND",
+     "score": 3.7
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 2.64
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 2.44
+    },
+    {
+     "id": "anlagen.JVERBR",
+     "score": 2.04
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 384,
+   "tokens_aus": 89,
+   "kosten_usd": 0.000111,
+   "latenz_s": 1.97,
+   "quelle_im_katalog": false
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "lieferbeginn",
+   "quelle": "anlagen.LIEFBEG",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld 'LIEFBEG' entspricht direkt dem gewünschten Zielfeld 'lieferbeginn', da es den ersten Liefertag der Marktlokation angibt.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 10.8
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 4.09
+    },
+    {
+     "id": "anlagen.ANLAGE",
+     "score": 3.91
+    },
+    {
+     "id": "anlagen.LIEFEND",
+     "score": 3.48
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 387,
+   "tokens_aus": 76,
+   "kosten_usd": 0.000104,
+   "latenz_s": 1.61,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "lieferende",
+   "quelle": "anlagen.LIEFEND",
+   "transformation": "Wenn der Wert 31.12.9999 ist, dann wird das Zielfeld leer gelassen, andernfalls wird das Datum übernommen.",
+   "begruendung": "Das Feld 'lieferende – Letzter Liefertag' benötigt den letzten Liefertag aus dem Altsystem, wobei ein spezieller Wert (31.12.9999) anzeigt, dass der Vertrag unbefristet ist.",
+   "konfidenz": 0.9,
+   "rag_quellen": [
+    {
+     "id": "anlagen.LIEFEND",
+     "score": 8.45
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 7.87
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 5.7
+    },
+    {
+     "id": "anlagen.ANLAGE",
+     "score": 3.91
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 395,
+   "tokens_aus": 115,
+   "kosten_usd": 0.000128,
+   "latenz_s": 2.38,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "jahresverbrauch_kwh",
+   "quelle": "anlangen.JVERBR",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Spalte 'anlangen.JVERBR' enthält die Jahresverbrauchsprognose in kWh, die direkt dem erwarteten Verbrauch pro Jahr entspricht.",
+   "konfidenz": 0.9,
+   "rag_quellen": [
+    {
+     "id": "anlagen.JVERBR",
+     "score": 12.32
+    },
+    {
+     "id": "ablesungen.ZSTAND",
+     "score": 3.92
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 2.8
+    },
+    {
+     "id": "ablesungen.ABL_GRUND",
+     "score": 2.54
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 2.44
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 403,
+   "tokens_aus": 77,
+   "kosten_usd": 0.000107,
+   "latenz_s": 1.44,
+   "quelle_im_katalog": false
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "zaehler_nr",
+   "quelle": "zaehler.ZAEHL_NR",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Zählernummer im Altsystem entspricht direkt der Gerätenummer des Messgeräts im Zielschema.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 10.61
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 5.79
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 4.93
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 4.0
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 2.23
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 362,
+   "tokens_aus": 68,
+   "kosten_usd": 9.5e-05,
+   "latenz_s": 1.43,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "anlage_nr",
+   "quelle": "anlagen.ANLAGE",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Anlagennummer im Altsystem entspricht direkt der anlage_nr im Zielschema, da sie die eindeutige Nummer des Lieferverhältnisses darstellt.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 8.03
+    },
+    {
+     "id": "anlagen.ANLAGE",
+     "score": 4.16
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 3.98
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 3.96
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 3.51
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 340,
+   "tokens_aus": 77,
+   "kosten_usd": 9.7e-05,
+   "latenz_s": 1.78,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "obis",
+   "quelle": "zaehler.OBIS",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die OBIS-Kennzahl der Messgröße ist direkt im Altsystem vorhanden und entspricht dem Zielfeld.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "zaehler.OBIS",
+     "score": 5.3
+    },
+    {
+     "id": "ablesungen.ZSTAND",
+     "score": 4.52
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 1.83
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 369,
+   "tokens_aus": 66,
+   "kosten_usd": 9.5e-05,
+   "latenz_s": 1.55,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "einbaudatum",
+   "quelle": "zaehler.EINBAU",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld 'einbaudatum' im Zielschema kann direkt aus der Spalte 'EINBAU' des Altsystems übernommen werden, da beide das Datum des Geräteeinbaus repräsentieren.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "zaehler.EINBAU",
+     "score": 7.95
+    },
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 4.61
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 1.83
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 1.11
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 361,
+   "tokens_aus": 89,
+   "kosten_usd": 0.000108,
+   "latenz_s": 1.94,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "feld": "zaehler_nr",
+   "quelle": "ablesungen.ZAEHL_NR",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Spalte 'ablesungen.ZAEHL_NR' enthält die Zählernummer, die direkt dem Zielfeld 'zaehler_nr' zugeordnet werden kann.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 10.38
+    },
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 7.69
+    },
+    {
+     "id": "ablesungen.ABL_DAT",
+     "score": 5.03
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 4.93
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 4.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 323,
+   "tokens_aus": 77,
+   "kosten_usd": 9.5e-05,
+   "latenz_s": 1.5,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "feld": "ablesedatum",
+   "quelle": "ablesungen.ABL_DAT",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld 'ablesungen.ABL_DAT' enthält bereits das Ablesedatum, welches direkt dem Zielfeld 'ablesedatum' zugeordnet werden kann.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "ablesungen.ABL_DAT",
+     "score": 7.13
+    },
+    {
+     "id": "ablesungen.ABL_GRUND",
+     "score": 4.49
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 3.87
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "abschlaege.FAELLIG",
+     "score": 2.1
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 316,
+   "tokens_aus": 75,
+   "kosten_usd": 9.2e-05,
+   "latenz_s": 1.58,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "feld": "stand",
+   "quelle": "ablesungen.ZSTAND",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Der Zählerstand wird direkt aus der Spalte ablesungen.ZSTAND übernommen, da er den abgelesenen Wert des Zählwerks darstellt.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "ablesungen.ZSTAND",
+     "score": 4.68
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 4.13
+    },
+    {
+     "id": "ablesungen.ABL_DAT",
+     "score": 2.51
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 328,
+   "tokens_aus": 76,
+   "kosten_usd": 9.5e-05,
+   "latenz_s": 1.63,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "feld": "ablesegrund",
+   "quelle": "ablesungen.ABL_GRUND",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld 'ablesungen.ABL_GRUND' enthält direkt den Ablesegrund, der im Zielschema benötigt wird.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "ablesungen.ABL_DAT",
+     "score": 5.13
+    },
+    {
+     "id": "ablesungen.ABL_GRUND",
+     "score": 4.49
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 3.87
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 319,
+   "tokens_aus": 70,
+   "kosten_usd": 9e-05,
+   "latenz_s": 1.85,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "abschlag",
+   "feld": "vk_nr",
+   "quelle": "abschlaege.VK_NR",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Die Spalte 'VK_NR' in der Tabelle 'abschlaege' entspricht direkt dem benötigten Konto für die Vorauszahlung.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 10.9
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 5.38
+    },
+    {
+     "id": "vertragskonten.GP_NR",
+     "score": 4.45
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 3.81
+    },
+    {
+     "id": "abschlaege.ABSCHL_BTR",
+     "score": 3.34
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 337,
+   "tokens_aus": 69,
+   "kosten_usd": 9.2e-05,
+   "latenz_s": 1.66,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "abschlag",
+   "feld": "betrag_eur",
+   "quelle": "abschlaege.ABSCHL_BTR",
+   "transformation": "keine Umwandlung nötig, da der Betrag bereits in Euro vorliegt.",
+   "begruendung": "Der Feld 'betrag_eur' im Zielschema entspricht direkt dem monatlichen Abschlagsbetrag in Euro brutto aus dem Altsystem. Es ist keine Umwandlung erforderlich.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "abschlaege.ABSCHL_BTR",
+     "score": 9.7
+    },
+    {
+     "id": "abschlaege.FAELLIG",
+     "score": 3.17
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 2.88
+    },
+    {
+     "id": "anlagen.JVERBR",
+     "score": 2.04
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 341,
+   "tokens_aus": 93,
+   "kosten_usd": 0.000107,
+   "latenz_s": 1.85,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "abschlag",
+   "feld": "faellig_am",
+   "quelle": "abschlaege.FAELLIG",
+   "transformation": "keine Umwandlung nötig",
+   "begruendung": "Das Feld 'faellig_am' im Zielschema kann direkt mit dem Fälligkeitsdatum des Abschlags aus dem Altsystem befüllt werden, da es die gleiche Bedeutung hat.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "abschlaege.FAELLIG",
+     "score": 11.75
+    },
+    {
+     "id": "abschlaege.ABSCHL_BTR",
+     "score": 3.34
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 2.88
+    },
+    {
+     "id": "anlagen.JVERBR",
+     "score": 2.04
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 341,
+   "tokens_aus": 84,
+   "kosten_usd": 0.000102,
+   "latenz_s": 1.86,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "email",
+   "quelle": null,
+   "transformation": null,
+   "begruendung": "Es gibt keine Spalte im Altsystem, die die E-Mail-Adresse des Kunden enthält.",
+   "konfidenz": 0,
+   "rag_quellen": [
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 4.8
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.54
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 1.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 1.24
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 404,
+   "tokens_aus": 51,
+   "kosten_usd": 9.1e-05,
+   "latenz_s": 1.28,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "geburtsdatum",
+   "quelle": null,
+   "transformation": null,
+   "begruendung": "Es gibt keine Spalte im Altsystem, die das Geburtsdatum des Kunden enthält.",
+   "konfidenz": 0,
+   "rag_quellen": [
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.54
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 1.88
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 1.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 1.24
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 406,
+   "tokens_aus": 51,
+   "kosten_usd": 9.2e-05,
+   "latenz_s": 1.21,
+   "quelle_im_katalog": true
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "messstellenbetreiber",
+   "quelle": null,
+   "transformation": null,
+   "begruendung": "Es gibt keine Spalte im Altsystem, die direkt den Messstellenbetreiber beschreibt. Die vorhandenen Spalten beziehen sich auf Zählernummer, Einbaudatum, Anlage und OBIS-Kennzahlen, jedoch nicht auf das Unternehmen, das das Messgerät betreibt.",
+   "konfidenz": 0,
+   "rag_quellen": [
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 4.61
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 1.83
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 1.11
+    }
+   ],
+   "modell": "gpt-4o-mini",
+   "tokens_ein": 363,
+   "tokens_aus": 88,
+   "kosten_usd": 0.000107,
+   "latenz_s": 3.01,
+   "quelle_im_katalog": true
+  }
+ ]
+}

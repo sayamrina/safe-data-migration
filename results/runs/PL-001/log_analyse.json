@@ -1,0 +1,442 @@
+{
+ "logzeilen_gesamt": 1418,
+ "befundzeilen": 1404,
+ "gruppen_an_llm": 15,
+ "gruppen": [
+  {
+   "gruppe": "G01",
+   "anzahl": 300,
+   "direkt": 300,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "ERROR",
+   "regel": "datum_unlesbar",
+   "tabelle": "ablesungen",
+   "quelle_spalte": "ABL_DAT",
+   "wertmuster": "99.99.99",
+   "beispiele": [
+    "Datum '28.05.20' passt zu keinem Format im Modell (TT.MM.JJJJ, JJJJ-MM-TT)",
+    "Datum '31.12.20' passt zu keinem Format im Modell (TT.MM.JJJJ, JJJJ-MM-TT)",
+    "Datum '31.12.19' passt zu keinem Format im Modell (TT.MM.JJJJ, JJJJ-MM-TT)"
+   ]
+  },
+  {
+   "gruppe": "G02",
+   "anzahl": 253,
+   "direkt": 10,
+   "folgefehler": 243,
+   "folgefehler_je_tabelle": {
+    "vertragskonten": 10,
+    "anlagen": 14,
+    "zaehler": 14,
+    "ablesungen": 85,
+    "abschlaege": 120
+   },
+   "level": "ERROR",
+   "regel": "pflicht",
+   "tabelle": "geschaeftspartner",
+   "quelle_spalte": "PSTLZ",
+   "wertmuster": "",
+   "beispiele": [
+    "Pflichtfeld plz ist leer",
+    "Pflichtfeld plz ist leer",
+    "Pflichtfeld plz ist leer"
+   ]
+  },
+  {
+   "gruppe": "G03",
+   "anzahl": 231,
+   "direkt": 10,
+   "folgefehler": 221,
+   "folgefehler_je_tabelle": {
+    "vertragskonten": 10,
+    "anlagen": 12,
+    "zaehler": 12,
+    "ablesungen": 67,
+    "abschlaege": 120
+   },
+   "level": "ERROR",
+   "regel": "pflicht",
+   "tabelle": "geschaeftspartner",
+   "quelle_spalte": "NAME1",
+   "wertmuster": "",
+   "beispiele": [
+    "Pflichtfeld nachname ist leer",
+    "Pflichtfeld nachname ist leer",
+    "Pflichtfeld nachname ist leer"
+   ]
+  },
+  {
+   "gruppe": "G04",
+   "anzahl": 189,
+   "direkt": 25,
+   "folgefehler": 164,
+   "folgefehler_je_tabelle": {
+    "zaehler": 25,
+    "ablesungen": 139
+   },
+   "level": "ERROR",
+   "regel": "malo_pruefziffer",
+   "tabelle": "anlagen",
+   "quelle_spalte": "MALO_ID",
+   "wertmuster": "",
+   "beispiele": [
+    "MaLo-ID 79219105071: Prüfziffer oder Aufbau falsch",
+    "MaLo-ID 53246447102: Prüfziffer oder Aufbau falsch",
+    "MaLo-ID 74905389056: Prüfziffer oder Aufbau falsch"
+   ]
+  },
+  {
+   "gruppe": "G05",
+   "anzahl": 120,
+   "direkt": 120,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "INFO",
+   "regel": "datum_umgewandelt",
+   "tabelle": "ablesungen",
+   "quelle_spalte": "ABL_DAT",
+   "wertmuster": "9999-99-99",
+   "beispiele": [
+    "Datum im Format JJJJ-MM-TT umgewandelt: 2021-05-14 → 2021-05-14",
+    "Datum im Format JJJJ-MM-TT umgewandelt: 2020-12-31 → 2020-12-31",
+    "Datum im Format JJJJ-MM-TT umgewandelt: 2021-04-06 → 2021-04-06"
+   ]
+  },
+  {
+   "gruppe": "G06",
+   "anzahl": 119,
+   "direkt": 15,
+   "folgefehler": 104,
+   "folgefehler_je_tabelle": {
+    "zaehler": 15,
+    "ablesungen": 89
+   },
+   "level": "ERROR",
+   "regel": "lieferzeitraum_ueberschneidung",
+   "tabelle": "anlagen",
+   "quelle_spalte": "LIEFBEG",
+   "wertmuster": "",
+   "beispiele": [
+    "MaLo 52355285879: Lieferbeginn 2022-03-01 liegt vor Lieferende 2022-04-30 von Anlage 3000001",
+    "MaLo 83442462715: Lieferbeginn 2022-03-06 liegt vor Lieferende 2022-04-25 von Anlage 3000016",
+    "MaLo 69415671179: Lieferbeginn 2021-06-09 liegt vor Lieferende 2021-07-27 von Anlage 3000022"
+   ]
+  },
+  {
+   "gruppe": "G07",
+   "anzahl": 40,
+   "direkt": 40,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "INFO",
+   "regel": "datum_umgewandelt",
+   "tabelle": "anlagen",
+   "quelle_spalte": "LIEFBEG",
+   "wertmuster": "9999-99-99",
+   "beispiele": [
+    "Datum im Format JJJJ-MM-TT umgewandelt: 2019-06-19 → 2019-06-19",
+    "Datum im Format JJJJ-MM-TT umgewandelt: 2020-03-25 → 2020-03-25",
+    "Datum im Format JJJJ-MM-TT umgewandelt: 2021-01-20 → 2021-01-20"
+   ]
+  },
+  {
+   "gruppe": "G08",
+   "anzahl": 38,
+   "direkt": 5,
+   "folgefehler": 33,
+   "folgefehler_je_tabelle": {
+    "ablesungen": 33
+   },
+   "level": "ERROR",
+   "regel": "pflicht",
+   "tabelle": "zaehler",
+   "quelle_spalte": "OBIS",
+   "wertmuster": "",
+   "beispiele": [
+    "Pflichtfeld obis ist leer",
+    "Pflichtfeld obis ist leer",
+    "Pflichtfeld obis ist leer"
+   ]
+  },
+  {
+   "gruppe": "G09",
+   "anzahl": 32,
+   "direkt": 32,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "ERROR",
+   "regel": "dublette",
+   "tabelle": "geschaeftspartner",
+   "quelle_spalte": "NAME1",
+   "wertmuster": "",
+   "beispiele": [
+    "Dublettenverdacht zu Kunde 1000362 (Ähnlichkeit 100 %)",
+    "Dublettenverdacht zu Kunde 1000065 (Ähnlichkeit 100 %)",
+    "Dublettenverdacht zu Kunde 1000072 (Ähnlichkeit 100 %)"
+   ]
+  },
+  {
+   "gruppe": "G10",
+   "anzahl": 28,
+   "direkt": 28,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "WARNING",
+   "regel": "zaehlerstand_ruecklaeufig",
+   "tabelle": "ablesungen",
+   "quelle_spalte": "ZSTAND",
+   "wertmuster": "",
+   "beispiele": [
+    "Zähler 70000039: Stand 30821 am 2021-06-10 kleiner als vorher 31097",
+    "Zähler 70000108: Stand 9560 am 2022-03-29 kleiner als vorher 10332",
+    "Zähler 70000158: Stand 36158 am 2024-12-31 kleiner als vorher 36356"
+   ]
+  },
+  {
+   "gruppe": "G11",
+   "anzahl": 25,
+   "direkt": 25,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "WARNING",
+   "regel": "iban",
+   "tabelle": "vertragskonten",
+   "quelle_spalte": "IBAN",
+   "wertmuster": "",
+   "beispiele": [
+    "IBAN DE60513542748980841241: Prüfsumme falsch",
+    "IBAN DE46370450544471324754: Prüfsumme falsch",
+    "IBAN DE88517098641686227837: Prüfsumme falsch"
+   ]
+  },
+  {
+   "gruppe": "G12",
+   "anzahl": 8,
+   "direkt": 8,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "ERROR",
+   "regel": "referenz_fehlt",
+   "tabelle": "vertragskonten",
+   "quelle_spalte": "GP_NR",
+   "wertmuster": "",
+   "beispiele": [
+    "kunden_nr 1900001: kunde existiert nicht",
+    "kunden_nr 1900002: kunde existiert nicht",
+    "kunden_nr 1900003: kunde existiert nicht"
+   ]
+  },
+  {
+   "gruppe": "G13",
+   "anzahl": 8,
+   "direkt": 8,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "ERROR",
+   "regel": "referenz_fehlt",
+   "tabelle": "zaehler",
+   "quelle_spalte": "ANLAGE",
+   "wertmuster": "",
+   "beispiele": [
+    "anlage_nr 3900001: marktlokation existiert nicht",
+    "anlage_nr 3900002: marktlokation existiert nicht",
+    "anlage_nr 3900003: marktlokation existiert nicht"
+   ]
+  },
+  {
+   "gruppe": "G14",
+   "anzahl": 8,
+   "direkt": 8,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "ERROR",
+   "regel": "referenz_fehlt",
+   "tabelle": "ablesungen",
+   "quelle_spalte": "ZAEHL_NR",
+   "wertmuster": "",
+   "beispiele": [
+    "zaehler_nr 79500001: zaehler existiert nicht",
+    "zaehler_nr 79500002: zaehler existiert nicht",
+    "zaehler_nr 79500003: zaehler existiert nicht"
+   ]
+  },
+  {
+   "gruppe": "G15",
+   "anzahl": 5,
+   "direkt": 5,
+   "folgefehler": 0,
+   "folgefehler_je_tabelle": {},
+   "level": "ERROR",
+   "regel": "pflicht",
+   "tabelle": "abschlaege",
+   "quelle_spalte": "ABSCHL_BTR",
+   "wertmuster": "",
+   "beispiele": [
+    "Pflichtfeld betrag_eur ist leer",
+    "Pflichtfeld betrag_eur ist leer",
+    "Pflichtfeld betrag_eur ist leer"
+   ]
+  }
+ ],
+ "ursachen": [
+  {
+   "titel": "Datumsformat in ABL_DAT nicht im Modell (ERROR)",
+   "gruppen": [
+    "G01"
+   ],
+   "erklaerung": "Datum in Spalte ABL_DAT der Tabelle ablesungen entspricht nicht den erwarteten Formaten TT.MM.JJJJ oder JJJJ-MM-TT, z.B. '28.05.20'.",
+   "empfehlung": "Altsystemdaten bereinigen: Datumswerte im Format TT.MM.JJJJ oder JJJJ-MM-TT speichern. Alternativ Mapping-Modell um Format TT.MM.JJ erweitern, wenn zulässig. Verantwortlich: Datenverantwortlicher Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 300
+  },
+  {
+   "titel": "Pflichtfeld PLZ in geschaeftspartner leer (ERROR)",
+   "gruppen": [
+    "G02"
+   ],
+   "erklaerung": "Pflichtfeld PSTLZ (Postleitzahl) in Tabelle geschaeftspartner ist leer, Folgefehler bei 243 Kinddatensätzen.",
+   "empfehlung": "Altsystemdaten prüfen und fehlende PLZ ergänzen. Verantwortlich: Datenpflege Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 253
+  },
+  {
+   "titel": "Pflichtfeld NAME1 in geschaeftspartner leer (ERROR)",
+   "gruppen": [
+    "G03"
+   ],
+   "erklaerung": "Pflichtfeld NAME1 (Nachname) in Tabelle geschaeftspartner ist leer, Folgefehler bei 221 Kinddatensätzen.",
+   "empfehlung": "Altsystemdaten prüfen und fehlende Nachnamen ergänzen. Verantwortlich: Datenpflege Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 231
+  },
+  {
+   "titel": "MaLo-ID in MALO_ID fehlerhaft (ERROR)",
+   "gruppen": [
+    "G04"
+   ],
+   "erklaerung": "MaLo-ID in Spalte MALO_ID der Tabelle anlagen hat falsche Prüfziffer oder falschen Aufbau, z.B. '79219105071'. Folgefehler bei 164 Kinddatensätzen.",
+   "empfehlung": "Altsystemdaten auf korrekte MaLo-ID prüfen und korrigieren. Verantwortlich: Datenverantwortlicher Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 189
+  },
+  {
+   "titel": "Datum in ABL_DAT automatisch umgewandelt (INFO)",
+   "gruppen": [
+    "G05"
+   ],
+   "erklaerung": "Datum in Spalte ABL_DAT der Tabelle ablesungen im Format JJJJ-MM-TT wurde automatisch ins Modell-Format umgewandelt.",
+   "empfehlung": "Keine Aktion nötig, Modell verarbeitet dieses Format korrekt.",
+   "prioritaet": "niedrig",
+   "anzahl": 120
+  },
+  {
+   "titel": "Lieferzeitraum überschneidet sich in LIEFBEG (ERROR)",
+   "gruppen": [
+    "G06"
+   ],
+   "erklaerung": "Lieferbeginn (LIEFBEG) einer Anlage liegt vor dem Lieferende einer anderen Anlage, z.B. Lieferbeginn 2022-03-01 vor Lieferende 2022-04-30. Folgefehler bei 104 Kinddatensätzen.",
+   "empfehlung": "Altsystemdaten prüfen und Lieferzeiträume bereinigen, sodass keine Überschneidungen bestehen. Verantwortlich: Fachbereich / Datenverantwortlicher.",
+   "prioritaet": "hoch",
+   "anzahl": 119
+  },
+  {
+   "titel": "Datum in LIEFBEG automatisch umgewandelt (INFO)",
+   "gruppen": [
+    "G07"
+   ],
+   "erklaerung": "Datum in Spalte LIEFBEG der Tabelle anlagen im Format JJJJ-MM-TT wurde automatisch ins Modell-Format umgewandelt.",
+   "empfehlung": "Keine Aktion nötig, Modell verarbeitet dieses Format korrekt.",
+   "prioritaet": "niedrig",
+   "anzahl": 40
+  },
+  {
+   "titel": "Pflichtfeld OBIS in zaehler leer (ERROR)",
+   "gruppen": [
+    "G08"
+   ],
+   "erklaerung": "Pflichtfeld OBIS in Tabelle zaehler ist leer, Folgefehler bei 33 Kinddatensätzen.",
+   "empfehlung": "Altsystemdaten prüfen und fehlende OBIS-Werte ergänzen. Verantwortlich: Datenpflege Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 38
+  },
+  {
+   "titel": "Dublette in NAME1 geschaeftspartner (ERROR)",
+   "gruppen": [
+    "G09"
+   ],
+   "erklaerung": "Dublettenverdacht bei geschaeftspartnern mit identischem NAME1 (100% Ähnlichkeit), z.B. Kunde 1000362.",
+   "empfehlung": "Dubletten im Altsystem bereinigen oder im Mapping-Modell Dublettenprüfung anpassen. Verantwortlich: Datenverantwortlicher / Fachbereich.",
+   "prioritaet": "mittel",
+   "anzahl": 32
+  },
+  {
+   "titel": "Zählerstand rückläufig in ZSTAND (WARNING)",
+   "gruppen": [
+    "G10"
+   ],
+   "erklaerung": "Zählerstand in Tabelle ablesungen ist kleiner als vorheriger Wert, z.B. Stand 30821 am 2021-06-10 kleiner als 31097.",
+   "empfehlung": "Daten prüfen und ggf. korrigieren. Im Mapping-Modell Warnung setzen, Übernahme mit Markierung zulassen. Verantwortlich: Datenverantwortlicher.",
+   "prioritaet": "mittel",
+   "anzahl": 28
+  },
+  {
+   "titel": "IBAN Prüfsumme falsch in IBAN (WARNING)",
+   "gruppen": [
+    "G11"
+   ],
+   "erklaerung": "IBAN in vertragskonten hat falsche Prüfsumme, z.B. DE60513542748980841241.",
+   "empfehlung": "Altsystemdaten prüfen und IBAN korrigieren. Im Mapping-Modell Warnung setzen, Übernahme mit Markierung zulassen. Verantwortlich: Datenpflege.",
+   "prioritaet": "mittel",
+   "anzahl": 25
+  },
+  {
+   "titel": "Referenz fehlt in GP_NR vertragskonten (ERROR)",
+   "gruppen": [
+    "G12"
+   ],
+   "erklaerung": "Referenz auf geschaeftspartner fehlt, z.B. kunden_nr 1900001 existiert nicht.",
+   "empfehlung": "Altsystemdaten prüfen und fehlende Referenzen ergänzen. Verantwortlich: Datenpflege Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 8
+  },
+  {
+   "titel": "Referenz fehlt in ANLAGE zaehler (ERROR)",
+   "gruppen": [
+    "G13"
+   ],
+   "erklaerung": "Referenz auf anlage fehlt, z.B. anlage_nr 3900001 existiert nicht.",
+   "empfehlung": "Altsystemdaten prüfen und fehlende Referenzen ergänzen. Verantwortlich: Datenpflege Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 8
+  },
+  {
+   "titel": "Referenz fehlt in ZAEHL_NR ablesungen (ERROR)",
+   "gruppen": [
+    "G14"
+   ],
+   "erklaerung": "Referenz auf zaehler fehlt, z.B. zaehler_nr 79500001 existiert nicht.",
+   "empfehlung": "Altsystemdaten prüfen und fehlende Referenzen ergänzen. Verantwortlich: Datenpflege Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 8
+  },
+  {
+   "titel": "Pflichtfeld ABSCHL_BTR in abschlaege leer (ERROR)",
+   "gruppen": [
+    "G15"
+   ],
+   "erklaerung": "Pflichtfeld ABSCHL_BTR (Betrag EUR) in Tabelle abschlaege ist leer.",
+   "empfehlung": "Altsystemdaten prüfen und fehlende Beträge ergänzen. Verantwortlich: Datenpflege Altsystem.",
+   "prioritaet": "hoch",
+   "anzahl": 5
+  }
+ ],
+ "nicht_zugeordnet": [],
+ "llm": {
+  "modell": "gpt-4.1-mini",
+  "tokens_ein": 1105,
+  "tokens_aus": 1696,
+  "kosten_usd": 0.003156,
+  "latenz_s": 22.57
+ }
+}

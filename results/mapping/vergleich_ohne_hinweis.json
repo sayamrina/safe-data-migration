@@ -1,0 +1,38 @@
+[
+ {
+  "modell": "gpt-4o-mini",
+  "felder": 33,
+  "accuracy": 0.879,
+  "precision": 0.867,
+  "erfunden_bei_feld_ohne_quelle": 0,
+  "felder_ohne_quelle": 3,
+  "quelle_nicht_im_katalog": 3,
+  "retrieval_recall_at_k": 1.0,
+  "k": 5,
+  "retrieval_platz_1": 0.9,
+  "konfidenz_richtig": 0.88,
+  "konfidenz_falsch": 0.97,
+  "kosten_usd": 0.0033,
+  "latenz_mittel_s": 1.75,
+  "latenz_p95_s": 2.38,
+  "tabellenhinweis": false
+ },
+ {
+  "modell": "gpt-4.1-mini",
+  "felder": 33,
+  "accuracy": 0.939,
+  "precision": 0.933,
+  "erfunden_bei_feld_ohne_quelle": 0,
+  "felder_ohne_quelle": 3,
+  "quelle_nicht_im_katalog": 0,
+  "retrieval_recall_at_k": 1.0,
+  "k": 5,
+  "retrieval_platz_1": 0.9,
+  "konfidenz_richtig": 0.99,
+  "konfidenz_falsch": 0.97,
+  "kosten_usd": 0.0087,
+  "latenz_mittel_s": 2.01,
+  "latenz_p95_s": 2.47,
+  "tabellenhinweis": false
+ }
+]

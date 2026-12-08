@@ -1,0 +1,1151 @@
+{
+ "geschaeftspartner": {
+  "GP_NR": {
+   "zeilen": 2040,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2040,
+   "formate": [
+    {
+     "muster": "9999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "1000001",
+     "anzahl": 1
+    },
+    {
+     "wert": "1000002",
+     "anzahl": 1
+    },
+    {
+     "wert": "1000003",
+     "anzahl": 1
+    },
+    {
+     "wert": "1000004",
+     "anzahl": 1
+    },
+    {
+     "wert": "1000005",
+     "anzahl": 1
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 1000001.0,
+   "max": 1002040.0,
+   "mittel": 1001020.5
+  },
+  "NAME1": {
+   "zeilen": 2040,
+   "leer": 10,
+   "leer_quote": 0.0049,
+   "verschieden": 77,
+   "formate": [
+    {
+     "muster": "A+",
+     "anteil": 0.9961
+    },
+    {
+     "muster": "A+¶A+",
+     "anteil": 0.003
+    },
+    {
+     "muster": "A+¤A+",
+     "anteil": 0.001
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "Wagner",
+     "anzahl": 42
+    },
+    {
+     "wert": "Voigt",
+     "anzahl": 41
+    },
+    {
+     "wert": "Werner",
+     "anzahl": 38
+    },
+    {
+     "wert": "Dietrich",
+     "anzahl": 38
+    },
+    {
+     "wert": "Schubert",
+     "anzahl": 37
+    }
+   ],
+   "auffaellig_kodiert": 10
+  },
+  "NAME2": {
+   "zeilen": 2040,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 51,
+   "formate": [
+    {
+     "muster": "A+",
+     "anteil": 0.9549
+    },
+    {
+     "muster": "A+-A+",
+     "anteil": 0.0446
+    },
+    {
+     "muster": "A+ A+",
+     "anteil": 0.0005
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "Jonas",
+     "anzahl": 64
+    },
+    {
+     "wert": "Piotr",
+     "anzahl": 59
+    },
+    {
+     "wert": "Ewa",
+     "anzahl": 58
+    },
+    {
+     "wert": "Giulia",
+     "anzahl": 58
+    },
+    {
+     "wert": "Lukas",
+     "anzahl": 58
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "STRAS": {
+   "zeilen": 2040,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 46,
+   "formate": [
+    {
+     "muster": "A+",
+     "anteil": 0.8314
+    },
+    {
+     "muster": "A+ A+",
+     "anteil": 0.1461
+    },
+    {
+     "muster": "A+A",
+     "anteil": 0.0147
+    },
+    {
+     "muster": "A+ A+¤A+",
+     "anteil": 0.0064
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "Kirchgasse",
+     "anzahl": 112
+    },
+    {
+     "wert": "Brückenstraße",
+     "anzahl": 110
+    },
+    {
+     "wert": "Schützenstraße",
+     "anzahl": 107
+    },
+    {
+     "wert": "Am Sägewerk",
+     "anzahl": 105
+    },
+    {
+     "wert": "Am Lärchenhang",
+     "anzahl": 103
+    }
+   ],
+   "auffaellig_kodiert": 50
+  },
+  "HSNR": {
+   "zeilen": 2040,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 408,
+   "formate": [
+    {
+     "muster": "99",
+     "anteil": 0.373
+    },
+    {
+     "muster": "99A",
+     "anteil": 0.274
+    },
+    {
+     "muster": "999",
+     "anteil": 0.1672
+    },
+    {
+     "muster": "999A",
+     "anteil": 0.1225
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "12",
+     "anzahl": 18
+    },
+    {
+     "wert": "76",
+     "anzahl": 16
+    },
+    {
+     "wert": "138",
+     "anzahl": 14
+    },
+    {
+     "wert": "13",
+     "anzahl": 14
+    },
+    {
+     "wert": "80",
+     "anzahl": 14
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "PSTLZ": {
+   "zeilen": 2040,
+   "leer": 10,
+   "leer_quote": 0.0049,
+   "verschieden": 3,
+   "formate": [
+    {
+     "muster": "99999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "12347",
+     "anzahl": 698
+    },
+    {
+     "wert": "12345",
+     "anzahl": 679
+    },
+    {
+     "wert": "12349",
+     "anzahl": 653
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 12345.0,
+   "max": 12349.0,
+   "mittel": 12346.97
+  },
+  "ORT01": {
+   "zeilen": 2040,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 3,
+   "formate": [
+    {
+     "muster": "A+",
+     "anteil": 0.6559
+    },
+    {
+     "muster": "A+-A+",
+     "anteil": 0.3441
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "Musterstadt-Nord",
+     "anzahl": 702
+    },
+    {
+     "wert": "Musterstadt",
+     "anzahl": 681
+    },
+    {
+     "wert": "Beispieldorf",
+     "anzahl": 657
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "LAND1": {
+   "zeilen": 2040,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 1,
+   "formate": [
+    {
+     "muster": "A+",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "DE",
+     "anzahl": 2040
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "ERDAT": {
+   "zeilen": 2040,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 1683,
+   "formate": [
+    {
+     "muster": "99.99.9999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "05.05.2015",
+     "anzahl": 4
+    },
+    {
+     "wert": "14.10.2016",
+     "anzahl": 4
+    },
+    {
+     "wert": "24.05.2021",
+     "anzahl": 4
+    },
+    {
+     "wert": "13.06.2021",
+     "anzahl": 4
+    },
+    {
+     "wert": "02.12.2008",
+     "anzahl": 3
+    }
+   ],
+   "auffaellig_kodiert": 0
+  }
+ },
+ "vertragskonten": {
+  "VK_NR": {
+   "zeilen": 2008,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2008,
+   "formate": [
+    {
+     "muster": "999999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "500000001",
+     "anzahl": 1
+    },
+    {
+     "wert": "500000002",
+     "anzahl": 1
+    },
+    {
+     "wert": "500000003",
+     "anzahl": 1
+    },
+    {
+     "wert": "500000004",
+     "anzahl": 1
+    },
+    {
+     "wert": "500000005",
+     "anzahl": 1
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 500000001.0,
+   "max": 500100008.0,
+   "mittel": 500001394.94
+  },
+  "GP_NR": {
+   "zeilen": 2008,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2008,
+   "formate": [
+    {
+     "muster": "9999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "1000001",
+     "anzahl": 1
+    },
+    {
+     "wert": "1000002",
+     "anzahl": 1
+    },
+    {
+     "wert": "1000003",
+     "anzahl": 1
+    },
+    {
+     "wert": "1000004",
+     "anzahl": 1
+    },
+    {
+     "wert": "1000005",
+     "anzahl": 1
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 1000001.0,
+   "max": 1900008.0,
+   "mittel": 1004582.19
+  },
+  "IBAN": {
+   "zeilen": 2008,
+   "leer": 516,
+   "leer_quote": 0.257,
+   "verschieden": 1492,
+   "formate": [
+    {
+     "muster": "A+99999999999999999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "DE72819600133890838637",
+     "anzahl": 1
+    },
+    {
+     "wert": "DE72351161559407816184",
+     "anzahl": 1
+    },
+    {
+     "wert": "DE19413164752553419283",
+     "anzahl": 1
+    },
+    {
+     "wert": "DE67056413953767242388",
+     "anzahl": 1
+    },
+    {
+     "wert": "DE62871012269166978480",
+     "anzahl": 1
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "ZAHLWEG": {
+   "zeilen": 2008,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2,
+   "formate": [
+    {
+     "muster": "A",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "E",
+     "anzahl": 1492
+    },
+    {
+     "wert": "U",
+     "anzahl": 516
+    }
+   ],
+   "auffaellig_kodiert": 0
+  }
+ },
+ "anlagen": {
+  "ANLAGE": {
+   "zeilen": 2743,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2743,
+   "formate": [
+    {
+     "muster": "9999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "3000001",
+     "anzahl": 1
+    },
+    {
+     "wert": "3000002",
+     "anzahl": 1
+    },
+    {
+     "wert": "3000003",
+     "anzahl": 1
+    },
+    {
+     "wert": "3000004",
+     "anzahl": 1
+    },
+    {
+     "wert": "3000005",
+     "anzahl": 1
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 3000001.0,
+   "max": 3002743.0,
+   "mittel": 3001372.0
+  },
+  "MALO_ID": {
+   "zeilen": 2743,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2623,
+   "formate": [
+    {
+     "muster": "99999999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "52355285879",
+     "anzahl": 2
+    },
+    {
+     "wert": "92933528788",
+     "anzahl": 2
+    },
+    {
+     "wert": "72684746459",
+     "anzahl": 2
+    },
+    {
+     "wert": "85088087569",
+     "anzahl": 2
+    },
+    {
+     "wert": "95810580102",
+     "anzahl": 2
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 40006658487.0,
+   "max": 99979885768.0,
+   "mittel": 70485283675.44
+  },
+  "VK_NR": {
+   "zeilen": 2743,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2000,
+   "formate": [
+    {
+     "muster": "999999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "500000003",
+     "anzahl": 2
+    },
+    {
+     "wert": "500000004",
+     "anzahl": 2
+    },
+    {
+     "wert": "500000006",
+     "anzahl": 2
+    },
+    {
+     "wert": "500000009",
+     "anzahl": 2
+    },
+    {
+     "wert": "500000012",
+     "anzahl": 2
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 500000001.0,
+   "max": 500002000.0,
+   "mittel": 500000997.44
+  },
+  "SPARTE": {
+   "zeilen": 2743,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2,
+   "formate": [
+    {
+     "muster": "99",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "01",
+     "anzahl": 2000
+    },
+    {
+     "wert": "02",
+     "anzahl": 743
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 1.0,
+   "max": 2.0,
+   "mittel": 1.27
+  },
+  "LIEFBEG": {
+   "zeilen": 2743,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 1516,
+   "formate": [
+    {
+     "muster": "99.99.9999",
+     "anteil": 0.9854
+    },
+    {
+     "muster": "9999-99-99",
+     "anteil": 0.0146
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "19.03.2020",
+     "anzahl": 6
+    },
+    {
+     "wert": "26.11.2021",
+     "anzahl": 6
+    },
+    {
+     "wert": "09.01.2023",
+     "anzahl": 6
+    },
+    {
+     "wert": "27.02.2021",
+     "anzahl": 5
+    },
+    {
+     "wert": "26.06.2019",
+     "anzahl": 5
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "LIEFEND": {
+   "zeilen": 2743,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 113,
+   "formate": [
+    {
+     "muster": "99.99.9999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "31.12.9999",
+     "anzahl": 2623
+    },
+    {
+     "wert": "17.08.2022",
+     "anzahl": 3
+    },
+    {
+     "wert": "08.10.2021",
+     "anzahl": 2
+    },
+    {
+     "wert": "23.04.2022",
+     "anzahl": 2
+    },
+    {
+     "wert": "05.04.2021",
+     "anzahl": 2
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "JVERBR": {
+   "zeilen": 2743,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2218,
+   "formate": [
+    {
+     "muster": "9999",
+     "anteil": 0.7583
+    },
+    {
+     "muster": "99999",
+     "anteil": 0.2417
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "3484",
+     "anzahl": 5
+    },
+    {
+     "wert": "4527",
+     "anzahl": 4
+    },
+    {
+     "wert": "3317",
+     "anzahl": 4
+    },
+    {
+     "wert": "4766",
+     "anzahl": 4
+    },
+    {
+     "wert": "3377",
+     "anzahl": 4
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 1500.0,
+   "max": 24943.0,
+   "mittel": 6882.89
+  }
+ },
+ "zaehler": {
+  "ZAEHL_NR": {
+   "zeilen": 2751,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2751,
+   "formate": [
+    {
+     "muster": "99999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "70000001",
+     "anzahl": 1
+    },
+    {
+     "wert": "70000002",
+     "anzahl": 1
+    },
+    {
+     "wert": "70000003",
+     "anzahl": 1
+    },
+    {
+     "wert": "70000004",
+     "anzahl": 1
+    },
+    {
+     "wert": "70000005",
+     "anzahl": 1
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 70000001.0,
+   "max": 79000008.0,
+   "mittel": 70027540.32
+  },
+  "ANLAGE": {
+   "zeilen": 2751,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2751,
+   "formate": [
+    {
+     "muster": "9999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "3000001",
+     "anzahl": 1
+    },
+    {
+     "wert": "3000002",
+     "anzahl": 1
+    },
+    {
+     "wert": "3000003",
+     "anzahl": 1
+    },
+    {
+     "wert": "3000004",
+     "anzahl": 1
+    },
+    {
+     "wert": "3000005",
+     "anzahl": 1
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 3000001.0,
+   "max": 3900008.0,
+   "mittel": 3003985.25
+  },
+  "OBIS": {
+   "zeilen": 2751,
+   "leer": 5,
+   "leer_quote": 0.0018,
+   "verschieden": 2,
+   "formate": [
+    {
+     "muster": "9-9:9.9.9",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "1-0:1.8.0",
+     "anzahl": 2004
+    },
+    {
+     "wert": "7-0:3.0.0",
+     "anzahl": 742
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "EINBAU": {
+   "zeilen": 2751,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 1483,
+   "formate": [
+    {
+     "muster": "99.99.9999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "01.03.2022",
+     "anzahl": 9
+    },
+    {
+     "wert": "19.03.2020",
+     "anzahl": 6
+    },
+    {
+     "wert": "07.04.2021",
+     "anzahl": 6
+    },
+    {
+     "wert": "26.11.2021",
+     "anzahl": 6
+    },
+    {
+     "wert": "09.01.2023",
+     "anzahl": 6
+    }
+   ],
+   "auffaellig_kodiert": 0
+  }
+ },
+ "ablesungen": {
+  "ZAEHL_NR": {
+   "zeilen": 15407,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 2751,
+   "formate": [
+    {
+     "muster": "99999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "70000124",
+     "anzahl": 8
+    },
+    {
+     "wert": "70000125",
+     "anzahl": 8
+    },
+    {
+     "wert": "70000126",
+     "anzahl": 8
+    },
+    {
+     "wert": "70000134",
+     "anzahl": 8
+    },
+    {
+     "wert": "70000135",
+     "anzahl": 8
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 70000001.0,
+   "max": 79500008.0,
+   "mittel": 70006329.41
+  },
+  "ABL_DAT": {
+   "zeilen": 15407,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 1602,
+   "formate": [
+    {
+     "muster": "99.99.9999",
+     "anteil": 0.9727
+    },
+    {
+     "muster": "99.99.99",
+     "anteil": 0.0195
+    },
+    {
+     "muster": "9999-99-99",
+     "anteil": 0.0078
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "31.12.2024",
+     "anzahl": 2551
+    },
+    {
+     "wert": "31.12.2025",
+     "anzahl": 2551
+    },
+    {
+     "wert": "31.12.2023",
+     "anzahl": 2345
+    },
+    {
+     "wert": "31.12.2022",
+     "anzahl": 1887
+    },
+    {
+     "wert": "31.12.2021",
+     "anzahl": 1436
+    }
+   ],
+   "auffaellig_kodiert": 0
+  },
+  "ZSTAND": {
+   "zeilen": 15407,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 13208,
+   "formate": [
+    {
+     "muster": "99999",
+     "anteil": 0.8782
+    },
+    {
+     "muster": "9999",
+     "anteil": 0.1172
+    },
+    {
+     "muster": "999",
+     "anteil": 0.0046
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "36714",
+     "anzahl": 5
+    },
+    {
+     "wert": "32851",
+     "anzahl": 5
+    },
+    {
+     "wert": "32727",
+     "anzahl": 4
+    },
+    {
+     "wert": "15223",
+     "anzahl": 4
+    },
+    {
+     "wert": "39453",
+     "anzahl": 4
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 104.0,
+   "max": 70034.0,
+   "mittel": 26465.32
+  },
+  "ABL_GRUND": {
+   "zeilen": 15407,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 3,
+   "formate": [
+    {
+     "muster": "99",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "01",
+     "anzahl": 12544
+    },
+    {
+     "wert": "02",
+     "anzahl": 2743
+    },
+    {
+     "wert": "03",
+     "anzahl": 120
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 1.0,
+   "max": 3.0,
+   "mittel": 1.19
+  }
+ },
+ "abschlaege": {
+  "VK_NR": {
+   "zeilen": 22560,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 1880,
+   "formate": [
+    {
+     "muster": "999999999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "500000001",
+     "anzahl": 12
+    },
+    {
+     "wert": "500000002",
+     "anzahl": 12
+    },
+    {
+     "wert": "500000003",
+     "anzahl": 12
+    },
+    {
+     "wert": "500000004",
+     "anzahl": 12
+    },
+    {
+     "wert": "500000005",
+     "anzahl": 12
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 500000001.0,
+   "max": 500002000.0,
+   "mittel": 500000997.61
+  },
+  "ABSCHL_BTR": {
+   "zeilen": 22560,
+   "leer": 5,
+   "leer_quote": 0.0002,
+   "verschieden": 355,
+   "formate": [
+    {
+     "muster": "999,99",
+     "anteil": 0.7596
+    },
+    {
+     "muster": "99,99",
+     "anteil": 0.2346
+    },
+    {
+     "muster": "9999,99",
+     "anteil": 0.0043
+    },
+    {
+     "muster": "9,99",
+     "anteil": 0.0016
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "108,00",
+     "anzahl": 240
+    },
+    {
+     "wert": "152,00",
+     "anzahl": 216
+    },
+    {
+     "wert": "84,00",
+     "anzahl": 204
+    },
+    {
+     "wert": "145,00",
+     "anzahl": 192
+    },
+    {
+     "wert": "76,00",
+     "anzahl": 192
+    }
+   ],
+   "auffaellig_kodiert": 0,
+   "min": 6.0,
+   "max": 2860.0,
+   "mittel": 187.26
+  },
+  "FAELLIG": {
+   "zeilen": 22560,
+   "leer": 0,
+   "leer_quote": 0.0,
+   "verschieden": 12,
+   "formate": [
+    {
+     "muster": "99.99.9999",
+     "anteil": 1.0
+    }
+   ],
+   "haeufigste_werte": [
+    {
+     "wert": "15.01.2026",
+     "anzahl": 1880
+    },
+    {
+     "wert": "15.02.2026",
+     "anzahl": 1880
+    },
+    {
+     "wert": "15.03.2026",
+     "anzahl": 1880
+    },
+    {
+     "wert": "15.04.2026",
+     "anzahl": 1880
+    },
+    {
+     "wert": "15.05.2026",
+     "anzahl": 1880
+    }
+   ],
+   "auffaellig_kodiert": 0
+  }
+ }
+}

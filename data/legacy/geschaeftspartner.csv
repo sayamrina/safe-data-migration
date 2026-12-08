@@ -1,0 +1,2041 @@
+GP_NR;NAME1;NAME2;STRAS;HSNR;PSTLZ;ORT01;LAND1;ERDAT
+1000001;Jäger;Michael;Mühlenweg;7;12349;Beispieldorf;DE;17.02.2011
+1000002;Schubert;Leon;Birkenallee;2;12349;Beispieldorf;DE;26.03.2014
+1000003;Lange;Laura;Kastanienallee;93b;12349;Beispieldorf;DE;10.01.2009
+1000004;Meier;Jonas;Wiesengrund;98;12345;Musterstadt;DE;03.04.2009
+1000005;Ludwig;Paul;Am Sägewerk;110b;12347;Musterstadt-Nord;DE;01.12.2012
+1000006;Horn;Petra;Mühlenweg;138;12349;Beispieldorf;DE;01.08.2014
+1000007;Popescu;Hans-Peter;Wiesengrund;1;12345;Musterstadt;DE;21.05.2019
+1000008;Nowak;Laura;Kirchgasse;21;12345;Musterstadt;DE;12.12.2019
+1000009;Schneider;Tanja;Kirchgasse;17;12345;Musterstadt;DE;03.06.2020
+1000010;Jung;Karl-Heinz;Fröbelstraße;63a;12349;Beispieldorf;DE;11.02.2010
+1000011;Hoffmann;Piotr;Birkenallee;119;12345;Musterstadt;DE;05.05.2020
+1000012;Lange;Günter;Schützenstraße;125;12347;Musterstadt-Nord;DE;18.11.2012
+1000013;Jäger;Tanja;Kirchgasse;104;12349;Beispieldorf;DE;02.05.2021
+1000014;Krause;Dörte;Wiesengrund;26;12345;Musterstadt;DE;12.12.2013
+1000015;Fuchs;Nils;Ahornweg;40;12345;Musterstadt;DE;21.09.2012
+1000016;Zimmermann;Uwe;Hauptstraße;29;12349;Beispieldorf;DE;22.10.2008
+1000017;Fischer;Hans-Peter;Am Gänseberg;46a;12345;Musterstadt;DE;14.06.2015
+1000018;Richter;Elif;Kirchgasse;69;12349;Beispieldorf;DE;13.11.2008
+1000019;Berger;Michael;Gartenstraße;118;12345;Musterstadt;DE;31.12.2012
+1000020;Kühn;Ewa;Kastanienallee;112;12345;Musterstadt;DE;06.08.2021
+1000021;Ludwig;Günter;Brückenstraße;105;12349;Beispieldorf;DE;07.06.2020
+1000022;Kaya;Jürgen;Wiesengrund;55b;12347;Musterstadt-Nord;DE;25.11.2009
+1000023;Jäger;Ursula;Am Lärchenhang;127a;12345;Musterstadt;DE;15.02.2008
+1000024;Beck;Jürgen;Goethestraße;110b;12349;Beispieldorf;DE;24.08.2018
+1000025;Nowak;Andreas;Kirchgasse;71b;12347;Musterstadt-Nord;DE;27.02.2014
+1000026;Engel;Jonas;Brückenstraße;61;12345;Musterstadt;DE;11.02.2020
+1000027;Müller;Felix;Hauptstraße;98a;12349;Beispieldorf;DE;12.09.2014
+1000028;Meier;Björn;Ahornweg;140b;12347;Musterstadt-Nord;DE;02.12.2012
+1000029;Günther;Elif;Wiesengrund;47;12345;Musterstadt;DE;05.05.2015
+1000030;Schröder;Giulia;Hauptstraße;40;12345;Musterstadt;DE;26.07.2010
+1000031;Wolf;Ralf;Kirchgasse;27;12349;Beispieldorf;DE;02.12.2008
+1000032;Vogt;Tanja;Ahornweg;124a;12349;Beispieldorf;DE;07.01.2014
+1000033;Schmidt;Käthe;Birkenallee;71b;12347;Musterstadt-Nord;DE;14.04.2012
+1000034;Engel;Felix;Goethestraße;89a;12349;Beispieldorf;DE;06.03.2018
+1000035;Hofmann;Lukas;Brückenstraße;59;12345;Musterstadt;DE;25.04.2008
+1000036;Nowak;Laura;Mühlenweg;17a;12347;Musterstadt-Nord;DE;09.12.2020
+1000037;Becker;Merle;Schützenstraße;79b;12349;Beispieldorf;DE;23.03.2010
+1000038;Lehmann;Stefan;Brückenstraße;117;12349;Beispieldorf;DE;24.03.2021
+1000039;Kowalski;Piotr;Am Lärchenhang;70b;12349;Beispieldorf;DE;20.10.2009
+1000040;Koch;Giulia;Am Sägewerk;112a;12345;Musterstadt;DE;21.10.2015
+1000041;Engel;Fatma;Talstraße;27;12347;Musterstadt-Nord;DE;10.02.2019
+1000042;Wagner;Thomas;Kastanienallee;128a;12347;Musterstadt-Nord;DE;27.12.2013
+1000043;Nguyen;Jörg;Schulstraße;128;12349;Beispieldorf;DE;26.04.2017
+1000044;Schwarz;Elif;Kirchgasse;117b;;Musterstadt-Nord;DE;10.04.2012
+1000045;Pohl;Karl-Heinz;Ahornweg;97a;12349;Beispieldorf;DE;10.05.2013
+1000046;Kaya;Elif;Schützenstraße;12;12345;Musterstadt;DE;28.08.2016
+1000047;Engel;Uwe;Kastanienallee;102;12347;Musterstadt-Nord;DE;10.07.2016
+1000048;Vogt;Ursula;BrÃ¼ckenstraÃe;92;12345;Musterstadt;DE;23.06.2013
+1000049;Schäfer;Merle;Am Gänseberg;44;12349;Beispieldorf;DE;30.07.2016
+1000050;Frank;Karl-Heinz;Schützenstraße;65a;12349;Beispieldorf;DE;17.08.2016
+1000051;Bergmann;Ralf;Kirchgasse;98b;12345;Musterstadt;DE;20.08.2014
+1000052;Weber;Tanja;Bahnhofstraße;80a;12349;Beispieldorf;DE;07.03.2016
+1000053;Lorenz;Heike;Lindenweg;37;12347;Musterstadt-Nord;DE;15.03.2016
+1000054;Frank;Fatma;Kirchgasse;17a;12349;Beispieldorf;DE;13.08.2010
+1000055;Weber;Paul;Kastanienallee;105;12347;Musterstadt-Nord;DE;14.11.2012
+1000056;Voigt;Uwe;Kirchgasse;93;12347;Musterstadt-Nord;DE;17.01.2016
+1000057;Schwarz;Nils;Gartenstraße;60;12349;Beispieldorf;DE;24.01.2008
+1000058;Schulz;Giulia;Schützenstraße;135;12349;Beispieldorf;DE;20.01.2018
+1000059;Pohl;Nils;Wiesengrund;19;12349;Beispieldorf;DE;30.04.2011
+1000060;Horn;Mai;Wiesengrund;59a;12347;Musterstadt-Nord;DE;10.12.2016
+1000061;Kühn;Stefan;Mühlenweg;81a;12349;Beispieldorf;DE;24.05.2016
+1000062;Berger;Felix;Schützenstraße;14;12349;Beispieldorf;DE;28.04.2010
+1000063;Böhm;Lukas;Birkenallee;8;12349;Beispieldorf;DE;15.08.2015
+1000064;Zimmermann;Jürgen;Talstraße;22;12349;Beispieldorf;DE;11.02.2009
+1000065;Lorenz;Nils;Brückenstraße;12;12349;Beispieldorf;DE;24.03.2009
+1000066;Meyer;Ewa;Rosenweg;19a;12349;Beispieldorf;DE;02.06.2008
+1000067;Ludwig;Fatma;Talstraße;110b;12345;Musterstadt;DE;29.06.2014
+1000068;Krüger;Laura;Talstraße;57;12349;Beispieldorf;DE;13.06.2019
+1000069;Pohl;Jonas;Am Sägewerk;115b;12349;Beispieldorf;DE;21.05.2011
+1000070;Vogel;Tanja;Fröbelstraße;114;12345;Musterstadt;DE;05.04.2009
+1000071;Lange;Jonas;Bahnhofstraße;116b;12349;Beispieldorf;DE;27.07.2021
+1000072;Richter;Leon;Schulstraße;16a;12349;Beispieldorf;DE;21.11.2009
+1000073;Möller;Nils;Mühlenweg;99;12347;Musterstadt-Nord;DE;16.05.2011
+1000074;Hartmann;Thomas;Hauptstraße;93;12347;Musterstadt-Nord;DE;31.08.2015
+1000075;Hoffmann;Günter;Kirchgasse;36;12345;Musterstadt;DE;08.04.2010
+1000076;Köhler;Lukas;Wiesengrund;60b;12349;Beispieldorf;DE;09.07.2018
+1000077;Schäfer;Jürgen;Goethestraße;32;12345;Musterstadt;DE;12.02.2014
+1000078;Meier;Piotr;Schulstraße;112;12349;Beispieldorf;DE;03.11.2015
+1000079;Müller;Julia;Schulstraße;121a;12347;Musterstadt-Nord;DE;04.06.2008
+1000080;Nguyen;Ralf;Kastanienallee;138;12347;Musterstadt-Nord;DE;04.06.2013
+1000081;Arnold;Paul;Am Lärchenhang;121;12345;Musterstadt;DE;08.09.2013
+1000082;Schmitt;Sophie;Wiesengrund;10;12349;Beispieldorf;DE;22.06.2012
+1000083;Hartmann;Björn;Wiesengrund;99;12349;Beispieldorf;DE;27.02.2019
+1000084;Busch;Piotr;Schützenstraße;43a;12349;Beispieldorf;DE;12.12.2008
+1000085;Zimmermann;Piotr;Am Lärchenhang;9b;12347;Musterstadt-Nord;DE;26.04.2016
+1000086;Fuchs;Björn;Birkenallee;115;12347;Musterstadt-Nord;DE;27.06.2012
+1000087;Kowalski;Lena;Gartenstraße;36;12345;Musterstadt;DE;04.02.2016
+1000088;Hartmann;Monika;Goethestraße;89;12347;Musterstadt-Nord;DE;14.09.2017
+1000089;Krüger;Tanja;Ahornweg;24b;12349;Beispieldorf;DE;08.01.2021
+1000090;Ludwig;Lukas;Brückenstraße;124;12347;Musterstadt-Nord;DE;04.03.2018
+1000091;Wolf;Jörg;Talstraße;62a;12345;Musterstadt;DE;31.01.2018
+1000092;Lorenz;Dörte;Fröbelstraße;6;12347;Musterstadt-Nord;DE;03.04.2018
+1000093;Lange;Paul;Bahnhofstraße;103;12347;Musterstadt-Nord;DE;29.05.2020
+1000094;Meyer;Sophie;Goethestraße;103b;12349;Beispieldorf;DE;14.11.2008
+1000095;Frank;Giulia;Ahornweg;126b;12349;Beispieldorf;DE;16.05.2008
+1000096;Klein;Karl-Heinz;Schulstraße;63;12347;Musterstadt-Nord;DE;04.06.2008
+1000097;Werner;Fatma;Schützenstraße;39a;12347;Musterstadt-Nord;DE;03.04.2019
+1000098;Werner;Heike;Bahnhofstraße;36b;12349;Beispieldorf;DE;16.04.2015
+1000099;Graf;Uwe;Am Lärchenhang;81;12349;Beispieldorf;DE;05.09.2015
+1000100;Lorenz;Felix;Mühlenweg;140a;12347;Musterstadt-Nord;DE;14.04.2011
+1000101;Lehmann;Marie;Bahnhofstraße;136;12345;Musterstadt;DE;31.03.2010
+1000102;Müller;Heike;Fröbelstraße;26;12347;Musterstadt-Nord;DE;17.07.2011
+1000103;Fuchs;Jonas;Fröbelstraße;123;12349;Beispieldorf;DE;27.05.2014
+1000104;Ivanova;Björn;Talstraße;73a;12345;Musterstadt;DE;04.01.2011
+1000105;Braun;Mai;Gartenstraße;29;12347;Musterstadt-Nord;DE;08.10.2013
+1000106;Köhler;Piotr;Hauptstraße;67a;12345;Musterstadt;DE;27.12.2013
+1000107;Yılmaz;Ursula;Kirchgasse;57;12349;Beispieldorf;DE;16.03.2018
+1000108;Krüger;Jonas;Am Sägewerk;138;12345;Musterstadt;DE;02.09.2019
+1000109;Nguyen;Piotr;Gartenstraße;126;12345;Musterstadt;DE;31.03.2009
+1000110;Becker;Heike;Goethestraße;107a;12345;Musterstadt;DE;15.05.2018
+1000111;Sauer;Piotr;Schulstraße;108;12345;Musterstadt;DE;19.06.2016
+1000112;Wolf;Hans-Peter;Ahornweg;35;12345;Musterstadt;DE;19.01.2020
+1000113;Schneider;Lukas;Schulstraße;58;12349;Beispieldorf;DE;20.05.2018
+1000114;Graf;Felix;Am Lärchenhang;59;12349;Beispieldorf;DE;24.06.2011
+1000115;Becker;Monika;Kirchgasse;139;12347;Musterstadt-Nord;DE;20.04.2019
+1000116;Busch;Elif;Schützenstraße;127;12349;Beispieldorf;DE;06.10.2019
+1000117;Möller;Thomas;Schulstraße;100;12349;Beispieldorf;DE;29.05.2015
+1000118;Lange;Petra;Brückenstraße;4;12347;Musterstadt-Nord;DE;28.09.2018
+1000119;Voigt;Jonas;Fröbelstraße;82;12349;Beispieldorf;DE;13.04.2017
+1000120;Nowak;Mai;Talstraße;66a;12349;Beispieldorf;DE;10.10.2011
+1000121;Becker;Merle;Goethestraße;117;12345;Musterstadt;DE;02.11.2018
+1000122;Jung;Anna;Hauptstraße;137b;12345;Musterstadt;DE;17.05.2008
+1000123;Jäger;Michael;Rosenweg;104a;12345;Musterstadt;DE;23.09.2014
+1000124;Meyer;Laura;Gartenstraße;122;12345;Musterstadt;DE;15.04.2014
+1000125;Wagner;Sabine;Lindenweg;129;12349;Beispieldorf;DE;20.10.2017
+1000126;;Andreas;Am Lärchenhang;22b;12349;Beispieldorf;DE;25.08.2009
+1000127;Richter;Lena;Wiesengrund;132a;12347;Musterstadt-Nord;DE;04.01.2010
+1000128;Kowalski;Ursula;Birkenallee;78;12345;Musterstadt;DE;02.06.2009
+1000129;Roth;Leon;Talstraße;98;12347;Musterstadt-Nord;DE;28.08.2017
+1000130;Hartmann;Heike;Am Sägewerk;52b;12345;Musterstadt;DE;08.08.2008
+1000131;Schulz;Fatma;Gartenstraße;113;12349;Beispieldorf;DE;14.03.2019
+1000132;Jäger;Felix;Ahornweg;22;12349;Beispieldorf;DE;24.09.2011
+1000133;Busch;Lena;Am Sägewerk;129;12347;Musterstadt-Nord;DE;29.10.2018
+1000134;Schneider;Leon;Brückenstraße;12;12345;Musterstadt;DE;14.06.2010
+1000135;Müller;Thomas;Am Sägewerk;110a;12347;Musterstadt-Nord;DE;12.08.2012
+1000136;Graf;Merle;Mühlenweg;90;12349;Beispieldorf;DE;14.11.2011
+1000137;Hofmann;Heike;Schützenstraße;48a;12347;Musterstadt-Nord;DE;28.09.2011
+1000138;Beck;Merle;Schulstraße;48;12347;Musterstadt-Nord;DE;15.03.2009
+1000139;Fuchs;Jürgen;Bahnhofstraße;71;12347;Musterstadt-Nord;DE;04.04.2018
+1000140;Klein;Jörg;Goethestraße;29b;12349;Beispieldorf;DE;07.03.2020
+1000141;Schubert;Jürgen;Am Sägewerk;90b;12349;Beispieldorf;DE;14.02.2011
+1000142;Jäger;Ursula;Birkenallee;33;12345;Musterstadt;DE;23.03.2015
+1000143;Schulz;Uwe;Lindenweg;118;12345;Musterstadt;DE;02.12.2016
+1000144;Müller;Ewa;Am Gänseberg;113a;12345;Musterstadt;DE;15.07.2012
+1000145;Meier;Käthe;Lindenweg;34b;12347;Musterstadt-Nord;DE;24.12.2017
+1000146;Schmidt;Merle;Schulstraße;18b;12349;Beispieldorf;DE;06.09.2011
+1000147;Roth;Thomas;Gartenstraße;39a;12347;Musterstadt-Nord;DE;11.12.2009
+1000148;Nguyen;Karl-Heinz;Brückenstraße;53b;12349;Beispieldorf;DE;14.10.2016
+1000149;;Tanja;Am Gänseberg;121;12349;Beispieldorf;DE;07.07.2009
+1000150;Zimmermann;Uwe;Lindenweg;131;12347;Musterstadt-Nord;DE;30.04.2015
+1000151;Köhler;Marie;Lindenweg;80a;12349;Beispieldorf;DE;25.06.2013
+1000152;Wolf;Lena;Rosenweg;33;12345;Musterstadt;DE;07.07.2015
+1000153;Hoffmann;Björn;Goethestraße;17;12347;Musterstadt-Nord;DE;17.03.2018
+1000154;Weber;Heike;Am Lärchenhang;39;12347;Musterstadt-Nord;DE;28.05.2017
+1000155;Graf;Anna;Brückenstraße;84;12347;Musterstadt-Nord;DE;10.04.2016
+1000156;Sauer;Lukas;Hauptstraße;86;12347;Musterstadt-Nord;DE;01.05.2010
+1000157;Becker;Ewa;Am LÃ¤rchenhang;20b;12345;Musterstadt;DE;06.12.2010
+1000158;Bergmann;Thomas;Talstraße;105;12347;Musterstadt-Nord;DE;19.02.2018
+1000159;Beck;Heike;Am Gänseberg;8a;12347;Musterstadt-Nord;DE;03.05.2020
+1000160;Koch;Leon;Gartenstraße;114;12345;Musterstadt;DE;30.09.2010
+1000161;Kowalski;Fatma;Kastanienallee;63;12345;Musterstadt;DE;08.05.2020
+1000162;Neumann;Fatma;Lindenweg;72a;12345;Musterstadt;DE;21.06.2012
+1000163;Ivanova;Felix;Birkenallee;15a;12345;Musterstadt;DE;05.02.2021
+1000164;Lange;Björn;Rosenweg;37b;12345;Musterstadt;DE;28.02.2020
+1000165;Schwarz;Petra;Bahnhofstraße;6;12347;Musterstadt-Nord;DE;21.10.2019
+1000166;Berger;Günter;Am Sägewerk;45a;12349;Beispieldorf;DE;09.11.2010
+1000167;Beck;Anna;Am Gänseberg;23;12347;Musterstadt-Nord;DE;12.12.2013
+1000168;Beck;Laura;Am SÃ¤gewerk;58;12347;Musterstadt-Nord;DE;30.09.2008
+1000169;Wagner;Sabine;Am Gänseberg;112;12349;Beispieldorf;DE;05.06.2015
+1000170;Yılmaz;Karl-Heinz;Lindenweg;76b;12347;Musterstadt-Nord;DE;05.03.2010
+1000171;Roth;Mai;Wiesengrund;12;12345;Musterstadt;DE;27.11.2013
+1000172;Schäfer;Mehmet;Kirchgasse;122;12349;Beispieldorf;DE;11.10.2008
+1000173;Pohl;Jörg;Ahornweg;102b;12347;Musterstadt-Nord;DE;28.08.2019
+1000174;Klein;Fatma;Kastanienallee;134a;12345;Musterstadt;DE;10.05.2011
+1000175;Ludwig;Sophie;Birkenallee;104;12345;Musterstadt;DE;16.11.2016
+1000176;Roth;Thomas;Schützenstraße;23;12349;Beispieldorf;DE;17.02.2017
+1000177;Braun;Laura;Rosenweg;15b;12349;Beispieldorf;DE;23.12.2014
+1000178;Lange;Karl-Heinz;Goethestraße;8;12345;Musterstadt;DE;17.04.2009
+1000179;Braun;Stefan;Am Sägewerk;90;12347;Musterstadt-Nord;DE;10.01.2010
+1000180;Berger;Jörg;Kirchgasse;65b;12345;Musterstadt;DE;03.07.2017
+1000181;Dietrich;Lukas;Wiesengrund;65;12347;Musterstadt-Nord;DE;05.09.2019
+1000182;Voigt;Heike;Mühlenweg;2b;12349;Beispieldorf;DE;26.04.2021
+1000183;Keller;Stefan;Schulstraße;7a;12349;Beispieldorf;DE;21.05.2017
+1000184;Meier;Uwe;Bahnhofstraße;49;12347;Musterstadt-Nord;DE;02.09.2018
+1000185;Keller;Mai;Talstraße;96;12347;Musterstadt-Nord;DE;22.08.2010
+1000186;Lange;Dörte;Am Sägewerk;19a;12345;Musterstadt;DE;08.09.2010
+1000187;Zimmermann;Monika;Brückenstraße;106;12349;Beispieldorf;DE;28.06.2012
+1000188;Vogt;Ewa;Fröbelstraße;23;12345;Musterstadt;DE;17.01.2017
+1000189;Schmitt;Paul;Am Lärchenhang;2;12347;Musterstadt-Nord;DE;25.04.2008
+1000190;Ivanova;Leon;Wiesengrund;134b;12347;Musterstadt-Nord;DE;22.09.2017
+1000191;Wagner;Nils;Birkenallee;137b;12347;Musterstadt-Nord;DE;27.01.2009
+1000192;Richter;Dörte;Kastanienallee;36a;12349;Beispieldorf;DE;22.08.2010
+1000193;Koch;Petra;Kirchgasse;1;12347;Musterstadt-Nord;DE;16.11.2020
+1000194;Bauer;Stefan;Lindenweg;131;12345;Musterstadt;DE;08.03.2013
+1000195;Bauer;Hans-Peter;Birkenallee;119;12347;Musterstadt-Nord;DE;19.11.2008
+1000196;Böhm;Elif;Am Lärchenhang;103a;12345;Musterstadt;DE;22.09.2018
+1000197;Becker;Jürgen;Am Gänseberg;29;12349;Beispieldorf;DE;29.04.2010
+1000198;Sauer;Felix;Fröbelstraße;113;12349;Beispieldorf;DE;24.08.2008
+1000199;Busch;Elif;Schützenstraße;64a;12345;Musterstadt;DE;02.05.2011
+1000200;Beck;Julia;Lindenweg;118a;12345;Musterstadt;DE;07.03.2019
+1000201;Richter;Mehmet;Mühlenweg;128;12347;Musterstadt-Nord;DE;31.03.2017
+1000202;Beck;Petra;Kastanienallee;122;12349;Beispieldorf;DE;09.03.2010
+1000203;Lange;Leon;Am Lärchenhang;56a;12345;Musterstadt;DE;01.06.2010
+1000204;Graf;Tanja;Am Sägewerk;32a;12345;Musterstadt;DE;23.04.2019
+1000205;Jäger;Jörg;Am Lärchenhang;108b;12349;Beispieldorf;DE;03.12.2016
+1000206;Pohl;Petra;Am Gänseberg;129b;12349;Beispieldorf;DE;25.11.2015
+1000207;Fuchs;Ewa;Am Sägewerk;107b;12349;Beispieldorf;DE;14.04.2008
+1000208;Arnold;Andreas;Kastanienallee;58b;12345;Musterstadt;DE;17.06.2019
+1000209;Hofmann;Laura;Gartenstraße;76a;12349;Beispieldorf;DE;11.03.2012
+1000210;Frank;Björn;Kastanienallee;14b;12347;Musterstadt-Nord;DE;04.11.2020
+1000211;Ivanova;Giulia;Rosenweg;76;12347;Musterstadt-Nord;DE;03.08.2020
+1000212;Meyer;Günter;Goethestraße;115a;12349;Beispieldorf;DE;26.04.2012
+1000213;Hoffmann;Marie;Talstraße;10;12347;Musterstadt-Nord;DE;29.12.2011
+1000214;Bergmann;Dörte;Am Sägewerk;12;12349;Beispieldorf;DE;19.05.2010
+1000215;Schwarz;Petra;Rosenweg;3b;12349;Beispieldorf;DE;08.12.2008
+1000216;Wagner;Heike;Mühlenweg;47b;12345;Musterstadt;DE;06.05.2018
+1000217;Zimmermann;Ralf;Talstraße;79b;12347;Musterstadt-Nord;DE;17.09.2020
+1000218;Schäfer;Jörg;Mühlenweg;45b;12349;Beispieldorf;DE;20.02.2011
+1000219;Keller;Monika;Am LÃ¤rchenhang;58b;12347;Musterstadt-Nord;DE;03.06.2018
+1000220;Günther;Paul;Fröbelstraße;60;12345;Musterstadt;DE;01.04.2013
+1000221;Hoffmann;Käthe;Am Lärchenhang;94b;12349;Beispieldorf;DE;22.08.2013
+1000222;Busch;Björn;Goethestraße;104;12345;Musterstadt;DE;24.10.2018
+1000223;Yılmaz;Thomas;Mühlenweg;124a;12349;Beispieldorf;DE;01.04.2021
+1000224;Schäfer;Thomas;Kastanienallee;5;12347;Musterstadt-Nord;DE;27.01.2018
+1000225;Schwarz;Tanja;Am Gänseberg;57a;12347;Musterstadt-Nord;DE;29.01.2012
+1000226;Weber;Uwe;Am Gänseberg;122b;12345;Musterstadt;DE;16.04.2019
+1000227;Neumann;Stefan;Am Sägewerk;26a;12349;Beispieldorf;DE;13.09.2018
+1000228;Möller;Stefan;Mühlenweg;40a;12347;Musterstadt-Nord;DE;09.01.2020
+1000229;Werner;Fatma;Rosenweg;71a;12349;Beispieldorf;DE;19.05.2020
+1000230;Berger;Ralf;Rosenweg;124;12345;Musterstadt;DE;21.09.2015
+1000231;Beck;Jürgen;Schulstraße;31;12349;Beispieldorf;DE;01.04.2010
+1000232;Ludwig;Merle;Lindenweg;10a;12347;Musterstadt-Nord;DE;08.09.2019
+1000233;Lorenz;Mehmet;Birkenallee;103;12345;Musterstadt;DE;22.02.2021
+1000234;Richter;Heike;Am Gänseberg;105b;12347;Musterstadt-Nord;DE;15.08.2009
+1000235;Meier;Michael;Birkenallee;18a;12345;Musterstadt;DE;30.01.2015
+1000236;Günther;Andreas;Goethestraße;138;12347;Musterstadt-Nord;DE;11.06.2014
+1000237;Bergmann;Ursula;Kirchgasse;52;12345;Musterstadt;DE;23.05.2010
+1000238;Ivanova;Ewa;Am Sägewerk;33;12345;Musterstadt;DE;23.09.2018
+1000239;Böhm;Giulia;Am Gänseberg;68;12347;Musterstadt-Nord;DE;11.09.2015
+1000240;Schwarz;Ursula;Schützenstraße;98;12349;Beispieldorf;DE;10.08.2018
+1000241;Engel;Stefan;Fröbelstraße;25a;12347;Musterstadt-Nord;DE;05.02.2016
+1000242;Fuchs;Mai;Wiesengrund;21a;12347;Musterstadt-Nord;DE;01.04.2011
+1000243;Jung;Jürgen;Am Sägewerk;134a;12347;Musterstadt-Nord;DE;15.02.2012
+1000244;Arnold;Lukas;Kastanienallee;40;12347;Musterstadt-Nord;DE;21.02.2013
+1000245;Vogt;Käthe;Am Sägewerk;117b;12345;Musterstadt;DE;21.12.2019
+1000246;Yılmaz;Lukas;Ahornweg;3a;12347;Musterstadt-Nord;DE;15.03.2008
+1000247;Voigt;Karl-Heinz;Kastanienallee;60;12347;Musterstadt-Nord;DE;26.03.2017
+1000248;Sauer;Michael;Kirchgasse;42a;12347;Musterstadt-Nord;DE;24.11.2013
+1000249;Pohl;Lena;Kastanienallee;126;12347;Musterstadt-Nord;DE;31.05.2011
+1000250;Engel;Julia;Rosenweg;119;12347;Musterstadt-Nord;DE;11.04.2011
+1000251;Kaya;Elif;Mühlenweg;134;12349;Beispieldorf;DE;31.12.2014
+1000252;Jäger;Anna;Am Sägewerk;31a;12347;Musterstadt-Nord;DE;10.12.2008
+1000253;Koch;Andreas;Kastanienallee;40;12349;Beispieldorf;DE;15.07.2011
+1000254;Becker;Felix;Kastanienallee;87;12345;Musterstadt;DE;14.06.2011
+1000255;Hartmann;Uwe;Fröbelstraße;49b;12349;Beispieldorf;DE;19.10.2015
+1000256;Köhler;Jonas;Kastanienallee;94b;12345;Musterstadt;DE;02.06.2009
+1000257;Zimmermann;Merle;Goethestraße;128b;12345;Musterstadt;DE;08.05.2014
+1000258;Möller;Marie;Fröbelstraße;135b;12349;Beispieldorf;DE;20.03.2016
+1000259;Bauer;Sabine;Lindenweg;56b;12347;Musterstadt-Nord;DE;07.03.2013
+1000260;Hofmann;Heike;Gartenstraße;135;12345;Musterstadt;DE;08.07.2020
+1000261;Schubert;Sabine;Mühlenweg;92a;12349;Beispieldorf;DE;28.09.2011
+1000262;Möller;Paul;Ahornweg;55a;12349;Beispieldorf;DE;23.02.2018
+1000263;Schneider;Käthe;Hauptstraße;9;12347;Musterstadt-Nord;DE;11.01.2011
+1000264;Jäger;Michael;Birkenallee;94b;12345;Musterstadt;DE;30.09.2013
+1000265;Hahn;Petra;Talstraße;90a;12345;Musterstadt;DE;31.01.2013
+1000266;Keller;Mehmet;Lindenweg;57a;12349;Beispieldorf;DE;27.04.2011
+1000267;Ivanova;Andreas;Am Sägewerk;51b;12347;Musterstadt-Nord;DE;08.06.2013
+1000268;Meyer;Michael;Wiesengrund;38a;12349;Beispieldorf;DE;23.06.2012
+1000269;Günther;Heike;Gartenstraße;140b;12345;Musterstadt;DE;31.10.2018
+1000270;Keller;Elif;Rosenweg;28;12349;Beispieldorf;DE;08.03.2013
+1000271;Schmitt;Dörte;Ahornweg;23;12349;Beispieldorf;DE;09.04.2018
+1000272;Zimmermann;Leon;Hauptstraße;72;12347;Musterstadt-Nord;DE;23.10.2016
+1000273;Berger;Käthe;Ahornweg;52;12349;Beispieldorf;DE;12.01.2011
+1000274;Schulz;Heike;Am Sägewerk;41;12345;Musterstadt;DE;15.12.2019
+1000275;Lehmann;Michael;Kastanienallee;60b;12347;Musterstadt-Nord;DE;01.08.2008
+1000276;Werner;Laura;Schützenstraße;57;12347;Musterstadt-Nord;DE;21.12.2011
+1000277;Jäger;Ewa;Fröbelstraße;84a;12349;Beispieldorf;DE;29.01.2017
+1000278;Wagner;Karl-Heinz;Bahnhofstraße;100b;12347;Musterstadt-Nord;DE;13.07.2014
+1000279;Krüger;Ewa;Brückenstraße;74a;12347;Musterstadt-Nord;DE;08.08.2014
+1000280;Möller;Jonas;Gartenstraße;117;12349;Beispieldorf;DE;05.09.2011
+1000281;Hahn;Lukas;Schulstraße;46;12345;Musterstadt;DE;10.12.2014
+1000282;Schmitt;Anna;Am Gänseberg;31;12347;Musterstadt-Nord;DE;04.09.2013
+1000283;Werner;Marie;Ahornweg;72b;12345;Musterstadt;DE;23.02.2012
+1000284;Thomas;Sophie;Ahornweg;46a;12349;Beispieldorf;DE;01.02.2010
+1000285;Ivanova;Julia;Bahnhofstraße;28b;12349;Beispieldorf;DE;06.11.2018
+1000286;Wolf;Lena;Brückenstraße;50;12349;Beispieldorf;DE;05.06.2018
+1000287;Horn;Mehmet;Hauptstraße;30;12347;Musterstadt-Nord;DE;04.10.2020
+1000288;Werner;Ralf;TalstraÃe;138;12349;Beispieldorf;DE;10.06.2015
+1000289;Voigt;Piotr;Lindenweg;128;12347;Musterstadt-Nord;DE;15.10.2014
+1000290;Rossi;Monika;Talstraße;37;12347;Musterstadt-Nord;DE;07.08.2012
+1000291;Lange;Günter;Gartenstraße;83;12349;Beispieldorf;DE;16.03.2014
+1000292;Hoffmann;Lukas;Brückenstraße;63;12345;Musterstadt;DE;06.08.2015
+1000293;Wagner;Sabine;Schulstraße;8a;12345;Musterstadt;DE;08.08.2016
+1000294;Berger;Mai;Wiesengrund;25a;12349;Beispieldorf;DE;21.07.2018
+1000295;Schröder;Dörte;Brückenstraße;90b;12345;Musterstadt;DE;23.04.2010
+1000296;Hoffmann;Lukas;Mühlenweg;84b;12349;Beispieldorf;DE;13.12.2019
+1000297;Jäger;Heike;Am Sägewerk;106;12347;Musterstadt-Nord;DE;26.07.2011
+1000298;Vogt;Ewa;Lindenweg;88;12347;Musterstadt-Nord;DE;20.09.2020
+1000299;Kowalski;Marie;Mühlenweg;98;12349;Beispieldorf;DE;11.01.2010
+1000300;Schmidt;Merle;Rosenweg;23b;12347;Musterstadt-Nord;DE;13.06.2019
+1000301;Wagner;Anna;Brückenstraße;16;12345;Musterstadt;DE;23.07.2020
+1000302;Zimmermann;Günter;Am Lärchenhang;93a;12349;Beispieldorf;DE;25.10.2010
+1000303;Müller;Ralf;Am Gänseberg;109b;12345;Musterstadt;DE;04.03.2019
+1000304;Koch;Andreas;Goethestraße;21b;12347;Musterstadt-Nord;DE;06.08.2018
+1000305;Günther;Marie;Bahnhofstraße;78b;12345;Musterstadt;DE;12.08.2018
+1000306;Zimmermann;Piotr;Mühlenweg;45b;12345;Musterstadt;DE;17.04.2016
+1000307;Klein;Marie;Rosenweg;14;12349;Beispieldorf;DE;04.10.2011
+1000308;Lehmann;Elif;Fröbelstraße;78a;12347;Musterstadt-Nord;DE;30.09.2016
+1000309;Schmidt;Günter;Schulstraße;136a;12347;Musterstadt-Nord;DE;24.01.2018
+1000310;Bauer;Uwe;Talstraße;136;12349;Beispieldorf;DE;08.12.2015
+1000311;Böhm;Sabine;Birkenallee;86;12349;Beispieldorf;DE;22.09.2013
+1000312;Horn;Hans-Peter;Kirchgasse;50b;12347;Musterstadt-Nord;DE;10.01.2015
+1000313;Koch;Nils;Gartenstraße;32;12349;Beispieldorf;DE;30.11.2010
+1000314;Hartmann;Stefan;Am Sägewerk;48;12349;Beispieldorf;DE;10.08.2014
+1000315;Schubert;Jonas;Lindenweg;117;12349;Beispieldorf;DE;09.10.2013
+1000316;Krause;Merle;SchulstraÃe;139a;12345;Musterstadt;DE;20.05.2010
+1000317;Hoffmann;Laura;Birkenallee;27;12349;Beispieldorf;DE;24.10.2020
+1000318;MÃ¼ller;Elif;Lindenweg;139;12349;Beispieldorf;DE;24.10.2018
+1000319;Richter;Felix;Gartenstraße;77a;12347;Musterstadt-Nord;DE;29.11.2018
+1000320;Ludwig;Petra;Bahnhofstraße;87;12347;Musterstadt-Nord;DE;30.09.2012
+1000321;Lehmann;Laura;Ahornweg;39b;12349;Beispieldorf;DE;29.10.2008
+1000322;Schmitt;Ewa;Fröbelstraße;57;12345;Musterstadt;DE;26.07.2015
+1000323;Pohl;Thomas;Mühlenweg;140;12347;Musterstadt-Nord;DE;08.01.2009
+1000324;Müller;Anna;Hauptstraße;125;12345;Musterstadt;DE;09.01.2012
+1000325;Hahn;Anna;Lindenweg;78;12349;Beispieldorf;DE;04.07.2020
+1000326;Thomas;Günter;Am Gänseberg;12;12345;Musterstadt;DE;12.09.2012
+1000327;Richter;Marie;Talstraße;117;12347;Musterstadt-Nord;DE;20.01.2020
+1000328;Sauer;Michael;Kirchgasse;106;12345;Musterstadt;DE;25.08.2009
+1000329;Schwarz;Thomas;Fröbelstraße;14a;12349;Beispieldorf;DE;01.09.2021
+1000330;Graf;Karl-Heinz;Am LÃ¤rchenhang;96;12345;Musterstadt;DE;16.01.2016
+1000331;Lehmann;Julia;Kastanienallee;44b;12349;Beispieldorf;DE;26.03.2017
+1000332;Vogel;Anna;Am Sägewerk;122a;12345;Musterstadt;DE;08.08.2017
+1000333;Köhler;Julia;Mühlenweg;116a;12347;Musterstadt-Nord;DE;11.07.2020
+1000334;Dietrich;Anna;Am Lärchenhang;48;12349;Beispieldorf;DE;02.08.2009
+1000335;Werner;Julia;Schützenstraße;70b;12347;Musterstadt-Nord;DE;13.07.2015
+1000336;Werner;Michael;Ahornweg;30a;12345;Musterstadt;DE;10.03.2015
+1000337;Graf;Julia;Rosenweg;17;12349;Beispieldorf;DE;18.10.2009
+1000338;Krüger;Jörg;Brückenstraße;20;12345;Musterstadt;DE;06.07.2010
+1000339;Horn;Jonas;Goethestraße;86a;12345;Musterstadt;DE;26.11.2018
+1000340;Krüger;Stefan;Brückenstraße;34;12347;Musterstadt-Nord;DE;31.01.2013
+1000341;Bergmann;Günter;Brückenstraße;13;12347;Musterstadt-Nord;DE;23.03.2018
+1000342;Busch;Ursula;Ahornweg;9;12345;Musterstadt;DE;12.05.2016
+1000343;Wolf;Lena;Am Gänseberg;137;12349;Beispieldorf;DE;27.01.2017
+1000344;Müller;Uwe;Wiesengrund;82;12345;Musterstadt;DE;19.05.2019
+1000345;Pohl;Marie;Wiesengrund;92;12345;Musterstadt;DE;21.08.2021
+1000346;Schubert;Paul;Rosenweg;102;12345;Musterstadt;DE;29.08.2016
+1000347;Frank;Giulia;Lindenweg;37;12349;Beispieldorf;DE;13.10.2019
+1000348;Frank;Björn;Bahnhofstraße;78b;12347;Musterstadt-Nord;DE;17.07.2020
+1000349;Günther;Lukas;Hauptstraße;1;12345;Musterstadt;DE;07.08.2018
+1000350;Schneider;Stefan;Mühlenweg;96b;12349;Beispieldorf;DE;27.08.2011
+1000351;Krüger;Uwe;Am Gänseberg;25b;12349;Beispieldorf;DE;27.03.2015
+1000352;Lange;Heike;Schulstraße;129;12345;Musterstadt;DE;16.10.2019
+1000353;Schwarz;Michael;Mühlenweg;57;12349;Beispieldorf;DE;23.11.2014
+1000354;Schmidt;Sabine;Bahnhofstraße;17;12347;Musterstadt-Nord;DE;11.10.2010
+1000355;Krause;Karl-Heinz;Am Sägewerk;4b;12345;Musterstadt;DE;27.04.2014
+1000356;Dietrich;Petra;Mühlenweg;81;12347;Musterstadt-Nord;DE;28.08.2019
+1000357;Kaya;Paul;Schützenstraße;49;12347;Musterstadt-Nord;DE;08.01.2012
+1000358;Schubert;Björn;Am Lärchenhang;32;12349;Beispieldorf;DE;31.03.2014
+1000359;Fischer;Hans-Peter;Bahnhofstraße;18a;12345;Musterstadt;DE;31.07.2016
+1000360;Wolf;Elif;Hauptstraße;9a;12349;Beispieldorf;DE;04.02.2018
+1000361;Kaya;Giulia;Ahornweg;139b;12349;Beispieldorf;DE;10.08.2020
+1000362;Sauer;Sabine;Am Sägewerk;7;12349;Beispieldorf;DE;08.08.2017
+1000363;Nguyen;Fatma;Wiesengrund;109b;12345;Musterstadt;DE;24.12.2013
+1000364;Schmitt;Björn;BrÃ¼ckenstraÃe;94a;12349;Beispieldorf;DE;09.09.2009
+1000365;Frank;Dörte;Gartenstraße;89;12347;Musterstadt-Nord;DE;22.09.2014
+1000366;Hahn;Mehmet;Ahornweg;81;12349;Beispieldorf;DE;20.08.2013
+1000367;Rossi;Hans-Peter;Ahornweg;47;12349;Beispieldorf;DE;08.12.2020
+1000368;Vogt;Ralf;Wiesengrund;69b;12345;Musterstadt;DE;05.05.2009
+1000369;Lange;Lena;Kirchgasse;30;12347;Musterstadt-Nord;DE;04.07.2013
+1000370;Frank;Laura;Lindenweg;81b;12345;Musterstadt;DE;16.02.2017
+1000371;Schubert;Thomas;Am Sägewerk;100;12347;Musterstadt-Nord;DE;27.03.2011
+1000372;Berger;Lena;Rosenweg;122;12345;Musterstadt;DE;02.08.2021
+1000373;Kühn;Fatma;Gartenstraße;42a;12347;Musterstadt-Nord;DE;04.10.2008
+1000374;Müller;Mehmet;Am Gänseberg;114;12345;Musterstadt;DE;27.06.2012
+1000375;Voigt;Hans-Peter;Gartenstraße;22a;12347;Musterstadt-Nord;DE;28.10.2016
+1000376;Lehmann;Julia;Kirchgasse;6;12349;Beispieldorf;DE;16.05.2018
+1000377;Werner;Karl-Heinz;Fröbelstraße;31;12349;Beispieldorf;DE;20.12.2013
+1000378;Graf;Julia;Kirchgasse;95b;12347;Musterstadt-Nord;DE;25.03.2008
+1000379;Arnold;Ewa;Talstraße;102;12345;Musterstadt;DE;24.05.2021
+1000380;Meyer;Tanja;Rosenweg;34b;12347;Musterstadt-Nord;DE;09.01.2012
+1000381;Günther;Merle;Rosenweg;111;12349;Beispieldorf;DE;30.11.2013
+1000382;Roth;Felix;Mühlenweg;127;12347;Musterstadt-Nord;DE;30.07.2020
+1000383;Wolf;Felix;Fröbelstraße;29;12347;Musterstadt-Nord;DE;05.02.2010
+1000384;Lorenz;Paul;Hauptstraße;73;12347;Musterstadt-Nord;DE;29.03.2021
+1000385;Hoffmann;Heike;Brückenstraße;83;12345;Musterstadt;DE;04.07.2021
+1000386;Köhler;Mehmet;Am Lärchenhang;66;12345;Musterstadt;DE;31.12.2009
+1000387;Böhm;Ralf;Wiesengrund;100a;12347;Musterstadt-Nord;DE;18.06.2021
+1000388;Hartmann;Ewa;Schützenstraße;95b;12345;Musterstadt;DE;21.07.2017
+1000389;Schubert;Günter;Brückenstraße;64b;12349;Beispieldorf;DE;01.10.2020
+1000390;Lorenz;Sophie;Wiesengrund;46;12345;Musterstadt;DE;13.11.2009
+1000391;Graf;Piotr;Brückenstraße;81b;12349;Beispieldorf;DE;11.12.2013
+1000392;Thomas;Mehmet;Kastanienallee;125;12349;Beispieldorf;DE;15.10.2014
+1000393;Klein;Jürgen;Fröbelstraße;109;12345;Musterstadt;DE;02.06.2011
+1000394;Jäger;Karl-Heinz;Fröbelstraße;6a;12347;Musterstadt-Nord;DE;12.08.2014
+1000395;Vogt;Fatma;Talstraße;3;12345;Musterstadt;DE;12.02.2019
+1000396;Kowalski;Merle;Schützenstraße;122;12349;Beispieldorf;DE;11.10.2015
+1000397;Fuchs;Karl-Heinz;Schützenstraße;6;12349;Beispieldorf;DE;11.07.2018
+1000398;Hofmann;Karl-Heinz;Lindenweg;124;12349;Beispieldorf;DE;04.07.2011
+1000399;Köhler;Thomas;Schützenstraße;127;12345;Musterstadt;DE;27.06.2020
+1000400;Böhm;Ursula;Talstraße;91;12347;Musterstadt-Nord;DE;24.07.2019
+1000401;Bauer;Ursula;Wiesengrund;130a;12349;Beispieldorf;DE;27.02.2016
+1000402;Neumann;Ewa;Goethestraße;108;12345;Musterstadt;DE;09.04.2017
+1000403;Roth;Ursula;Goethestraße;93;12347;Musterstadt-Nord;DE;22.03.2008
+1000404;Vogel;Käthe;Talstraße;89;12349;Beispieldorf;DE;09.09.2021
+1000405;Nguyen;Heike;Brückenstraße;55;12349;Beispieldorf;DE;01.01.2015
+1000406;Müller;Mai;Mühlenweg;115;12349;Beispieldorf;DE;08.08.2015
+1000407;Schubert;Fatma;Wiesengrund;26;12347;Musterstadt-Nord;DE;02.11.2009
+1000408;Schwarz;Dörte;Fröbelstraße;107;12347;Musterstadt-Nord;DE;07.11.2010
+1000409;Ivanova;Petra;Wiesengrund;34b;12349;Beispieldorf;DE;07.10.2012
+1000410;Voigt;Petra;Bahnhofstraße;41b;12347;Musterstadt-Nord;DE;29.06.2021
+1000411;Keller;Sophie;Mühlenweg;95b;12345;Musterstadt;DE;22.09.2019
+1000412;Meyer;Fatma;Mühlenweg;90;12345;Musterstadt;DE;16.10.2018
+1000413;Meyer;Piotr;Kirchgasse;102;12347;Musterstadt-Nord;DE;22.03.2014
+1000414;Schneider;Jörg;Mühlenweg;137;12345;Musterstadt;DE;12.08.2012
+1000415;Bauer;Uwe;Birkenallee;24;12347;Musterstadt-Nord;DE;09.10.2011
+1000416;Sauer;Petra;Schützenstraße;83;12345;Musterstadt;DE;28.02.2009
+1000417;Bauer;Andreas;Kirchgasse;5;12347;Musterstadt-Nord;DE;10.06.2020
+1000418;;Marie;Kastanienallee;75;12347;Musterstadt-Nord;DE;25.10.2018
+1000419;Werner;Merle;Ahornweg;72a;12349;Beispieldorf;DE;28.04.2019
+1000420;Nowak;Mehmet;Am Gänseberg;106b;12349;Beispieldorf;DE;26.01.2020
+1000421;Lange;Julia;Hauptstraße;72;12345;Musterstadt;DE;19.10.2014
+1000422;Schröder;Laura;Am Sägewerk;45;12345;Musterstadt;DE;09.11.2010
+1000423;Thomas;Käthe;Goethestraße;120a;12345;Musterstadt;DE;22.12.2008
+1000424;Bauer;Lena;Talstraße;80;12345;Musterstadt;DE;06.10.2018
+1000425;Jäger;Sabine;Am Sägewerk;86;12345;Musterstadt;DE;15.08.2018
+1000426;Roth;Marie;Lindenweg;33;;Beispieldorf;DE;05.10.2014
+1000427;Wagner;Günter;Mühlenweg;15b;12345;Musterstadt;DE;21.07.2016
+1000428;Schmidt;Mai;Kastanienallee;106;12345;Musterstadt;DE;11.08.2016
+1000429;Fischer;Mai;Kastanienallee;26;12347;Musterstadt-Nord;DE;08.08.2019
+1000430;Vogt;Dörte;Schulstraße;80b;12345;Musterstadt;DE;09.01.2016
+1000431;Schmitt;Karl-Heinz;Schützenstraße;89;12345;Musterstadt;DE;14.07.2009
+1000432;Krause;Andreas;Kirchgasse;59a;12345;Musterstadt;DE;13.10.2018
+1000433;Fuchs;Hans-Peter;Hauptstraße;51;12345;Musterstadt;DE;28.11.2012
+1000434;Ivanova;Merle;Rosenweg;96;12345;Musterstadt;DE;23.09.2017
+1000435;Vogel;Monika;Talstraße;64;12345;Musterstadt;DE;26.05.2019
+1000436;Schulz;Jürgen;Lindenweg;121b;12345;Musterstadt;DE;29.05.2019
+1000437;Rossi;Mai;Goethestraße;96a;12349;Beispieldorf;DE;06.01.2012
+1000438;Möller;Heike;Am Lärchenhang;41;12347;Musterstadt-Nord;DE;25.11.2009
+1000439;Fischer;Hans-Peter;Talstraße;70a;12347;Musterstadt-Nord;DE;27.11.2017
+1000440;Frank;Jörg;Gartenstraße;85;12347;Musterstadt-Nord;DE;10.04.2012
+1000441;Schubert;Fatma;Lindenweg;81;12347;Musterstadt-Nord;DE;12.09.2012
+1000442;Neumann;Ralf;Ahornweg;8;12347;Musterstadt-Nord;DE;17.11.2010
+1000443;Werner;Mehmet;Kastanienallee;101a;12349;Beispieldorf;DE;05.06.2009
+1000444;Beck;Lukas;Fröbelstraße;28;12345;Musterstadt;DE;02.02.2010
+1000445;Krüger;Jonas;Rosenweg;133;12345;Musterstadt;DE;19.03.2017
+1000446;Hahn;Giulia;Mühlenweg;34b;12345;Musterstadt;DE;17.07.2009
+1000447;Vogt;Giulia;Schulstraße;53;12345;Musterstadt;DE;24.07.2011
+1000448;Fuchs;Mai;Am Sägewerk;11;12347;Musterstadt-Nord;DE;11.10.2015
+1000449;Krause;Björn;Ahornweg;75;12349;Beispieldorf;DE;23.03.2017
+1000450;Weber;Anna;Am Lärchenhang;50a;12349;Beispieldorf;DE;14.08.2013
+1000451;Lorenz;Jürgen;Brückenstraße;32b;12345;Musterstadt;DE;27.09.2009
+1000452;Jäger;Paul;Bahnhofstraße;97;12345;Musterstadt;DE;08.05.2013
+1000453;Lorenz;Ewa;GartenstraÃe;54b;12349;Beispieldorf;DE;16.09.2010
+1000454;Kowalski;Sabine;Gartenstraße;106;12345;Musterstadt;DE;10.01.2020
+1000455;Schmidt;Michael;Kirchgasse;129b;12349;Beispieldorf;DE;22.06.2008
+1000456;Kühn;Sophie;Talstraße;35;12347;Musterstadt-Nord;DE;06.09.2019
+1000457;Engel;Leon;Brückenstraße;7;12349;Beispieldorf;DE;07.06.2013
+1000458;Werner;Andreas;Lindenweg;45b;12345;Musterstadt;DE;19.05.2019
+1000459;Kaya;Piotr;Am LÃ¤rchenhang;97;12347;Musterstadt-Nord;DE;24.06.2017
+1000460;Schubert;Julia;Fröbelstraße;6a;12345;Musterstadt;DE;25.09.2014
+1000461;Voigt;Björn;Hauptstraße;4b;12345;Musterstadt;DE;27.01.2017
+1000462;Berger;Tanja;Rosenweg;99a;12347;Musterstadt-Nord;DE;06.08.2009
+1000463;Braun;Karl-Heinz;Mühlenweg;99b;12345;Musterstadt;DE;14.10.2017
+1000464;Klein;Julia;Kirchgasse;42;12347;Musterstadt-Nord;DE;14.08.2016
+1000465;Lange;Ewa;Am Sägewerk;21b;12349;Beispieldorf;DE;20.09.2011
+1000466;Sauer;Tanja;Brückenstraße;129b;12347;Musterstadt-Nord;DE;27.11.2014
+1000467;Busch;Ursula;Lindenweg;28b;12349;Beispieldorf;DE;12.01.2014
+1000468;Klein;Piotr;Fröbelstraße;47b;12345;Musterstadt;DE;19.09.2020
+1000469;Nowak;Sabine;Hauptstraße;61a;12347;Musterstadt-Nord;DE;18.03.2008
+1000470;Thomas;Mehmet;Talstraße;81;12347;Musterstadt-Nord;DE;27.06.2016
+1000471;Schneider;Paul;Gartenstraße;1;12347;Musterstadt-Nord;DE;09.01.2009
+1000472;Kowalski;Julia;Goethestraße;9;12349;Beispieldorf;DE;04.10.2014
+1000473;Köhler;Andreas;Wiesengrund;30a;12345;Musterstadt;DE;29.09.2012
+1000474;Sauer;Elif;Kastanienallee;17;12349;Beispieldorf;DE;08.08.2020
+1000475;Keller;Julia;Kirchgasse;67;12345;Musterstadt;DE;01.07.2010
+1000476;Meier;Sabine;Rosenweg;33b;12347;Musterstadt-Nord;DE;12.11.2016
+1000477;Kowalski;Günter;Am Sägewerk;123;12347;Musterstadt-Nord;DE;12.06.2016
+1000478;Fuchs;Karl-Heinz;Lindenweg;136;12347;Musterstadt-Nord;DE;16.04.2020
+1000479;Wagner;Lukas;Schulstraße;83b;12345;Musterstadt;DE;06.04.2018
+1000480;Vogt;Ursula;Mühlenweg;132;12345;Musterstadt;DE;22.01.2017
+1000481;Meier;Lena;Mühlenweg;126b;12345;Musterstadt;DE;28.02.2021
+1000482;Yılmaz;Ewa;Mühlenweg;47a;12347;Musterstadt-Nord;DE;10.09.2014
+1000483;Hartmann;Anna;Mühlenweg;47b;12349;Beispieldorf;DE;10.06.2020
+1000484;Werner;Jürgen;Mühlenweg;11;12347;Musterstadt-Nord;DE;20.12.2009
+1000485;Bergmann;Nils;Fröbelstraße;81b;12349;Beispieldorf;DE;27.01.2020
+1000486;Sauer;Jürgen;Ahornweg;66;12345;Musterstadt;DE;21.12.2016
+1000487;Werner;Laura;Birkenallee;109;12345;Musterstadt;DE;15.01.2014
+1000488;Engel;Julia;Ahornweg;105;12349;Beispieldorf;DE;20.02.2016
+1000489;Böhm;Nils;Am Sägewerk;73b;12347;Musterstadt-Nord;DE;22.03.2010
+1000490;Voigt;Andreas;Am Sägewerk;69;12347;Musterstadt-Nord;DE;26.08.2021
+1000491;Bergmann;Mai;Wiesengrund;47a;12349;Beispieldorf;DE;07.04.2019
+1000492;Schubert;Dörte;Brückenstraße;127;12349;Beispieldorf;DE;22.01.2011
+1000493;Ludwig;Anna;Goethestraße;137;12347;Musterstadt-Nord;DE;06.04.2012
+1000494;Krüger;Paul;Schützenstraße;127a;12345;Musterstadt;DE;16.07.2010
+1000495;Graf;Leon;Bahnhofstraße;92;12347;Musterstadt-Nord;DE;10.09.2014
+1000496;Kaya;Mehmet;Schulstraße;65;12345;Musterstadt;DE;24.05.2016
+1000497;Engel;Sophie;Schulstraße;102a;12345;Musterstadt;DE;06.08.2011
+1000498;Wagner;Leon;Goethestraße;4;12347;Musterstadt-Nord;DE;20.08.2017
+1000499;Hartmann;Karl-Heinz;Fröbelstraße;27b;12345;Musterstadt;DE;05.04.2021
+1000500;Schubert;Marie;Fröbelstraße;16b;12347;Musterstadt-Nord;DE;28.10.2014
+1000501;Nowak;Paul;Schützenstraße;48;12345;Musterstadt;DE;01.07.2015
+1000502;Lange;Karl-Heinz;Schulstraße;31;12345;Musterstadt;DE;30.12.2017
+1000503;Yılmaz;Fatma;Mühlenweg;112;12347;Musterstadt-Nord;DE;30.09.2019
+1000504;Böhm;Thomas;Am Lärchenhang;103b;12349;Beispieldorf;DE;16.02.2012
+1000505;Meyer;Ursula;Ahornweg;61;12345;Musterstadt;DE;25.03.2014
+1000506;Meier;Jörg;Bahnhofstraße;3;12347;Musterstadt-Nord;DE;18.12.2011
+1000507;Yılmaz;Julia;Schützenstraße;95;12345;Musterstadt;DE;14.02.2019
+1000508;Bauer;Käthe;Kirchgasse;117a;12347;Musterstadt-Nord;DE;29.01.2011
+1000509;Jäger;Marie;Talstraße;123;12347;Musterstadt-Nord;DE;10.03.2020
+1000510;Klein;Björn;Brückenstraße;58a;12347;Musterstadt-Nord;DE;21.10.2011
+1000511;Fuchs;Felix;SchÃ¼tzenstraÃe;39;12345;Musterstadt;DE;01.05.2010
+1000512;Arnold;Felix;Talstraße;33;12345;Musterstadt;DE;28.02.2015
+1000513;Engel;Monika;Fröbelstraße;106b;12347;Musterstadt-Nord;DE;07.07.2013
+1000514;Kowalski;Uwe;Ahornweg;128b;12347;Musterstadt-Nord;DE;10.01.2020
+1000515;Keller;Mai;Rosenweg;93;12345;Musterstadt;DE;26.03.2011
+1000516;Neumann;Petra;Gartenstraße;58;12345;Musterstadt;DE;18.03.2011
+1000517;Wagner;Sabine;Hauptstraße;109;12349;Beispieldorf;DE;16.01.2021
+1000518;Horn;Piotr;Brückenstraße;121a;12349;Beispieldorf;DE;18.04.2008
+1000519;Rossi;Elif;Am Gänseberg;70;12347;Musterstadt-Nord;DE;22.10.2010
+1000520;Hoffmann;Paul;Birkenallee;28;12345;Musterstadt;DE;12.07.2021
+1000521;Yılmaz;Sophie;Am Sägewerk;12b;12349;Beispieldorf;DE;28.01.2009
+1000522;Weber;Günter;HauptstraÃe;98a;12345;Musterstadt;DE;13.08.2011
+1000523;Werner;Merle;BahnhofstraÃe;100;12347;Musterstadt-Nord;DE;11.08.2021
+1000524;Hoffmann;Hans-Peter;Rosenweg;91;12349;Beispieldorf;DE;02.05.2018
+1000525;Popescu;Piotr;Rosenweg;22a;12347;Musterstadt-Nord;DE;23.11.2013
+1000526;Richter;Julia;Wiesengrund;137a;12347;Musterstadt-Nord;DE;16.01.2012
+1000527;Weber;Nils;Schulstraße;55;12347;Musterstadt-Nord;DE;12.07.2016
+1000528;Krause;Stefan;Wiesengrund;108b;12349;Beispieldorf;DE;16.02.2012
+1000529;Schwarz;Jonas;Gartenstraße;20b;12349;Beispieldorf;DE;05.02.2015
+1000530;Sauer;Thomas;Ahornweg;43b;12347;Musterstadt-Nord;DE;22.10.2015
+1000531;Graf;Ewa;Talstraße;30;12349;Beispieldorf;DE;14.05.2016
+1000532;Roth;Dörte;Kastanienallee;140;12347;Musterstadt-Nord;DE;13.01.2021
+1000533;Berger;Fatma;Brückenstraße;69;12349;Beispieldorf;DE;01.06.2013
+1000534;Schubert;Monika;Am Lärchenhang;14b;12349;Beispieldorf;DE;03.10.2016
+1000535;Zimmermann;Lena;Hauptstraße;112;12345;Musterstadt;DE;11.03.2020
+1000536;Graf;Nils;HauptstraÃe;27;12345;Musterstadt;DE;02.10.2010
+1000537;Beck;Jürgen;Schützenstraße;97;12349;Beispieldorf;DE;12.01.2012
+1000538;Rossi;Dörte;Hauptstraße;138;12349;Beispieldorf;DE;02.06.2011
+1000539;Ludwig;Karl-Heinz;Fröbelstraße;112b;12349;Beispieldorf;DE;10.08.2013
+1000540;Bergmann;Paul;Am Lärchenhang;110;;Beispieldorf;DE;10.06.2009
+1000541;Jung;Günter;BahnhofstraÃe;131;12345;Musterstadt;DE;18.07.2021
+1000542;Dietrich;Ralf;Hauptstraße;85;12349;Beispieldorf;DE;19.03.2015
+1000543;Kowalski;Sophie;Gartenstraße;13a;12345;Musterstadt;DE;26.02.2014
+1000544;Pohl;Tanja;Mühlenweg;116;12345;Musterstadt;DE;02.08.2016
+1000545;Kühn;Felix;Schützenstraße;78;12345;Musterstadt;DE;23.12.2016
+1000546;Krüger;Julia;Talstraße;112;12345;Musterstadt;DE;14.04.2012
+1000547;Jung;Piotr;Schulstraße;82;12345;Musterstadt;DE;29.09.2010
+1000548;Dietrich;Elif;Gartenstraße;4;12345;Musterstadt;DE;19.03.2012
+1000549;Ivanova;Dörte;Talstraße;54b;12345;Musterstadt;DE;11.01.2015
+1000550;Dietrich;Sabine;Brückenstraße;27;12349;Beispieldorf;DE;21.06.2010
+1000551;Wagner;Piotr;Schützenstraße;131;12349;Beispieldorf;DE;11.02.2014
+1000552;Klein;Marie;Kirchgasse;29;12349;Beispieldorf;DE;19.10.2008
+1000553;Bauer;Hans-Peter;Brückenstraße;74;12349;Beispieldorf;DE;15.04.2019
+1000554;Kühn;Laura;Brückenstraße;62;12349;Beispieldorf;DE;27.09.2011
+1000555;Meyer;Lena;Kirchgasse;121;12347;Musterstadt-Nord;DE;21.09.2020
+1000556;Rossi;Nils;Rosenweg;78;12345;Musterstadt;DE;11.11.2018
+1000557;Beck;Käthe;Mühlenweg;71b;12349;Beispieldorf;DE;04.12.2011
+1000558;Schwarz;Mai;Mühlenweg;3a;12347;Musterstadt-Nord;DE;15.05.2011
+1000559;Wagner;Stefan;Schützenstraße;91;12345;Musterstadt;DE;02.02.2011
+1000560;Frank;Nils;Am Lärchenhang;26;12347;Musterstadt-Nord;DE;20.12.2014
+1000561;Neumann;Käthe;Am Lärchenhang;112;12345;Musterstadt;DE;29.11.2017
+1000562;Keller;Marie;Goethestraße;96;12349;Beispieldorf;DE;21.10.2016
+1000563;Werner;Käthe;Am Sägewerk;131;12345;Musterstadt;DE;26.03.2011
+1000564;Berger;Anna;Kirchgasse;40;12345;Musterstadt;DE;16.11.2018
+1000565;Köhler;Uwe;Am Lärchenhang;124;12347;Musterstadt-Nord;DE;02.11.2013
+1000566;Schwarz;Lena;Kastanienallee;32a;12349;Beispieldorf;DE;22.02.2012
+1000567;Fuchs;Mai;Schützenstraße;38;12347;Musterstadt-Nord;DE;11.09.2010
+1000568;Roth;Sophie;Am Sägewerk;78;12345;Musterstadt;DE;15.12.2015
+1000569;Frank;Mehmet;Wiesengrund;36;12347;Musterstadt-Nord;DE;12.07.2009
+1000570;Popescu;Käthe;Fröbelstraße;47b;12347;Musterstadt-Nord;DE;24.10.2013
+1000571;Becker;Merle;Am LÃ¤rchenhang;108;12349;Beispieldorf;DE;13.08.2013
+1000572;Braun;Ewa;Brückenstraße;58;12347;Musterstadt-Nord;DE;08.11.2019
+1000573;Bergmann;Felix;Am Sägewerk;122b;12345;Musterstadt;DE;12.07.2020
+1000574;Arnold;Felix;Kirchgasse;75;12345;Musterstadt;DE;10.07.2009
+1000575;Schmitt;Leon;Talstraße;108;12345;Musterstadt;DE;01.05.2009
+1000576;Weber;Björn;Birkenallee;11;12345;Musterstadt;DE;21.05.2019
+1000577;Neumann;Petra;Schulstraße;111a;12349;Beispieldorf;DE;27.10.2017
+1000578;Becker;Monika;Kirchgasse;15;12349;Beispieldorf;DE;01.11.2017
+1000579;Frank;Paul;Rosenweg;57a;12349;Beispieldorf;DE;14.05.2020
+1000580;Voigt;Ursula;Ahornweg;54;12347;Musterstadt-Nord;DE;20.10.2008
+1000581;Meier;Thomas;Am LÃ¤rchenhang;114;12347;Musterstadt-Nord;DE;04.07.2016
+1000582;Schubert;Ralf;Brückenstraße;137a;12347;Musterstadt-Nord;DE;29.09.2020
+1000583;Schmidt;Petra;Birkenallee;65b;12347;Musterstadt-Nord;DE;19.11.2014
+1000584;Günther;Björn;Am Gänseberg;67;12347;Musterstadt-Nord;DE;08.11.2010
+1000585;Köhler;Felix;Rosenweg;139;12345;Musterstadt;DE;13.06.2010
+1000586;Voigt;Sophie;Brückenstraße;8;12347;Musterstadt-Nord;DE;10.07.2014
+1000587;Hahn;Uwe;Am Sägewerk;129b;12345;Musterstadt;DE;20.09.2010
+1000588;Thomas;Julia;Kirchgasse;114a;12349;Beispieldorf;DE;23.11.2015
+1000589;Hahn;Dörte;Mühlenweg;21a;12347;Musterstadt-Nord;DE;30.04.2011
+1000590;Schmidt;Jürgen;Gartenstraße;47a;12349;Beispieldorf;DE;16.09.2010
+1000591;Schröder;Sophie;Ahornweg;121;12347;Musterstadt-Nord;DE;04.09.2017
+1000592;Bergmann;Piotr;Mühlenweg;12;12349;Beispieldorf;DE;03.03.2017
+1000593;Neumann;Hans-Peter;Schützenstraße;75a;12349;Beispieldorf;DE;22.03.2021
+1000594;Nguyen;Ewa;Am Sägewerk;133b;12345;Musterstadt;DE;25.05.2014
+1000595;Krüger;Günter;Fröbelstraße;113;12347;Musterstadt-Nord;DE;26.10.2013
+1000596;Rossi;Monika;Brückenstraße;110a;12345;Musterstadt;DE;06.03.2018
+1000597;Kühn;Sophie;Wiesengrund;132;12347;Musterstadt-Nord;DE;20.09.2017
+1000598;Rossi;Thomas;Schulstraße;51;12347;Musterstadt-Nord;DE;27.01.2008
+1000599;Weber;Fatma;Fröbelstraße;54;12345;Musterstadt;DE;25.11.2013
+1000600;Yılmaz;Käthe;Am Sägewerk;61;12349;Beispieldorf;DE;15.01.2012
+1000601;Dietrich;Jonas;Schützenstraße;30;12349;Beispieldorf;DE;19.07.2010
+1000602;Ludwig;Stefan;Am Lärchenhang;114a;12347;Musterstadt-Nord;DE;23.03.2009
+1000603;Koch;Leon;Hauptstraße;6a;12349;Beispieldorf;DE;29.11.2015
+1000604;Richter;Dörte;Bahnhofstraße;6b;12345;Musterstadt;DE;03.12.2016
+1000605;Fischer;Michael;Am Gänseberg;73;12345;Musterstadt;DE;18.07.2013
+1000606;Schubert;Dörte;Gartenstraße;80;12347;Musterstadt-Nord;DE;10.07.2008
+1000607;Kowalski;Mehmet;Kirchgasse;98;12349;Beispieldorf;DE;11.05.2016
+1000608;Schwarz;Mehmet;Fröbelstraße;64;12345;Musterstadt;DE;15.08.2018
+1000609;Dietrich;Giulia;Talstraße;61;12347;Musterstadt-Nord;DE;16.07.2019
+1000610;Schmidt;Günter;Schulstraße;108a;12347;Musterstadt-Nord;DE;21.08.2010
+1000611;Voigt;Ralf;Birkenallee;134;12347;Musterstadt-Nord;DE;21.09.2011
+1000612;Schulz;Anna;Am GÃ¤nseberg;39a;12347;Musterstadt-Nord;DE;29.12.2014
+1000613;Berger;Paul;Brückenstraße;110b;12347;Musterstadt-Nord;DE;16.01.2017
+1000614;Kaya;Thomas;Am Sägewerk;71b;12349;Beispieldorf;DE;09.10.2011
+1000615;Lorenz;Elif;GoethestraÃe;31;12347;Musterstadt-Nord;DE;24.08.2016
+1000616;Ivanova;Julia;Brückenstraße;134;12347;Musterstadt-Nord;DE;30.07.2021
+1000617;Voigt;Hans-Peter;Kastanienallee;49a;12345;Musterstadt;DE;28.03.2008
+1000618;Becker;Ralf;Bahnhofstraße;65;12347;Musterstadt-Nord;DE;06.09.2008
+1000619;Kaya;Uwe;Wiesengrund;126;12349;Beispieldorf;DE;01.05.2010
+1000620;Krüger;Tanja;Hauptstraße;86;12349;Beispieldorf;DE;19.03.2016
+1000621;Busch;Petra;Hauptstraße;80;12349;Beispieldorf;DE;29.08.2015
+1000622;Klein;Julia;Lindenweg;119;12349;Beispieldorf;DE;04.02.2012
+1000623;Kühn;Fatma;Birkenallee;36b;12345;Musterstadt;DE;25.01.2013
+1000624;Werner;Ewa;Schulstraße;138b;12347;Musterstadt-Nord;DE;12.10.2015
+1000625;Sauer;Tanja;Am Sägewerk;83;12347;Musterstadt-Nord;DE;04.10.2008
+1000626;Kaya;Andreas;Wiesengrund;112a;12349;Beispieldorf;DE;31.08.2013
+1000627;Neumann;Monika;Brückenstraße;135;12345;Musterstadt;DE;22.06.2015
+1000628;Voigt;Anna;Lindenweg;63;12347;Musterstadt-Nord;DE;15.09.2018
+1000629;Hoffmann;Felix;Schützenstraße;101b;12349;Beispieldorf;DE;14.12.2018
+1000630;Horn;Elif;Brückenstraße;112;12345;Musterstadt;DE;13.01.2012
+1000631;Yılmaz;Sophie;Brückenstraße;80a;12345;Musterstadt;DE;08.11.2013
+1000632;Richter;Mai;Am GÃ¤nseberg;102b;12345;Musterstadt;DE;07.11.2009
+1000633;Voigt;Giulia;Mühlenweg;116b;12349;Beispieldorf;DE;07.07.2015
+1000634;Graf;Paul;Bahnhofstraße;32a;12347;Musterstadt-Nord;DE;14.02.2009
+1000635;Jäger;Hans-Peter;Bahnhofstraße;137a;12347;Musterstadt-Nord;DE;19.11.2009
+1000636;Schäfer;Leon;Mühlenweg;98b;12349;Beispieldorf;DE;09.10.2014
+1000637;Schäfer;Ewa;Hauptstraße;48;12347;Musterstadt-Nord;DE;11.08.2010
+1000638;Böhm;Anna;Am Lärchenhang;47;12349;Beispieldorf;DE;17.02.2017
+1000639;Engel;Uwe;Am Sägewerk;108b;12347;Musterstadt-Nord;DE;22.09.2016
+1000640;Kühn;Felix;Hauptstraße;88;12349;Beispieldorf;DE;19.12.2017
+1000641;Dietrich;Lena;Brückenstraße;81a;12347;Musterstadt-Nord;DE;01.07.2011
+1000642;Keller;Hans-Peter;Gartenstraße;29b;12345;Musterstadt;DE;27.07.2011
+1000643;Hahn;Nils;Schützenstraße;91;12349;Beispieldorf;DE;03.04.2014
+1000644;Bauer;Elif;Talstraße;119;;Beispieldorf;DE;04.01.2021
+1000645;Popescu;Julia;Kirchgasse;36b;12349;Beispieldorf;DE;12.06.2021
+1000646;Schneider;Nils;Fröbelstraße;24;12349;Beispieldorf;DE;24.09.2016
+1000647;Popescu;Petra;Kirchgasse;46a;12347;Musterstadt-Nord;DE;19.07.2021
+1000648;Lorenz;Sophie;Fröbelstraße;16;12347;Musterstadt-Nord;DE;24.02.2016
+1000649;Wolf;Sabine;Goethestraße;113a;12349;Beispieldorf;DE;10.04.2011
+1000650;Beck;Stefan;Brückenstraße;114;12347;Musterstadt-Nord;DE;28.09.2020
+1000651;Schwarz;Nils;Brückenstraße;40;12349;Beispieldorf;DE;22.07.2014
+1000652;Frank;Ursula;Kirchgasse;8;12347;Musterstadt-Nord;DE;07.02.2021
+1000653;Sauer;Anna;Fröbelstraße;45a;12349;Beispieldorf;DE;14.06.2009
+1000654;Engel;Dörte;Bahnhofstraße;103;12349;Beispieldorf;DE;04.07.2009
+1000655;Lange;Laura;Ahornweg;72;12347;Musterstadt-Nord;DE;21.12.2010
+1000656;Krause;Nils;Gartenstraße;26b;12347;Musterstadt-Nord;DE;05.12.2018
+1000657;Frank;Stefan;Fröbelstraße;132;12349;Beispieldorf;DE;08.12.2019
+1000658;Horn;Uwe;Brückenstraße;25a;12349;Beispieldorf;DE;05.02.2012
+1000659;Braun;Jonas;Am Gänseberg;41b;12347;Musterstadt-Nord;DE;01.08.2019
+1000660;Lehmann;Stefan;Kastanienallee;107;12349;Beispieldorf;DE;02.08.2018
+1000661;Werner;Stefan;Birkenallee;5;12347;Musterstadt-Nord;DE;11.08.2014
+1000662;Arnold;Björn;Fröbelstraße;121;12349;Beispieldorf;DE;08.08.2013
+1000663;Schmitt;Heike;Schulstraße;77b;12345;Musterstadt;DE;21.12.2009
+1000664;Ivanova;Günter;Talstraße;140;12345;Musterstadt;DE;28.06.2008
+1000665;Nowak;Marie;Schützenstraße;110a;12345;Musterstadt;DE;07.11.2019
+1000666;Koch;Ralf;Ahornweg;41b;12345;Musterstadt;DE;04.07.2018
+1000667;Schmidt;Michael;Kastanienallee;100;12345;Musterstadt;DE;25.03.2015
+1000668;Pohl;Uwe;Birkenallee;58b;12345;Musterstadt;DE;07.04.2018
+1000669;Schmitt;Lukas;Talstraße;59;12347;Musterstadt-Nord;DE;30.08.2011
+1000670;Fischer;Monika;Kirchgasse;56;12347;Musterstadt-Nord;DE;10.11.2017
+1000671;Werner;Petra;GoethestraÃe;32;12349;Beispieldorf;DE;20.12.2018
+1000672;Vogt;Lukas;Rosenweg;80;12347;Musterstadt-Nord;DE;21.02.2013
+1000673;Hahn;Jürgen;Gartenstraße;76;12349;Beispieldorf;DE;27.05.2017
+1000674;Schwarz;Fatma;Hauptstraße;121;12347;Musterstadt-Nord;DE;15.01.2009
+1000675;Bauer;Anna;Goethestraße;44;12349;Beispieldorf;DE;27.10.2015
+1000676;Bauer;Giulia;Ahornweg;94b;12349;Beispieldorf;DE;20.01.2019
+1000677;Böhm;Monika;Wiesengrund;134b;12349;Beispieldorf;DE;10.05.2015
+1000678;Wagner;Karl-Heinz;Schulstraße;9a;12347;Musterstadt-Nord;DE;01.02.2012
+1000679;Vogel;Dörte;Ahornweg;113;12347;Musterstadt-Nord;DE;26.07.2015
+1000680;Keller;Monika;MÃ¼hlenweg;31b;12347;Musterstadt-Nord;DE;18.10.2015
+1000681;Thomas;Uwe;Goethestraße;13b;12349;Beispieldorf;DE;02.03.2013
+1000682;Frank;Anna;Wiesengrund;83;12347;Musterstadt-Nord;DE;05.09.2009
+1000683;Meier;Jörg;Kirchgasse;90;12345;Musterstadt;DE;24.02.2011
+1000684;Roth;Ursula;Am Sägewerk;39;12345;Musterstadt;DE;06.03.2014
+1000685;Klein;Mai;Bahnhofstraße;98;12347;Musterstadt-Nord;DE;21.07.2017
+1000686;Möller;Felix;Goethestraße;85a;12349;Beispieldorf;DE;11.11.2009
+1000687;Bauer;Ralf;Kastanienallee;28b;12345;Musterstadt;DE;16.02.2010
+1000688;Keller;Fatma;Hauptstraße;85;12345;Musterstadt;DE;20.08.2008
+1000689;JÃ¤ger;Jörg;Rosenweg;89;12347;Musterstadt-Nord;DE;01.01.2018
+1000690;Ludwig;Jonas;Brückenstraße;26;12347;Musterstadt-Nord;DE;25.02.2019
+1000691;Lorenz;Merle;Ahornweg;138;12347;Musterstadt-Nord;DE;14.09.2009
+1000692;Zimmermann;Jörg;Wiesengrund;11;12345;Musterstadt;DE;03.08.2008
+1000693;Roth;Thomas;Kirchgasse;63;12345;Musterstadt;DE;05.04.2011
+1000694;Vogt;Paul;Birkenallee;94;12349;Beispieldorf;DE;05.03.2016
+1000695;Böhm;Ralf;Rosenweg;58a;12349;Beispieldorf;DE;11.03.2009
+1000696;Vogt;Laura;Wiesengrund;128b;12349;Beispieldorf;DE;04.11.2011
+1000697;Frank;Leon;Gartenstraße;116;12347;Musterstadt-Nord;DE;20.03.2013
+1000698;Wagner;Felix;Ahornweg;81;12345;Musterstadt;DE;05.03.2021
+1000699;Kaya;Monika;Am Lärchenhang;105a;12349;Beispieldorf;DE;13.09.2015
+1000700;Becker;Heike;Birkenallee;6b;12349;Beispieldorf;DE;29.04.2009
+1000701;Bauer;Ursula;Ahornweg;56;12345;Musterstadt;DE;13.06.2021
+1000702;Lange;Nils;Am Gänseberg;26a;12349;Beispieldorf;DE;25.06.2011
+1000703;Koch;Jonas;Am Sägewerk;26b;12347;Musterstadt-Nord;DE;29.10.2019
+1000704;Neumann;Piotr;Gartenstraße;73;12349;Beispieldorf;DE;10.06.2012
+1000705;Berger;Tanja;Bahnhofstraße;49;12349;Beispieldorf;DE;23.10.2020
+1000706;Meier;Jonas;Mühlenweg;118;12345;Musterstadt;DE;20.08.2009
+1000707;Jäger;Merle;Schulstraße;37b;12345;Musterstadt;DE;16.10.2013
+1000708;Böhm;Fatma;Am Sägewerk;80;12349;Beispieldorf;DE;24.03.2008
+1000709;Nowak;Stefan;Am Lärchenhang;72;12347;Musterstadt-Nord;DE;17.06.2021
+1000710;Günther;Sabine;Brückenstraße;73b;12349;Beispieldorf;DE;05.09.2010
+1000711;Schröder;Käthe;Lindenweg;128;12345;Musterstadt;DE;19.10.2008
+1000712;Weber;Elif;Mühlenweg;29;12347;Musterstadt-Nord;DE;20.02.2012
+1000713;Dietrich;Karl-Heinz;Birkenallee;45;12347;Musterstadt-Nord;DE;07.04.2009
+1000714;Schulz;Michael;SchulstraÃe;75b;12347;Musterstadt-Nord;DE;16.02.2012
+1000715;Krüger;Jonas;Ahornweg;5b;12349;Beispieldorf;DE;22.04.2016
+1000716;Arnold;Piotr;Am Lärchenhang;73b;12349;Beispieldorf;DE;30.04.2013
+1000717;Yılmaz;Ursula;Birkenallee;89a;12349;Beispieldorf;DE;09.03.2018
+1000718;Hahn;Fatma;Rosenweg;54a;12345;Musterstadt;DE;01.05.2018
+1000719;Horn;Jonas;Am Lärchenhang;119;12347;Musterstadt-Nord;DE;11.12.2016
+1000720;Jung;Marie;Ahornweg;116;12345;Musterstadt;DE;21.06.2012
+1000721;Dietrich;Andreas;Schulstraße;106;12345;Musterstadt;DE;05.12.2010
+1000722;Bauer;Laura;Kastanienallee;136;12347;Musterstadt-Nord;DE;03.12.2009
+1000723;Bauer;Heike;Am Gänseberg;75;12349;Beispieldorf;DE;02.08.2011
+1000724;Krüger;Lena;Fröbelstraße;98a;12347;Musterstadt-Nord;DE;22.02.2021
+1000725;Keller;Julia;Mühlenweg;51;12345;Musterstadt;DE;15.12.2015
+1000726;Thomas;Stefan;Kastanienallee;107;12345;Musterstadt;DE;22.04.2012
+1000727;Schneider;Lukas;Schulstraße;3b;12345;Musterstadt;DE;15.07.2016
+1000728;Schäfer;Jonas;Birkenallee;22a;12347;Musterstadt-Nord;DE;31.05.2019
+1000729;Richter;Merle;Am Sägewerk;118;12345;Musterstadt;DE;26.09.2010
+1000730;Fuchs;Tanja;Fröbelstraße;48a;12349;Beispieldorf;DE;16.05.2009
+1000731;Hofmann;Karl-Heinz;Goethestraße;2;12345;Musterstadt;DE;26.11.2013
+1000732;Ivanova;Anna;Birkenallee;89;12347;Musterstadt-Nord;DE;23.08.2013
+1000733;Bergmann;Giulia;Birkenallee;82a;12349;Beispieldorf;DE;22.04.2016
+1000734;Lange;Michael;Fröbelstraße;81b;12347;Musterstadt-Nord;DE;03.03.2021
+1000735;Schmidt;Ewa;Schulstraße;103;12349;Beispieldorf;DE;16.11.2011
+1000736;Kowalski;Ewa;Gartenstraße;125b;12345;Musterstadt;DE;04.10.2017
+1000737;Schubert;Merle;Am Gänseberg;87;12349;Beispieldorf;DE;25.09.2010
+1000738;Horn;Ralf;Fröbelstraße;72b;12349;Beispieldorf;DE;05.06.2015
+1000739;Dietrich;Nils;Lindenweg;136a;12347;Musterstadt-Nord;DE;19.12.2013
+1000740;Wolf;Günter;Gartenstraße;49b;12349;Beispieldorf;DE;11.05.2009
+1000741;Braun;Nils;Wiesengrund;98b;12345;Musterstadt;DE;17.12.2017
+1000742;Fischer;Ewa;Schulstraße;81a;12347;Musterstadt-Nord;DE;07.04.2015
+1000743;Pohl;Ralf;Talstraße;9;12345;Musterstadt;DE;01.10.2020
+1000744;Becker;Käthe;Lindenweg;127a;12347;Musterstadt-Nord;DE;03.05.2017
+1000745;Beck;Jürgen;SchulstraÃe;23;12349;Beispieldorf;DE;02.08.2010
+1000746;Keller;Björn;Am Lärchenhang;5b;12349;Beispieldorf;DE;11.07.2008
+1000747;Weber;Thomas;Lindenweg;11;12349;Beispieldorf;DE;23.02.2013
+1000748;Voigt;Dörte;Rosenweg;21b;12345;Musterstadt;DE;06.09.2011
+1000749;Fuchs;Jörg;Schulstraße;138;12345;Musterstadt;DE;22.06.2020
+1000750;Meyer;Elif;Gartenstraße;48;12347;Musterstadt-Nord;DE;24.05.2010
+1000751;Arnold;Jonas;Talstraße;53a;12345;Musterstadt;DE;08.04.2018
+1000752;;Andreas;Am Gänseberg;126a;12349;Beispieldorf;DE;28.09.2009
+1000753;Hahn;Lena;Rosenweg;20;12349;Beispieldorf;DE;02.09.2014
+1000754;Zimmermann;Thomas;Hauptstraße;123;12347;Musterstadt-Nord;DE;17.06.2009
+1000755;Kowalski;Ewa;Am Lärchenhang;8;12349;Beispieldorf;DE;12.06.2018
+1000756;Vogel;Günter;Hauptstraße;12;12345;Musterstadt;DE;30.09.2018
+1000757;Braun;Paul;Wiesengrund;121b;12347;Musterstadt-Nord;DE;29.04.2016
+1000758;Dietrich;Piotr;Schulstraße;86;12347;Musterstadt-Nord;DE;04.02.2020
+1000759;Krüger;Michael;Mühlenweg;2;12349;Beispieldorf;DE;06.07.2015
+1000760;Lorenz;Käthe;Talstraße;96b;12345;Musterstadt;DE;22.10.2016
+1000761;Fischer;Lena;Ahornweg;25;12345;Musterstadt;DE;11.09.2008
+1000762;Meyer;Björn;Schützenstraße;123b;12347;Musterstadt-Nord;DE;15.09.2008
+1000763;Kaya;Elif;Rosenweg;8;12347;Musterstadt-Nord;DE;02.02.2020
+1000764;Kaya;Sophie;Talstraße;62b;12347;Musterstadt-Nord;DE;29.03.2015
+1000765;Wolf;Käthe;Ahornweg;13;12347;Musterstadt-Nord;DE;06.01.2019
+1000766;Meier;Leon;Bahnhofstraße;78;12347;Musterstadt-Nord;DE;01.02.2021
+1000767;Krüger;Monika;Wiesengrund;30;12345;Musterstadt;DE;17.12.2010
+1000768;Ludwig;Dörte;Birkenallee;92a;12345;Musterstadt;DE;15.06.2013
+1000769;Schwarz;Lukas;Bahnhofstraße;60;12349;Beispieldorf;DE;27.12.2010
+1000770;Schmidt;Petra;Rosenweg;16b;12345;Musterstadt;DE;07.10.2019
+1000771;Schröder;Dörte;Ahornweg;19;12349;Beispieldorf;DE;06.04.2011
+1000772;Meier;Monika;Rosenweg;101a;12349;Beispieldorf;DE;01.10.2018
+1000773;Rossi;Günter;Am Gänseberg;62b;12349;Beispieldorf;DE;24.02.2019
+1000774;Nowak;Elif;Brückenstraße;121b;12347;Musterstadt-Nord;DE;22.03.2021
+1000775;Berger;Karl-Heinz;Am Sägewerk;49;12345;Musterstadt;DE;07.07.2015
+1000776;Neumann;Günter;Birkenallee;109;12347;Musterstadt-Nord;DE;05.04.2012
+1000777;Graf;Uwe;Fröbelstraße;70b;12347;Musterstadt-Nord;DE;28.08.2015
+1000778;Wagner;Ewa;Schützenstraße;51;12349;Beispieldorf;DE;24.12.2018
+1000779;Becker;Anna;Schützenstraße;53;12345;Musterstadt;DE;01.07.2010
+1000780;Werner;Uwe;Kirchgasse;44a;12347;Musterstadt-Nord;DE;22.05.2008
+1000781;Arnold;Piotr;Kirchgasse;79a;12345;Musterstadt;DE;14.10.2012
+1000782;Arnold;Piotr;Fröbelstraße;130b;12345;Musterstadt;DE;08.08.2021
+1000783;Beck;Lena;Hauptstraße;63;12347;Musterstadt-Nord;DE;20.09.2016
+1000784;Thomas;Marie;Gartenstraße;10a;12349;Beispieldorf;DE;15.02.2013
+1000785;Lehmann;Julia;Am Gänseberg;134;12347;Musterstadt-Nord;DE;03.03.2009
+1000786;Hartmann;Andreas;Am Gänseberg;40b;12347;Musterstadt-Nord;DE;12.03.2008
+1000787;Hofmann;Petra;Wiesengrund;63a;12347;Musterstadt-Nord;DE;26.07.2013
+1000788;Ivanova;Fatma;Am Sägewerk;104;12349;Beispieldorf;DE;29.09.2011
+1000789;Voigt;Lukas;Bahnhofstraße;53;12345;Musterstadt;DE;04.08.2010
+1000790;Fischer;Jonas;Am LÃ¤rchenhang;77;12347;Musterstadt-Nord;DE;05.12.2018
+1000791;Dietrich;Monika;Wiesengrund;96;12349;Beispieldorf;DE;29.04.2017
+1000792;Lange;Lukas;Lindenweg;91;12347;Musterstadt-Nord;DE;14.05.2019
+1000793;Wagner;Käthe;Talstraße;73;12349;Beispieldorf;DE;18.02.2021
+1000794;Meier;Sophie;Am Lärchenhang;71a;12349;Beispieldorf;DE;26.12.2008
+1000795;Dietrich;Jürgen;Fröbelstraße;17;12349;Beispieldorf;DE;25.01.2019
+1000796;Yılmaz;Jörg;Kirchgasse;6a;12345;Musterstadt;DE;12.05.2015
+1000797;Engel;Lukas;Am Lärchenhang;108b;12347;Musterstadt-Nord;DE;26.10.2009
+1000798;Krause;Mehmet;Fröbelstraße;102b;12347;Musterstadt-Nord;DE;24.08.2017
+1000799;Müller;Giulia;Lindenweg;39;12347;Musterstadt-Nord;DE;25.12.2011
+1000800;Böhm;Tanja;Am Lärchenhang;126;12345;Musterstadt;DE;15.07.2014
+1000801;Nguyen;Lukas;Fröbelstraße;116;12349;Beispieldorf;DE;02.08.2014
+1000802;Werner;Andreas;Kirchgasse;80;12347;Musterstadt-Nord;DE;06.05.2018
+1000803;Frank;Thomas;Schützenstraße;32b;12347;Musterstadt-Nord;DE;12.08.2018
+1000804;Hartmann;Anna;Schützenstraße;81b;12349;Beispieldorf;DE;06.09.2011
+1000805;Müller;Sabine;Talstraße;96;12349;Beispieldorf;DE;30.10.2018
+1000806;Engel;Lena;Wiesengrund;12;12349;Beispieldorf;DE;18.02.2017
+1000807;Meier;Piotr;Goethestraße;59;12345;Musterstadt;DE;11.05.2013
+1000808;Vogel;Uwe;Schützenstraße;13;12345;Musterstadt;DE;04.04.2020
+1000809;Wagner;Björn;Goethestraße;79b;12345;Musterstadt;DE;04.01.2021
+1000810;Keller;Stefan;Schulstraße;67;12345;Musterstadt;DE;27.04.2017
+1000811;Popescu;Uwe;Wiesengrund;87;12345;Musterstadt;DE;08.06.2018
+1000812;Lange;Giulia;Am Gänseberg;134b;12347;Musterstadt-Nord;DE;18.11.2015
+1000813;Weber;Piotr;Rosenweg;51;12347;Musterstadt-Nord;DE;20.03.2012
+1000814;Weber;Jonas;FrÃ¶belstraÃe;88;12347;Musterstadt-Nord;DE;08.07.2013
+1000815;Schneider;Lena;Brückenstraße;77a;12347;Musterstadt-Nord;DE;24.05.2014
+1000816;Berger;Heike;Kirchgasse;13;12345;Musterstadt;DE;21.02.2020
+1000817;Meyer;Giulia;HauptstraÃe;28a;12349;Beispieldorf;DE;06.02.2016
+1000818;Jäger;Julia;Mühlenweg;68;12349;Beispieldorf;DE;29.06.2015
+1000819;Arnold;Karl-Heinz;Bahnhofstraße;111;12345;Musterstadt;DE;02.11.2019
+1000820;Hartmann;Tanja;Gartenstraße;65;12349;Beispieldorf;DE;09.09.2010
+1000821;Schwarz;Petra;Gartenstraße;115;12347;Musterstadt-Nord;DE;08.04.2016
+1000822;Becker;Marie;Schützenstraße;119;12345;Musterstadt;DE;16.04.2018
+1000823;Arnold;Jörg;Gartenstraße;71a;12347;Musterstadt-Nord;DE;07.08.2011
+1000824;Köhler;Björn;Wiesengrund;35;12345;Musterstadt;DE;16.08.2016
+1000825;Ivanova;Hans-Peter;Birkenallee;63b;12347;Musterstadt-Nord;DE;23.02.2019
+1000826;Sauer;Giulia;Am Lärchenhang;92;12349;Beispieldorf;DE;26.05.2012
+1000827;Jung;Uwe;Bahnhofstraße;53a;12347;Musterstadt-Nord;DE;17.08.2009
+1000828;Wolf;Julia;Talstraße;61b;12345;Musterstadt;DE;12.08.2013
+1000829;Krüger;Lena;Rosenweg;92a;12347;Musterstadt-Nord;DE;09.03.2010
+1000830;Frank;Ewa;Mühlenweg;53;12345;Musterstadt;DE;14.06.2011
+1000831;Rossi;Heike;Kirchgasse;43;12347;Musterstadt-Nord;DE;27.11.2019
+1000832;Dietrich;Julia;Brückenstraße;97b;12347;Musterstadt-Nord;DE;14.01.2021
+1000833;Köhler;Uwe;Kastanienallee;140;12349;Beispieldorf;DE;21.05.2020
+1000834;Schubert;Uwe;Kastanienallee;114;12345;Musterstadt;DE;18.10.2009
+1000835;Becker;Nils;Wiesengrund;138;12345;Musterstadt;DE;30.07.2008
+1000836;Fuchs;Dörte;Lindenweg;39;12349;Beispieldorf;DE;13.12.2008
+1000837;Zimmermann;Mehmet;Goethestraße;71b;12349;Beispieldorf;DE;21.06.2016
+1000838;Jung;Nils;Schützenstraße;54;12345;Musterstadt;DE;09.07.2020
+1000839;Ivanova;Hans-Peter;Rosenweg;5b;12349;Beispieldorf;DE;27.10.2010
+1000840;Ivanova;Laura;Gartenstraße;97;12349;Beispieldorf;DE;18.12.2016
+1000841;Richter;Lukas;Goethestraße;111;12347;Musterstadt-Nord;DE;25.08.2013
+1000842;Sauer;Lukas;Hauptstraße;22a;12345;Musterstadt;DE;22.03.2017
+1000843;Keller;Marie;Bahnhofstraße;88;12349;Beispieldorf;DE;14.07.2014
+1000844;Wagner;Nils;Wiesengrund;32b;12349;Beispieldorf;DE;15.06.2012
+1000845;Jung;Heike;Mühlenweg;119b;12347;Musterstadt-Nord;DE;06.10.2019
+1000846;Wolf;Fatma;Fröbelstraße;68;12347;Musterstadt-Nord;DE;26.01.2008
+1000847;Horn;Lena;Am Lärchenhang;136a;12345;Musterstadt;DE;26.02.2021
+1000848;Rossi;Uwe;Bahnhofstraße;76;12347;Musterstadt-Nord;DE;18.02.2017
+1000849;Lorenz;Nils;Gartenstraße;93a;12349;Beispieldorf;DE;25.12.2009
+1000850;Schubert;Heike;MÃ¼hlenweg;125a;12349;Beispieldorf;DE;14.03.2011
+1000851;Richter;Paul;Rosenweg;32;12345;Musterstadt;DE;15.02.2018
+1000852;Sauer;Günter;Am Sägewerk;108b;12349;Beispieldorf;DE;24.05.2020
+1000853;Thomas;Tanja;Goethestraße;76;12345;Musterstadt;DE;12.08.2016
+1000854;Schneider;Heike;Am Lärchenhang;15a;12347;Musterstadt-Nord;DE;10.08.2018
+1000855;Müller;Felix;Schulstraße;5;12349;Beispieldorf;DE;20.02.2017
+1000856;Hoffmann;Thomas;Am Lärchenhang;89a;12349;Beispieldorf;DE;02.05.2008
+1000857;Ivanova;Jonas;Mühlenweg;38;12347;Musterstadt-Nord;DE;25.10.2020
+1000858;Lorenz;Elif;Goethestraße;112b;12345;Musterstadt;DE;27.05.2009
+1000859;Wagner;Mai;Kastanienallee;19;12347;Musterstadt-Nord;DE;22.02.2017
+1000860;Ludwig;Fatma;Bahnhofstraße;115;12345;Musterstadt;DE;01.12.2010
+1000861;Graf;Michael;Gartenstraße;51;12345;Musterstadt;DE;31.12.2009
+1000862;Schubert;Andreas;Am Lärchenhang;29;12345;Musterstadt;DE;06.07.2019
+1000863;Schwarz;Mehmet;Am Gänseberg;83;12349;Beispieldorf;DE;05.08.2014
+1000864;Braun;Julia;Am Gänseberg;20;12345;Musterstadt;DE;09.01.2019
+1000865;Jung;Lena;Am Gänseberg;140;12349;Beispieldorf;DE;04.08.2015
+1000866;Schwarz;Julia;Rosenweg;1a;12345;Musterstadt;DE;01.11.2011
+1000867;Neumann;Jonas;Am Gänseberg;19b;12349;Beispieldorf;DE;25.09.2020
+1000868;Böhm;Andreas;Kastanienallee;11b;12347;Musterstadt-Nord;DE;23.08.2017
+1000869;Schulz;Julia;Kastanienallee;132b;12347;Musterstadt-Nord;DE;11.05.2014
+1000870;Sauer;Laura;Kastanienallee;116;12345;Musterstadt;DE;04.06.2009
+1000871;Arnold;Uwe;Kastanienallee;137a;12347;Musterstadt-Nord;DE;13.05.2011
+1000872;Kühn;Käthe;Fröbelstraße;40;12349;Beispieldorf;DE;08.12.2020
+1000873;Hofmann;Leon;Mühlenweg;43;12349;Beispieldorf;DE;26.05.2016
+1000874;Krüger;Stefan;Mühlenweg;88a;12349;Beispieldorf;DE;14.10.2009
+1000875;Lorenz;Paul;Kirchgasse;130;12345;Musterstadt;DE;15.03.2016
+1000876;Yılmaz;Nils;Goethestraße;20;12349;Beispieldorf;DE;10.11.2018
+1000877;Krause;Hans-Peter;Talstraße;52;12347;Musterstadt-Nord;DE;18.03.2016
+1000878;Ivanova;Petra;Wiesengrund;99b;12345;Musterstadt;DE;09.04.2021
+1000879;Müller;Jörg;Bahnhofstraße;34a;12349;Beispieldorf;DE;05.02.2016
+1000880;Krüger;Monika;Wiesengrund;72;12349;Beispieldorf;DE;19.01.2019
+1000881;Neumann;Anna;Schützenstraße;86;12349;Beispieldorf;DE;18.11.2008
+1000882;Hartmann;Sabine;Goethestraße;53a;12345;Musterstadt;DE;14.05.2014
+1000883;Nguyen;Jürgen;HauptstraÃe;34;12349;Beispieldorf;DE;09.04.2016
+1000884;Rossi;Andreas;Am Lärchenhang;3;12345;Musterstadt;DE;25.04.2017
+1000885;Böhm;Giulia;Talstraße;67;12347;Musterstadt-Nord;DE;16.01.2011
+1000886;Schwarz;Merle;Am Sägewerk;9;12345;Musterstadt;DE;09.01.2010
+1000887;Lorenz;Marie;Ahornweg;62;12347;Musterstadt-Nord;DE;27.04.2020
+1000888;Krüger;Sabine;Am Sägewerk;55a;12349;Beispieldorf;DE;30.07.2017
+1000889;Dietrich;Björn;Schützenstraße;32a;12347;Musterstadt-Nord;DE;27.11.2012
+1000890;Schulz;Jürgen;Am Sägewerk;45a;12345;Musterstadt;DE;30.03.2009
+1000891;Meyer;Stefan;Gartenstraße;45;12349;Beispieldorf;DE;06.06.2020
+1000892;Popescu;Ralf;Wiesengrund;133b;12349;Beispieldorf;DE;31.10.2017
+1000893;Schulz;Felix;Talstraße;29a;12349;Beispieldorf;DE;28.08.2011
+1000894;Schäfer;Thomas;Hauptstraße;107a;12345;Musterstadt;DE;23.04.2021
+1000895;Lorenz;Marie;Kastanienallee;30;12345;Musterstadt;DE;21.05.2011
+1000896;;Piotr;Bahnhofstraße;31b;12345;Musterstadt;DE;19.01.2011
+1000897;Zimmermann;Günter;Brückenstraße;134;12349;Beispieldorf;DE;13.12.2011
+1000898;Sauer;Laura;Gartenstraße;94;12349;Beispieldorf;DE;11.01.2008
+1000899;Schröder;Thomas;Rosenweg;100;12349;Beispieldorf;DE;09.08.2008
+1000900;Schäfer;Ewa;Kastanienallee;16a;12349;Beispieldorf;DE;23.07.2017
+1000901;Kowalski;Ralf;Kastanienallee;93a;12345;Musterstadt;DE;15.02.2018
+1000902;Meyer;Heike;Schützenstraße;1;12347;Musterstadt-Nord;DE;01.05.2009
+1000903;Thomas;Piotr;Hauptstraße;133;12349;Beispieldorf;DE;29.05.2010
+1000904;Ivanova;Jörg;Bahnhofstraße;74;12345;Musterstadt;DE;13.01.2019
+1000905;Wolf;Heike;Fröbelstraße;8;12347;Musterstadt-Nord;DE;14.02.2008
+1000906;Becker;Jörg;Fröbelstraße;5;12349;Beispieldorf;DE;14.01.2017
+1000907;Fischer;Laura;Mühlenweg;80;12347;Musterstadt-Nord;DE;12.08.2010
+1000908;Hofmann;Sophie;Kirchgasse;17;12347;Musterstadt-Nord;DE;24.09.2013
+1000909;Sauer;Sabine;Brückenstraße;27a;12349;Beispieldorf;DE;01.05.2011
+1000910;Beck;Anna;Am Sägewerk;30b;12349;Beispieldorf;DE;02.07.2009
+1000911;Voigt;Merle;Ahornweg;22;12345;Musterstadt;DE;26.10.2020
+1000912;Schneider;Uwe;Mühlenweg;22a;12345;Musterstadt;DE;18.04.2019
+1000913;Hofmann;Marie;Rosenweg;113;12349;Beispieldorf;DE;29.07.2008
+1000914;Schubert;Heike;Fröbelstraße;70;12349;Beispieldorf;DE;27.04.2019
+1000915;Graf;Tanja;Am Lärchenhang;91;12349;Beispieldorf;DE;05.12.2016
+1000916;Zimmermann;Heike;Lindenweg;114;12345;Musterstadt;DE;01.08.2015
+1000917;Meyer;Ewa;Goethestraße;59b;12349;Beispieldorf;DE;31.01.2011
+1000918;Braun;Thomas;Kirchgasse;92b;12349;Beispieldorf;DE;19.02.2017
+1000919;Schwarz;Stefan;Birkenallee;78a;12347;Musterstadt-Nord;DE;17.10.2010
+1000920;Müller;Mehmet;Am Sägewerk;140;12349;Beispieldorf;DE;10.05.2018
+1000921;Lorenz;Merle;Ahornweg;64b;12349;Beispieldorf;DE;28.04.2020
+1000922;Berger;Julia;Goethestraße;98b;12347;Musterstadt-Nord;DE;05.05.2015
+1000923;Becker;Michael;Fröbelstraße;21a;12345;Musterstadt;DE;14.05.2021
+1000924;Jung;Monika;Schützenstraße;81;12345;Musterstadt;DE;30.03.2010
+1000925;Vogel;Heike;Brückenstraße;97a;12345;Musterstadt;DE;02.10.2017
+1000926;Vogt;Stefan;Schützenstraße;13;12347;Musterstadt-Nord;DE;18.08.2011
+1000927;Hartmann;Fatma;Am Lärchenhang;98;12347;Musterstadt-Nord;DE;19.07.2015
+1000928;Berger;Mehmet;Schützenstraße;123a;12347;Musterstadt-Nord;DE;05.01.2011
+1000929;Kowalski;Heike;Goethestraße;102a;12349;Beispieldorf;DE;13.11.2010
+1000930;Lehmann;Giulia;Gartenstraße;136;12345;Musterstadt;DE;03.09.2015
+1000931;MÃ¶ller;Paul;Kirchgasse;129;12349;Beispieldorf;DE;07.01.2014
+1000932;Roth;Mehmet;Fröbelstraße;22a;12349;Beispieldorf;DE;16.08.2012
+1000933;Engel;Karl-Heinz;Kirchgasse;11;12347;Musterstadt-Nord;DE;28.09.2008
+1000934;Popescu;Ursula;Kirchgasse;84b;12349;Beispieldorf;DE;25.12.2013
+1000935;Günther;Stefan;Birkenallee;66;12347;Musterstadt-Nord;DE;03.08.2017
+1000936;Möller;Uwe;Wiesengrund;129b;12349;Beispieldorf;DE;28.08.2016
+1000937;Becker;Lukas;Goethestraße;132;12349;Beispieldorf;DE;20.01.2015
+1000938;Vogel;Piotr;Schulstraße;123;12349;Beispieldorf;DE;31.01.2011
+1000939;Klein;Heike;Kirchgasse;27;12345;Musterstadt;DE;19.03.2019
+1000940;Schulz;Käthe;Am Gänseberg;1;12345;Musterstadt;DE;27.08.2016
+1000941;Fischer;Dörte;Am Lärchenhang;30;12347;Musterstadt-Nord;DE;21.05.2021
+1000942;Voigt;Elif;Lindenweg;76;12349;Beispieldorf;DE;31.01.2010
+1000943;Weber;Anna;Am Sägewerk;81;12347;Musterstadt-Nord;DE;14.06.2012
+1000944;Lorenz;Paul;Lindenweg;19;12347;Musterstadt-Nord;DE;16.09.2014
+1000945;Hahn;Heike;Ahornweg;50a;12347;Musterstadt-Nord;DE;15.07.2012
+1000946;Ivanova;Björn;GoethestraÃe;31a;12349;Beispieldorf;DE;18.08.2009
+1000947;Hartmann;Elif;Rosenweg;117b;12347;Musterstadt-Nord;DE;30.04.2008
+1000948;Arnold;Nils;Schulstraße;125;12349;Beispieldorf;DE;23.02.2012
+1000949;Wagner;Stefan;Am Sägewerk;20a;12349;Beispieldorf;DE;20.03.2016
+1000950;Schulz;Mehmet;Am Sägewerk;5;12345;Musterstadt;DE;03.12.2012
+1000951;Hartmann;Jürgen;Fröbelstraße;134b;12345;Musterstadt;DE;14.11.2013
+1000952;Hoffmann;Elif;Lindenweg;35a;12345;Musterstadt;DE;29.02.2020
+1000953;Thomas;Michael;Schützenstraße;21;12345;Musterstadt;DE;18.11.2017
+1000954;Schwarz;Ralf;Talstraße;76;12349;Beispieldorf;DE;15.09.2019
+1000955;Busch;Monika;Am Sägewerk;55a;12347;Musterstadt-Nord;DE;07.05.2021
+1000956;;Michael;Schulstraße;91b;12345;Musterstadt;DE;09.02.2012
+1000957;Meier;Stefan;Schützenstraße;115;12349;Beispieldorf;DE;20.09.2014
+1000958;Engel;Felix;Rosenweg;115b;12347;Musterstadt-Nord;DE;17.10.2009
+1000959;Dietrich;Dörte;Mühlenweg;22;12345;Musterstadt;DE;12.09.2016
+1000960;Neumann;Hans-Peter;Am Gänseberg;1;12349;Beispieldorf;DE;25.10.2017
+1000961;Meyer;Björn;Bahnhofstraße;113;12347;Musterstadt-Nord;DE;29.03.2010
+1000962;Wagner;Felix;Gartenstraße;34a;12349;Beispieldorf;DE;25.03.2021
+1000963;Popescu;Merle;Gartenstraße;110;12345;Musterstadt;DE;17.05.2014
+1000964;Weber;Marie;Rosenweg;100;12345;Musterstadt;DE;20.02.2017
+1000965;Lorenz;Ralf;Am Sägewerk;4;12349;Beispieldorf;DE;11.08.2017
+1000966;Müller;Mehmet;Rosenweg;58;12349;Beispieldorf;DE;03.01.2019
+1000967;Schmidt;Thomas;Am Gänseberg;86;12347;Musterstadt-Nord;DE;09.08.2011
+1000968;Meier;Lukas;Am GÃ¤nseberg;39;12349;Beispieldorf;DE;04.06.2015
+1000969;Roth;Michael;Lindenweg;99a;12345;Musterstadt;DE;19.01.2011
+1000970;Hahn;Hans-Peter;Bahnhofstraße;60;12347;Musterstadt-Nord;DE;10.03.2008
+1000971;Lange;Ewa;Ahornweg;2;12345;Musterstadt;DE;10.10.2011
+1000972;Schäfer;Tanja;Ahornweg;96;12345;Musterstadt;DE;07.01.2015
+1000973;Sauer;Heike;Fröbelstraße;43;12349;Beispieldorf;DE;04.08.2019
+1000974;Nguyen;Monika;Brückenstraße;14;12347;Musterstadt-Nord;DE;09.10.2011
+1000975;Krause;Merle;Hauptstraße;14;12345;Musterstadt;DE;09.08.2014
+1000976;Schmidt;Monika;Gartenstraße;3;12349;Beispieldorf;DE;22.10.2008
+1000977;Möller;Mehmet;Talstraße;13a;12347;Musterstadt-Nord;DE;02.06.2012
+1000978;Kaya;Lukas;Lindenweg;107;12349;Beispieldorf;DE;24.06.2016
+1000979;Schmidt;Dörte;Mühlenweg;108a;12345;Musterstadt;DE;02.04.2009
+1000980;Frank;Sophie;Am Sägewerk;74;12347;Musterstadt-Nord;DE;21.11.2017
+1000981;Lange;Michael;Gartenstraße;79b;12347;Musterstadt-Nord;DE;23.09.2020
+1000982;Sauer;Jürgen;Hauptstraße;78b;12347;Musterstadt-Nord;DE;05.03.2018
+1000983;Kowalski;Nils;Goethestraße;132;12345;Musterstadt;DE;14.03.2010
+1000984;Sauer;Stefan;Kirchgasse;80;12345;Musterstadt;DE;12.12.2012
+1000985;Kowalski;Mehmet;Lindenweg;94b;12345;Musterstadt;DE;17.08.2008
+1000986;Arnold;Nils;Fröbelstraße;70a;12349;Beispieldorf;DE;11.04.2019
+1000987;Fuchs;Paul;Lindenweg;46;12345;Musterstadt;DE;30.06.2008
+1000988;Graf;Jörg;MÃ¼hlenweg;62;12345;Musterstadt;DE;24.01.2011
+1000989;Beck;Ralf;Brückenstraße;55;12347;Musterstadt-Nord;DE;03.04.2017
+1000990;Werner;Paul;Birkenallee;82;12349;Beispieldorf;DE;07.04.2014
+1000991;Vogt;Mehmet;Wiesengrund;34b;12347;Musterstadt-Nord;DE;07.04.2015
+1000992;Klein;Jörg;Gartenstraße;120;12345;Musterstadt;DE;22.05.2009
+1000993;Wolf;Ewa;Talstraße;119;12345;Musterstadt;DE;04.08.2008
+1000994;Hartmann;Ralf;Am Lärchenhang;46;12349;Beispieldorf;DE;14.11.2018
+1000995;Meier;Felix;Brückenstraße;94a;12345;Musterstadt;DE;21.01.2013
+1000996;Schmitt;Elif;Mühlenweg;130;12347;Musterstadt-Nord;DE;12.11.2008
+1000997;Roth;Stefan;Fröbelstraße;52;12347;Musterstadt-Nord;DE;09.12.2010
+1000998;Sauer;Hans-Peter;Rosenweg;104;12349;Beispieldorf;DE;28.07.2015
+1000999;Berger;Petra;Talstraße;59b;12349;Beispieldorf;DE;06.08.2020
+1001000;Thomas;Jonas;Birkenallee;122;12349;Beispieldorf;DE;21.08.2013
+1001001;Kowalski;Felix;Gartenstraße;83a;12349;Beispieldorf;DE;23.02.2012
+1001002;Ludwig;Mai;Am Sägewerk;63a;12345;Musterstadt;DE;06.12.2019
+1001003;Krause;Laura;Bahnhofstraße;134a;12347;Musterstadt-Nord;DE;13.09.2011
+1001004;Hartmann;Monika;Fröbelstraße;60;12347;Musterstadt-Nord;DE;26.10.2017
+1001005;Ivanova;Uwe;Hauptstraße;118;12349;Beispieldorf;DE;28.08.2018
+1001006;Berger;Karl-Heinz;Kirchgasse;54b;12347;Musterstadt-Nord;DE;02.08.2010
+1001007;Böhm;Günter;Rosenweg;125a;12345;Musterstadt;DE;17.08.2020
+1001008;Müller;Monika;Fröbelstraße;2;12347;Musterstadt-Nord;DE;09.06.2017
+1001009;Vogt;Björn;Brückenstraße;80b;12347;Musterstadt-Nord;DE;28.12.2016
+1001010;Schmitt;Sophie;Talstraße;57a;12347;Musterstadt-Nord;DE;16.03.2021
+1001011;Klein;Ralf;Wiesengrund;113;12345;Musterstadt;DE;12.01.2016
+1001012;Köhler;Julia;Gartenstraße;110;12347;Musterstadt-Nord;DE;16.01.2015
+1001013;Wolf;Mehmet;Birkenallee;19;12349;Beispieldorf;DE;08.10.2020
+1001014;Hahn;Monika;Am Sägewerk;85b;12345;Musterstadt;DE;30.07.2021
+1001015;Böhm;Sabine;Gartenstraße;137b;12349;Beispieldorf;DE;03.08.2013
+1001016;Schröder;Monika;Talstraße;121b;12347;Musterstadt-Nord;DE;01.11.2008
+1001017;Engel;Mehmet;Mühlenweg;53a;12345;Musterstadt;DE;28.12.2015
+1001018;Müller;Heike;Talstraße;87a;12345;Musterstadt;DE;25.08.2017
+1001019;Keller;Hans-Peter;Rosenweg;13;12349;Beispieldorf;DE;09.04.2012
+1001020;Lange;Lukas;Schulstraße;9;12345;Musterstadt;DE;05.04.2018
+1001021;Wagner;Ursula;Schulstraße;72a;12349;Beispieldorf;DE;04.01.2010
+1001022;Günther;Karl-Heinz;Brückenstraße;17a;12347;Musterstadt-Nord;DE;03.11.2008
+1001023;Neumann;Käthe;Am Gänseberg;51;12347;Musterstadt-Nord;DE;09.06.2011
+1001024;Graf;Paul;Lindenweg;32a;12347;Musterstadt-Nord;DE;28.03.2008
+1001025;Busch;Jonas;Schulstraße;123b;12347;Musterstadt-Nord;DE;02.08.2013
+1001026;Graf;Laura;Schulstraße;139;12345;Musterstadt;DE;15.01.2021
+1001027;Hartmann;Stefan;Schützenstraße;28b;12347;Musterstadt-Nord;DE;13.02.2009
+1001028;Roth;Ursula;Ahornweg;59b;12347;Musterstadt-Nord;DE;10.07.2018
+1001029;Hoffmann;Hans-Peter;Kirchgasse;49a;12347;Musterstadt-Nord;DE;27.03.2010
+1001030;Zimmermann;Felix;Bahnhofstraße;58b;12347;Musterstadt-Nord;DE;28.04.2010
+1001031;Zimmermann;Ursula;Hauptstraße;93;12345;Musterstadt;DE;14.07.2010
+1001032;Sauer;Karl-Heinz;Am Lärchenhang;83;12345;Musterstadt;DE;18.05.2012
+1001033;Voigt;Merle;Hauptstraße;43;12347;Musterstadt-Nord;DE;19.06.2016
+1001034;Kühn;Jürgen;Wiesengrund;128a;12345;Musterstadt;DE;03.08.2011
+1001035;Jung;Thomas;MÃ¼hlenweg;19;12347;Musterstadt-Nord;DE;10.12.2008
+1001036;Nguyen;Lena;Talstraße;67b;12345;Musterstadt;DE;12.05.2020
+1001037;Nguyen;Petra;Lindenweg;96;12345;Musterstadt;DE;09.05.2016
+1001038;Meyer;Elif;Brückenstraße;35;12347;Musterstadt-Nord;DE;26.12.2011
+1001039;Kühn;Käthe;Goethestraße;123;12347;Musterstadt-Nord;DE;05.05.2015
+1001040;Berger;Petra;Am Lärchenhang;73a;12349;Beispieldorf;DE;12.05.2021
+1001041;Hartmann;Petra;Schulstraße;56;12349;Beispieldorf;DE;28.02.2011
+1001042;Meyer;Günter;Hauptstraße;79;12345;Musterstadt;DE;29.08.2011
+1001043;Braun;Dörte;Am Sägewerk;135;12347;Musterstadt-Nord;DE;19.06.2012
+1001044;Müller;Jonas;Am Lärchenhang;49;12349;Beispieldorf;DE;15.01.2009
+1001045;Graf;Ewa;Ahornweg;111;12347;Musterstadt-Nord;DE;22.06.2013
+1001046;Berger;Sabine;Mühlenweg;64a;12347;Musterstadt-Nord;DE;07.01.2008
+1001047;Yılmaz;Björn;Talstraße;6a;12347;Musterstadt-Nord;DE;25.08.2016
+1001048;Bergmann;Tanja;Wiesengrund;129;12345;Musterstadt;DE;25.05.2017
+1001049;Berger;Merle;Talstraße;115;12345;Musterstadt;DE;18.05.2019
+1001050;Roth;Ralf;Schützenstraße;78;12347;Musterstadt-Nord;DE;20.11.2016
+1001051;Graf;Lukas;Ahornweg;1b;12345;Musterstadt;DE;03.03.2019
+1001052;Ludwig;Tanja;Goethestraße;88;12347;Musterstadt-Nord;DE;12.01.2020
+1001053;Meyer;Mehmet;Am Lärchenhang;36a;12345;Musterstadt;DE;22.12.2016
+1001054;Berger;Uwe;Bahnhofstraße;85a;12345;Musterstadt;DE;11.05.2020
+1001055;Richter;Tanja;Rosenweg;100a;12349;Beispieldorf;DE;18.05.2021
+1001056;Kaya;Jürgen;Hauptstraße;31b;12347;Musterstadt-Nord;DE;18.04.2017
+1001057;Ludwig;Paul;Talstraße;109b;12347;Musterstadt-Nord;DE;12.09.2011
+1001058;Günther;Björn;Brückenstraße;113;12345;Musterstadt;DE;22.11.2014
+1001059;Pohl;Paul;Brückenstraße;139;12347;Musterstadt-Nord;DE;24.05.2021
+1001060;Jäger;Mehmet;Kastanienallee;15;12345;Musterstadt;DE;12.11.2010
+1001061;Berger;Jürgen;Talstraße;44;12349;Beispieldorf;DE;07.10.2015
+1001062;Beck;Mai;Kastanienallee;24;12347;Musterstadt-Nord;DE;22.11.2014
+1001063;Werner;Sophie;Birkenallee;75b;12345;Musterstadt;DE;23.06.2015
+1001064;Hofmann;Heike;Goethestraße;122b;12345;Musterstadt;DE;13.07.2009
+1001065;Yılmaz;Dörte;Gartenstraße;84;12347;Musterstadt-Nord;DE;13.02.2009
+1001066;Werner;Mehmet;Lindenweg;80;12349;Beispieldorf;DE;23.01.2011
+1001067;Lehmann;Leon;Am Sägewerk;5b;12345;Musterstadt;DE;03.09.2011
+1001068;Voigt;Björn;Wiesengrund;44b;12347;Musterstadt-Nord;DE;15.05.2015
+1001069;Dietrich;Anna;Gartenstraße;116;12349;Beispieldorf;DE;12.05.2015
+1001070;Klein;Julia;Talstraße;112b;12349;Beispieldorf;DE;18.12.2020
+1001071;Werner;Michael;Schulstraße;109a;12347;Musterstadt-Nord;DE;19.05.2016
+1001072;Kaya;Lukas;Ahornweg;33b;12345;Musterstadt;DE;06.01.2011
+1001073;Ludwig;Laura;Gartenstraße;119;12347;Musterstadt-Nord;DE;12.09.2015
+1001074;Roth;Julia;Am Lärchenhang;103;12345;Musterstadt;DE;12.11.2012
+1001075;Arnold;Elif;Kirchgasse;23;12347;Musterstadt-Nord;DE;15.05.2013
+1001076;Klein;Sabine;Am Gänseberg;92;12349;Beispieldorf;DE;08.07.2016
+1001077;Möller;Stefan;Goethestraße;22a;12345;Musterstadt;DE;16.07.2009
+1001078;Dietrich;Jonas;Bahnhofstraße;27b;12345;Musterstadt;DE;04.08.2012
+1001079;Neumann;Dörte;Schützenstraße;54a;12347;Musterstadt-Nord;DE;19.04.2010
+1001080;Hofmann;Hans-Peter;Kastanienallee;1b;12347;Musterstadt-Nord;DE;05.05.2019
+1001081;Arnold;Jörg;Schützenstraße;31;12349;Beispieldorf;DE;14.10.2008
+1001082;Möller;Sabine;Fröbelstraße;116;12347;Musterstadt-Nord;DE;20.03.2013
+1001083;Schäfer;Merle;Lindenweg;44;12347;Musterstadt-Nord;DE;12.10.2008
+1001084;Yılmaz;Merle;Ahornweg;20;12345;Musterstadt;DE;10.12.2014
+1001085;Hartmann;Günter;Fröbelstraße;77;12345;Musterstadt;DE;24.04.2008
+1001086;Ludwig;Piotr;Hauptstraße;39b;12347;Musterstadt-Nord;DE;23.10.2011
+1001087;Kühn;Lena;Wiesengrund;122b;12347;Musterstadt-Nord;DE;05.05.2009
+1001088;Meyer;Dörte;Gartenstraße;139a;12345;Musterstadt;DE;07.08.2018
+1001089;Jäger;Fatma;Wiesengrund;66;12345;Musterstadt;DE;16.03.2009
+1001090;Beck;Giulia;Hauptstraße;70;12349;Beispieldorf;DE;16.01.2012
+1001091;Hahn;Felix;Hauptstraße;54;12349;Beispieldorf;DE;31.01.2015
+1001092;Richter;Ralf;Bahnhofstraße;34;12347;Musterstadt-Nord;DE;23.06.2010
+1001093;Berger;Mai;Goethestraße;135;12345;Musterstadt;DE;21.10.2013
+1001094;Lorenz;Nils;Am LÃ¤rchenhang;136;12345;Musterstadt;DE;13.11.2010
+1001095;Schmidt;Jürgen;Schützenstraße;48;12347;Musterstadt-Nord;DE;24.06.2009
+1001096;Klein;Merle;Am Lärchenhang;117;12349;Beispieldorf;DE;09.02.2008
+1001097;Graf;Merle;Fröbelstraße;52a;12349;Beispieldorf;DE;01.01.2009
+1001098;Schäfer;Heike;Ahornweg;87;12345;Musterstadt;DE;15.07.2017
+1001099;Wagner;Lena;Am Lärchenhang;63;12347;Musterstadt-Nord;DE;20.05.2021
+1001100;Schneider;Karl-Heinz;Schulstraße;80;12349;Beispieldorf;DE;29.10.2013
+1001101;Roth;Ursula;Birkenallee;104a;;Beispieldorf;DE;15.03.2009
+1001102;Busch;Dörte;Schulstraße;9b;12347;Musterstadt-Nord;DE;27.07.2009
+1001103;Lehmann;Felix;Talstraße;35a;12347;Musterstadt-Nord;DE;27.04.2012
+1001104;Graf;Lena;Am Gänseberg;57;12347;Musterstadt-Nord;DE;09.03.2008
+1001105;Becker;Stefan;Wiesengrund;45;12345;Musterstadt;DE;25.07.2017
+1001106;Jäger;Käthe;Bahnhofstraße;22;12345;Musterstadt;DE;20.03.2011
+1001107;Schmitt;Monika;Hauptstraße;23;12345;Musterstadt;DE;25.09.2020
+1001108;Fischer;Stefan;Rosenweg;23;12345;Musterstadt;DE;10.12.2019
+1001109;Köhler;Anna;Mühlenweg;23;12345;Musterstadt;DE;16.03.2016
+1001110;Zimmermann;Stefan;Gartenstraße;80a;12349;Beispieldorf;DE;08.04.2013
+1001111;Zimmermann;Monika;Am Lärchenhang;90a;12347;Musterstadt-Nord;DE;11.03.2014
+1001112;Frank;Dörte;Schützenstraße;28b;12345;Musterstadt;DE;07.09.2020
+1001113;Kühn;Jörg;Schulstraße;33;12347;Musterstadt-Nord;DE;12.09.2012
+1001114;Fuchs;Julia;Hauptstraße;103;12345;Musterstadt;DE;10.10.2010
+1001115;Ivanova;Käthe;Goethestraße;46;12349;Beispieldorf;DE;21.03.2014
+1001116;Günther;Lena;Hauptstraße;104a;12349;Beispieldorf;DE;16.10.2015
+1001117;Köhler;Björn;Goethestraße;109;12349;Beispieldorf;DE;11.03.2011
+1001118;Frank;Giulia;Bahnhofstraße;4;12347;Musterstadt-Nord;DE;14.08.2010
+1001119;Engel;Paul;Brückenstraße;120b;12349;Beispieldorf;DE;18.03.2008
+1001120;Dietrich;Petra;Wiesengrund;15;12345;Musterstadt;DE;26.04.2017
+1001121;Meyer;Piotr;Fröbelstraße;87;12345;Musterstadt;DE;27.05.2017
+1001122;Lorenz;Tanja;Am Gänseberg;42;12347;Musterstadt-Nord;DE;07.11.2008
+1001123;Günther;Mehmet;Am Lärchenhang;91a;12349;Beispieldorf;DE;03.08.2018
+1001124;Schmidt;Thomas;Lindenweg;2a;12347;Musterstadt-Nord;DE;06.06.2012
+1001125;Schubert;Nils;Hauptstraße;78;12345;Musterstadt;DE;03.09.2009
+1001126;Müller;Jonas;Brückenstraße;24;12345;Musterstadt;DE;19.05.2008
+1001127;Engel;Sabine;Lindenweg;115a;12349;Beispieldorf;DE;02.01.2011
+1001128;Voigt;Jörg;Brückenstraße;75a;12345;Musterstadt;DE;25.06.2017
+1001129;Schulz;Piotr;Schulstraße;10;12347;Musterstadt-Nord;DE;13.04.2010
+1001130;Hartmann;Piotr;Kirchgasse;136;12347;Musterstadt-Nord;DE;25.08.2014
+1001131;Beck;Fatma;Goethestraße;77;12349;Beispieldorf;DE;12.08.2017
+1001132;Popescu;Giulia;Gartenstraße;136a;12345;Musterstadt;DE;15.08.2021
+1001133;Hahn;Julia;Schulstraße;122;12349;Beispieldorf;DE;05.05.2015
+1001134;Lange;Jonas;Birkenallee;3;12347;Musterstadt-Nord;DE;24.03.2017
+1001135;Dietrich;Björn;Fröbelstraße;129b;12345;Musterstadt;DE;09.08.2015
+1001136;Yılmaz;Sabine;Am Gänseberg;45;12345;Musterstadt;DE;21.05.2010
+1001137;Lehmann;Sophie;Ahornweg;104b;12347;Musterstadt-Nord;DE;28.05.2016
+1001138;Schubert;Uwe;Fröbelstraße;20;12347;Musterstadt-Nord;DE;26.07.2008
+1001139;Sauer;Ralf;Am Gänseberg;65;12347;Musterstadt-Nord;DE;07.01.2013
+1001140;Meier;Nils;Kastanienallee;84;12347;Musterstadt-Nord;DE;16.01.2013
+1001141;Engel;Jürgen;Schützenstraße;116a;12347;Musterstadt-Nord;DE;05.03.2018
+1001142;Schneider;Jürgen;Fröbelstraße;94a;12347;Musterstadt-Nord;DE;31.12.2008
+1001143;Busch;Karl-Heinz;Kirchgasse;45;12349;Beispieldorf;DE;18.07.2013
+1001144;Popescu;Heike;Bahnhofstraße;58a;12349;Beispieldorf;DE;25.07.2020
+1001145;Schröder;Jörg;Ahornweg;60;12349;Beispieldorf;DE;22.01.2014
+1001146;Berger;Tanja;Lindenweg;124a;12345;Musterstadt;DE;02.05.2016
+1001147;Yılmaz;Paul;Lindenweg;59;12347;Musterstadt-Nord;DE;16.03.2013
+1001148;Kühn;Ursula;Schützenstraße;71a;12345;Musterstadt;DE;30.05.2019
+1001149;Fischer;Merle;Am Lärchenhang;27;12347;Musterstadt-Nord;DE;19.07.2017
+1001150;Schmidt;Jonas;Kirchgasse;85;12349;Beispieldorf;DE;09.02.2010
+1001151;Koch;Dörte;Birkenallee;34;12347;Musterstadt-Nord;DE;24.03.2020
+1001152;Bauer;Felix;Am Gänseberg;111;12345;Musterstadt;DE;13.04.2009
+1001153;Hofmann;Lena;Fröbelstraße;35a;12349;Beispieldorf;DE;23.05.2019
+1001154;Hartmann;Felix;Hauptstraße;28b;12347;Musterstadt-Nord;DE;05.02.2017
+1001155;Hahn;Mehmet;Am Gänseberg;3;12349;Beispieldorf;DE;26.10.2011
+1001156;Müller;Stefan;Schulstraße;105a;12345;Musterstadt;DE;08.09.2015
+1001157;Hofmann;Monika;Gartenstraße;138b;12347;Musterstadt-Nord;DE;06.08.2011
+1001158;Kaya;Ewa;Mühlenweg;108;12347;Musterstadt-Nord;DE;29.11.2010
+1001159;Schmidt;Anna;Gartenstraße;135;12347;Musterstadt-Nord;DE;02.11.2020
+1001160;Frank;Monika;Brückenstraße;24a;12347;Musterstadt-Nord;DE;26.06.2012
+1001161;Schulz;Giulia;Bahnhofstraße;72a;12349;Beispieldorf;DE;09.05.2015
+1001162;Böhm;Laura;Wiesengrund;79;12345;Musterstadt;DE;16.02.2019
+1001163;Hahn;Heike;Kirchgasse;97;12349;Beispieldorf;DE;25.09.2020
+1001164;Köhler;Jonas;Lindenweg;101;12345;Musterstadt;DE;26.03.2021
+1001165;Wagner;Mehmet;Birkenallee;55a;12347;Musterstadt-Nord;DE;31.05.2016
+1001166;Zimmermann;Piotr;Kastanienallee;9;12349;Beispieldorf;DE;30.08.2018
+1001167;Böhm;Ewa;Kirchgasse;64a;12345;Musterstadt;DE;12.04.2021
+1001168;Schneider;Dörte;Birkenallee;21b;12349;Beispieldorf;DE;20.02.2018
+1001169;Meyer;Elif;Gartenstraße;129;12347;Musterstadt-Nord;DE;23.07.2018
+1001170;Schubert;Laura;Wiesengrund;16;12345;Musterstadt;DE;23.03.2020
+1001171;Lorenz;Thomas;Wiesengrund;8a;12349;Beispieldorf;DE;10.03.2012
+1001172;Werner;Michael;Schulstraße;108;12349;Beispieldorf;DE;26.05.2018
+1001173;Schneider;Petra;Kirchgasse;84;12349;Beispieldorf;DE;01.05.2014
+1001174;Nguyen;Jörg;Am Gänseberg;70;12349;Beispieldorf;DE;02.07.2013
+1001175;Schwarz;Dörte;Am Lärchenhang;65b;12345;Musterstadt;DE;02.02.2010
+1001176;Braun;Mehmet;Goethestraße;17a;12345;Musterstadt;DE;15.05.2011
+1001177;Hoffmann;Fatma;Wiesengrund;71;12349;Beispieldorf;DE;09.02.2020
+1001178;Hofmann;Fatma;Mühlenweg;117;12349;Beispieldorf;DE;13.05.2012
+1001179;Schneider;Tanja;Rosenweg;56a;12345;Musterstadt;DE;07.01.2010
+1001180;Neumann;Lukas;Kirchgasse;97;12347;Musterstadt-Nord;DE;10.12.2008
+1001181;Jäger;Käthe;Am Sägewerk;116a;12347;Musterstadt-Nord;DE;14.04.2016
+1001182;Nowak;Hans-Peter;Rosenweg;80b;12345;Musterstadt;DE;10.01.2011
+1001183;Busch;Elif;Schützenstraße;46;12349;Beispieldorf;DE;08.09.2021
+1001184;MÃ¶ller;Käthe;Brückenstraße;32;12345;Musterstadt;DE;15.11.2011
+1001185;Dietrich;Mehmet;Brückenstraße;77;12345;Musterstadt;DE;17.04.2011
+1001186;Pohl;Elif;Bahnhofstraße;139a;12345;Musterstadt;DE;31.08.2014
+1001187;Ludwig;Monika;Kastanienallee;67b;12345;Musterstadt;DE;30.09.2020
+1001188;Müller;Lukas;Fröbelstraße;40;12347;Musterstadt-Nord;DE;23.07.2013
+1001189;Busch;Marie;Am Gänseberg;19a;12345;Musterstadt;DE;23.01.2013
+1001190;Schwarz;Leon;Am Sägewerk;46;12345;Musterstadt;DE;03.02.2021
+1001191;Fischer;Piotr;Birkenallee;127a;12345;Musterstadt;DE;27.12.2019
+1001192;Müller;Giulia;Kirchgasse;81;12345;Musterstadt;DE;10.04.2017
+1001193;Hoffmann;Heike;Birkenallee;10b;12345;Musterstadt;DE;10.12.2015
+1001194;;Tanja;Hauptstraße;13;12347;Musterstadt-Nord;DE;06.07.2013
+1001195;Nguyen;Paul;Am Gänseberg;11;12347;Musterstadt-Nord;DE;14.03.2020
+1001196;Schmidt;Ursula;Birkenallee;6a;12349;Beispieldorf;DE;14.10.2016
+1001197;Popescu;Dörte;Brückenstraße;68;12347;Musterstadt-Nord;DE;13.03.2009
+1001198;Yılmaz;Sophie;Bahnhofstraße;130b;12347;Musterstadt-Nord;DE;19.05.2021
+1001199;Wagner;Leon;Ahornweg;87b;12347;Musterstadt-Nord;DE;28.08.2011
+1001200;Ludwig;Sophie;Am Gänseberg;31;12345;Musterstadt;DE;15.08.2014
+1001201;Kühn;Michael;Am Gänseberg;38;12349;Beispieldorf;DE;21.06.2021
+1001202;BÃ¶hm;Paul;Hauptstraße;122a;12349;Beispieldorf;DE;31.03.2014
+1001203;Jung;Hans-Peter;Am Lärchenhang;105;12347;Musterstadt-Nord;DE;26.07.2013
+1001204;Wagner;Leon;Am Lärchenhang;133a;12345;Musterstadt;DE;28.02.2009
+1001205;Köhler;Ewa;Bahnhofstraße;102a;12345;Musterstadt;DE;09.03.2008
+1001206;Thomas;Monika;Kirchgasse;8;12345;Musterstadt;DE;09.07.2008
+1001207;Busch;Björn;Bahnhofstraße;35a;12347;Musterstadt-Nord;DE;15.08.2014
+1001208;Arnold;Felix;Ahornweg;31b;12349;Beispieldorf;DE;10.11.2015
+1001209;Hahn;Monika;Kirchgasse;105;12345;Musterstadt;DE;11.12.2014
+1001210;Beck;Ursula;Wiesengrund;3;12345;Musterstadt;DE;15.06.2017
+1001211;Schulz;Paul;Schulstraße;51;12345;Musterstadt;DE;21.04.2019
+1001212;Hofmann;Stefan;Bahnhofstraße;96;12349;Beispieldorf;DE;11.10.2014
+1001213;Schäfer;Käthe;Wiesengrund;32b;12347;Musterstadt-Nord;DE;28.11.2020
+1001214;Krause;Ewa;Brückenstraße;104b;12347;Musterstadt-Nord;DE;28.05.2015
+1001215;Graf;Mehmet;Kastanienallee;127;12347;Musterstadt-Nord;DE;07.04.2020
+1001216;Krause;Karl-Heinz;Schützenstraße;126;;Musterstadt-Nord;DE;22.03.2011
+1001217;Ludwig;Günter;Schulstraße;54b;12345;Musterstadt;DE;23.10.2013
+1001218;Horn;Ursula;Am Gänseberg;58b;12349;Beispieldorf;DE;17.01.2009
+1001219;Ivanova;Ursula;Fröbelstraße;19b;12347;Musterstadt-Nord;DE;21.08.2021
+1001220;Müller;Mehmet;Kirchgasse;32;12349;Beispieldorf;DE;18.05.2014
+1001221;Müller;Thomas;Fröbelstraße;8a;12347;Musterstadt-Nord;DE;11.07.2020
+1001222;Vogt;Giulia;Fröbelstraße;70;12345;Musterstadt;DE;24.03.2016
+1001223;Beck;Jörg;Lindenweg;73b;12347;Musterstadt-Nord;DE;24.01.2015
+1001224;Rossi;Thomas;Am Sägewerk;54;12349;Beispieldorf;DE;02.03.2021
+1001225;Hoffmann;Stefan;Am Sägewerk;139;12349;Beispieldorf;DE;05.06.2021
+1001226;Schmidt;Günter;Am Sägewerk;81;12345;Musterstadt;DE;24.05.2021
+1001227;Fuchs;Heike;Lindenweg;27;12349;Beispieldorf;DE;12.08.2015
+1001228;Schulz;Dörte;Wiesengrund;130a;12347;Musterstadt-Nord;DE;29.03.2019
+1001229;Dietrich;Ralf;Rosenweg;103;12349;Beispieldorf;DE;11.06.2021
+1001230;Becker;Ralf;Mühlenweg;13b;12347;Musterstadt-Nord;DE;26.02.2011
+1001231;Bergmann;Jonas;Mühlenweg;108;12345;Musterstadt;DE;31.01.2018
+1001232;Ludwig;Jonas;Talstraße;128b;12347;Musterstadt-Nord;DE;09.05.2015
+1001233;Hoffmann;Fatma;Brückenstraße;15;12345;Musterstadt;DE;31.07.2016
+1001234;Schneider;Dörte;Schützenstraße;137a;12349;Beispieldorf;DE;26.03.2013
+1001235;Meier;Lena;Talstraße;13b;12345;Musterstadt;DE;26.08.2021
+1001236;Thomas;Elif;Birkenallee;29;12349;Beispieldorf;DE;01.09.2021
+1001237;Meyer;Monika;Hauptstraße;87b;12347;Musterstadt-Nord;DE;10.09.2017
+1001238;Lehmann;Sabine;Brückenstraße;40;12345;Musterstadt;DE;21.08.2020
+1001239;Vogt;Mai;Wiesengrund;121;12349;Beispieldorf;DE;18.02.2016
+1001240;Fischer;Paul;Kirchgasse;44a;12345;Musterstadt;DE;21.04.2020
+1001241;Graf;Fatma;Kastanienallee;72;12349;Beispieldorf;DE;11.10.2018
+1001242;Sauer;Paul;Schulstraße;76;12349;Beispieldorf;DE;16.08.2015
+1001243;Kaya;Ralf;Schulstraße;44;12345;Musterstadt;DE;08.04.2009
+1001244;Werner;Mai;Ahornweg;11a;12349;Beispieldorf;DE;14.07.2019
+1001245;Jung;Thomas;Birkenallee;132a;12349;Beispieldorf;DE;11.10.2019
+1001246;Arnold;Sabine;Schulstraße;139b;12345;Musterstadt;DE;16.06.2019
+1001247;Vogel;Dörte;Ahornweg;60;12347;Musterstadt-Nord;DE;17.10.2017
+1001248;Roth;Andreas;Wiesengrund;4a;12349;Beispieldorf;DE;11.04.2010
+1001249;Berger;Paul;Birkenallee;68;12347;Musterstadt-Nord;DE;02.06.2019
+1001250;Hoffmann;Sophie;Am Lärchenhang;137b;12349;Beispieldorf;DE;26.01.2021
+1001251;Wagner;Ursula;Kastanienallee;115b;12347;Musterstadt-Nord;DE;16.03.2013
+1001252;Krause;Björn;Schulstraße;82a;12345;Musterstadt;DE;08.05.2019
+1001253;Voigt;Lukas;Lindenweg;85b;12349;Beispieldorf;DE;02.09.2011
+1001254;Möller;Elif;Brückenstraße;99a;12347;Musterstadt-Nord;DE;18.12.2011
+1001255;Hoffmann;Günter;Goethestraße;25a;12345;Musterstadt;DE;21.03.2010
+1001256;Zimmermann;Ewa;Kirchgasse;52;12347;Musterstadt-Nord;DE;20.10.2015
+1001257;Köhler;Jörg;Schulstraße;81a;12345;Musterstadt;DE;25.11.2011
+1001258;Beck;Merle;Hauptstraße;25a;12349;Beispieldorf;DE;14.08.2009
+1001259;Wagner;Petra;Brückenstraße;36a;12347;Musterstadt-Nord;DE;29.04.2020
+1001260;Krause;Laura;Fröbelstraße;33a;12345;Musterstadt;DE;23.09.2020
+1001261;Horn;Laura;Hauptstraße;46;12347;Musterstadt-Nord;DE;02.09.2012
+1001262;Voigt;Giulia;Birkenallee;97;12347;Musterstadt-Nord;DE;23.07.2014
+1001263;Roth;Björn;TalstraÃe;74;12349;Beispieldorf;DE;07.10.2017
+1001264;Ivanova;Paul;Goethestraße;50;12345;Musterstadt;DE;05.04.2019
+1001265;Nowak;Heike;Am Gänseberg;27;12347;Musterstadt-Nord;DE;27.09.2009
+1001266;Kühn;Ewa;Bahnhofstraße;104b;12345;Musterstadt;DE;03.10.2014
+1001267;Wagner;Hans-Peter;BahnhofstraÃe;48;12345;Musterstadt;DE;07.04.2019
+1001268;Neumann;Jürgen;Talstraße;5;12347;Musterstadt-Nord;DE;19.06.2014
+1001269;Rossi;Ursula;Schützenstraße;64;12347;Musterstadt-Nord;DE;20.11.2010
+1001270;Berger;Thomas;Mühlenweg;54;12345;Musterstadt;DE;05.01.2013
+1001271;Ludwig;Lukas;Brückenstraße;48b;12345;Musterstadt;DE;06.09.2014
+1001272;Nguyen;Ewa;Hauptstraße;45;12347;Musterstadt-Nord;DE;18.08.2017
+1001273;Hofmann;Elif;Am Lärchenhang;24;12347;Musterstadt-Nord;DE;24.01.2017
+1001274;Voigt;Jürgen;Kirchgasse;64a;12347;Musterstadt-Nord;DE;21.06.2014
+1001275;Lehmann;Leon;Am Lärchenhang;112;12347;Musterstadt-Nord;DE;03.09.2012
+1001276;Zimmermann;Günter;Am Sägewerk;87;12345;Musterstadt;DE;17.07.2012
+1001277;Richter;Leon;Am Sägewerk;39;12347;Musterstadt-Nord;DE;25.08.2018
+1001278;Schwarz;Günter;Mühlenweg;101b;12347;Musterstadt-Nord;DE;06.09.2020
+1001279;Hahn;Sabine;Kirchgasse;140;12349;Beispieldorf;DE;13.12.2015
+1001280;Vogel;Uwe;Am Gänseberg;2;12349;Beispieldorf;DE;02.07.2017
+1001281;Vogel;Ralf;Hauptstraße;36a;12349;Beispieldorf;DE;30.08.2012
+1001282;Richter;Mai;GartenstraÃe;49b;12347;Musterstadt-Nord;DE;10.02.2011
+1001283;Meier;Thomas;Hauptstraße;106b;12349;Beispieldorf;DE;16.05.2015
+1001284;Hahn;Giulia;Birkenallee;56a;12347;Musterstadt-Nord;DE;07.08.2012
+1001285;Fuchs;Tanja;Mühlenweg;103;12345;Musterstadt;DE;28.03.2021
+1001286;Schmitt;Stefan;Brückenstraße;37;12345;Musterstadt;DE;04.04.2019
+1001287;Pohl;Giulia;Am Lärchenhang;16;12349;Beispieldorf;DE;21.03.2010
+1001288;Frank;Jonas;Schulstraße;137a;12345;Musterstadt;DE;24.01.2011
+1001289;Kaya;Dörte;Lindenweg;55a;12349;Beispieldorf;DE;06.04.2016
+1001290;Hoffmann;Andreas;Brückenstraße;110;12347;Musterstadt-Nord;DE;05.06.2020
+1001291;Wagner;Fatma;Talstraße;56;12345;Musterstadt;DE;21.05.2021
+1001292;Jung;Heike;Am Gänseberg;100;12349;Beispieldorf;DE;05.09.2013
+1001293;Schubert;Elif;Goethestraße;135;12347;Musterstadt-Nord;DE;23.07.2021
+1001294;Koch;Mai;Schulstraße;48a;12347;Musterstadt-Nord;DE;02.07.2011
+1001295;Thomas;Lena;Schulstraße;93a;12347;Musterstadt-Nord;DE;22.10.2013
+1001296;Schäfer;Günter;Fröbelstraße;6;12345;Musterstadt;DE;26.02.2014
+1001297;Neumann;Uwe;Birkenallee;26a;12349;Beispieldorf;DE;26.02.2011
+1001298;Kaya;Jonas;Hauptstraße;138;;Musterstadt-Nord;DE;28.06.2011
+1001299;Fischer;Jonas;Mühlenweg;64;12349;Beispieldorf;DE;10.05.2012
+1001300;Fuchs;Leon;Hauptstraße;77;12345;Musterstadt;DE;10.06.2013
+1001301;Arnold;Michael;Goethestraße;58;12349;Beispieldorf;DE;21.09.2015
+1001302;Klein;Ursula;Hauptstraße;59a;12349;Beispieldorf;DE;08.03.2010
+1001303;Hartmann;Ralf;Hauptstraße;140;12349;Beispieldorf;DE;06.01.2008
+1001304;Bergmann;Ursula;Schützenstraße;13;12349;Beispieldorf;DE;29.08.2019
+1001305;Arnold;Leon;Am Lärchenhang;18;12345;Musterstadt;DE;05.06.2017
+1001306;Voigt;Piotr;Kirchgasse;116;12345;Musterstadt;DE;20.12.2008
+1001307;Ludwig;Merle;Birkenallee;50a;12349;Beispieldorf;DE;09.08.2011
+1001308;Fuchs;Hans-Peter;Am Gänseberg;83;12347;Musterstadt-Nord;DE;23.05.2013
+1001309;Kühn;Mai;Talstraße;137;12345;Musterstadt;DE;27.04.2014
+1001310;Hartmann;Michael;Kastanienallee;75;12349;Beispieldorf;DE;07.11.2009
+1001311;Neumann;Monika;Fröbelstraße;76;12345;Musterstadt;DE;04.08.2008
+1001312;Wolf;Michael;Rosenweg;9;12345;Musterstadt;DE;24.02.2021
+1001313;Nowak;Julia;Kastanienallee;58a;12347;Musterstadt-Nord;DE;16.07.2021
+1001314;Beck;Tanja;Kastanienallee;80;12347;Musterstadt-Nord;DE;14.03.2011
+1001315;Keller;Felix;Wiesengrund;4;12345;Musterstadt;DE;23.05.2012
+1001316;Becker;Fatma;Talstraße;123b;12345;Musterstadt;DE;30.08.2009
+1001317;Bergmann;Tanja;Fröbelstraße;32b;12345;Musterstadt;DE;26.06.2011
+1001318;JÃ¤ger;Ralf;Kirchgasse;117;12345;Musterstadt;DE;24.01.2020
+1001319;Jung;Leon;Ahornweg;52a;12347;Musterstadt-Nord;DE;14.10.2020
+1001320;Nowak;Hans-Peter;Rosenweg;17;12345;Musterstadt;DE;09.04.2014
+1001321;Fuchs;Paul;Am Gänseberg;72b;12345;Musterstadt;DE;12.09.2010
+1001322;Hofmann;Nils;Wiesengrund;107a;12345;Musterstadt;DE;10.03.2013
+1001323;;Günter;Brückenstraße;127a;12345;Musterstadt;DE;26.09.2015
+1001324;Voigt;Petra;Am Sägewerk;119;12349;Beispieldorf;DE;28.08.2019
+1001325;Roth;Anna;Am Lärchenhang;125a;12349;Beispieldorf;DE;13.11.2016
+1001326;Werner;Thomas;Birkenallee;140;12347;Musterstadt-Nord;DE;26.06.2017
+1001327;Nguyen;Jürgen;Am Sägewerk;98;12349;Beispieldorf;DE;12.02.2020
+1001328;Schmidt;Leon;Lindenweg;53a;12347;Musterstadt-Nord;DE;05.09.2013
+1001329;Hoffmann;Sabine;Rosenweg;13;12345;Musterstadt;DE;11.06.2015
+1001330;Busch;Mehmet;Birkenallee;62;12345;Musterstadt;DE;19.08.2016
+1001331;Rossi;Jonas;Hauptstraße;27a;12349;Beispieldorf;DE;21.07.2016
+1001332;Schubert;Käthe;Rosenweg;133a;12345;Musterstadt;DE;22.06.2017
+1001333;Schulz;Tanja;Birkenallee;92b;12345;Musterstadt;DE;19.10.2015
+1001334;Voigt;Andreas;Wiesengrund;39b;12347;Musterstadt-Nord;DE;06.03.2016
+1001335;Nowak;Nils;Birkenallee;109a;12349;Beispieldorf;DE;31.08.2012
+1001336;Kühn;Monika;Rosenweg;16;12349;Beispieldorf;DE;13.08.2019
+1001337;Klein;Petra;Fröbelstraße;121a;12347;Musterstadt-Nord;DE;30.03.2019
+1001338;Nowak;Thomas;Gartenstraße;76;12345;Musterstadt;DE;28.02.2009
+1001339;Sauer;Käthe;Schützenstraße;76;12347;Musterstadt-Nord;DE;05.04.2013
+1001340;Jäger;Merle;Am Sägewerk;20;12345;Musterstadt;DE;18.04.2008
+1001341;Jäger;Fatma;Rosenweg;73a;12345;Musterstadt;DE;14.02.2009
+1001342;Dietrich;Leon;Rosenweg;54;12347;Musterstadt-Nord;DE;29.05.2021
+1001343;Fuchs;Dörte;GartenstraÃe;57;12349;Beispieldorf;DE;23.03.2019
+1001344;Werner;Julia;Kirchgasse;40;12347;Musterstadt-Nord;DE;05.02.2019
+1001345;Lorenz;Marie;Schulstraße;6b;12345;Musterstadt;DE;08.12.2009
+1001346;Schmitt;Anna;Schützenstraße;56a;12347;Musterstadt-Nord;DE;02.01.2010
+1001347;Schulz;Leon;Kirchgasse;86;12349;Beispieldorf;DE;12.03.2020
+1001348;Rossi;Laura;Schulstraße;36a;12345;Musterstadt;DE;28.10.2015
+1001349;Neumann;Sabine;Wiesengrund;129;12349;Beispieldorf;DE;04.07.2020
+1001350;Krause;Fatma;Schulstraße;136b;12347;Musterstadt-Nord;DE;18.04.2013
+1001351;Koch;Mehmet;Goethestraße;92;12349;Beispieldorf;DE;15.08.2011
+1001352;Schubert;Ewa;Am Gänseberg;41;12347;Musterstadt-Nord;DE;03.10.2017
+1001353;Lange;Piotr;Goethestraße;3b;12349;Beispieldorf;DE;26.11.2016
+1001354;Yılmaz;Giulia;Talstraße;88b;12345;Musterstadt;DE;05.06.2018
+1001355;Yılmaz;Heike;Mühlenweg;100;12347;Musterstadt-Nord;DE;25.01.2021
+1001356;Hartmann;Stefan;Rosenweg;12;12349;Beispieldorf;DE;18.01.2014
+1001357;Kowalski;Jörg;Goethestraße;101;12345;Musterstadt;DE;01.11.2011
+1001358;Günther;Hans-Peter;Gartenstraße;6;12347;Musterstadt-Nord;DE;19.08.2016
+1001359;Köhler;Giulia;Birkenallee;116;12345;Musterstadt;DE;19.06.2014
+1001360;Engel;Laura;Rosenweg;57;12347;Musterstadt-Nord;DE;18.04.2014
+1001361;Bergmann;Dörte;Schützenstraße;138a;12349;Beispieldorf;DE;15.06.2012
+1001362;Thomas;Käthe;HauptstraÃe;118a;12345;Musterstadt;DE;25.07.2018
+1001363;Thomas;Sophie;Brückenstraße;82;12345;Musterstadt;DE;13.05.2021
+1001364;Kühn;Jörg;Fröbelstraße;37b;12349;Beispieldorf;DE;30.09.2015
+1001365;Horn;Michael;Mühlenweg;80;12349;Beispieldorf;DE;14.06.2009
+1001366;Graf;Stefan;Am Lärchenhang;92;12345;Musterstadt;DE;05.05.2011
+1001367;Kowalski;Michael;Bahnhofstraße;135;12345;Musterstadt;DE;08.11.2019
+1001368;Graf;Sophie;Rosenweg;81;12347;Musterstadt-Nord;DE;16.05.2017
+1001369;Bauer;Hans-Peter;Am Gänseberg;109;12349;Beispieldorf;DE;07.07.2017
+1001370;Horn;Laura;Hauptstraße;61b;12345;Musterstadt;DE;10.10.2017
+1001371;Engel;Merle;Brückenstraße;86;12345;Musterstadt;DE;27.03.2021
+1001372;Voigt;Nils;Schulstraße;15;12349;Beispieldorf;DE;07.06.2013
+1001373;Hofmann;Andreas;Rosenweg;12;12347;Musterstadt-Nord;DE;27.05.2010
+1001374;Rossi;Karl-Heinz;Birkenallee;50;12349;Beispieldorf;DE;16.09.2014
+1001375;Horn;Laura;Wiesengrund;33a;12349;Beispieldorf;DE;19.02.2018
+1001376;Roth;Thomas;Am Sägewerk;20;12347;Musterstadt-Nord;DE;30.04.2018
+1001377;Neumann;Ralf;Mühlenweg;7;12347;Musterstadt-Nord;DE;11.07.2019
+1001378;Busch;Nils;Hauptstraße;114;12347;Musterstadt-Nord;DE;25.10.2009
+1001379;Krüger;Nils;Brückenstraße;89;12345;Musterstadt;DE;03.02.2015
+1001380;Wagner;Jörg;Am Lärchenhang;13;12347;Musterstadt-Nord;DE;10.03.2008
+1001381;Kühn;Sabine;Am Gänseberg;19;12347;Musterstadt-Nord;DE;19.06.2013
+1001382;Rossi;Petra;Gartenstraße;20a;12349;Beispieldorf;DE;21.03.2017
+1001383;Bergmann;Monika;Bahnhofstraße;11;12345;Musterstadt;DE;23.10.2009
+1001384;Schäfer;Petra;Hauptstraße;136;12347;Musterstadt-Nord;DE;06.02.2021
+1001385;Köhler;Piotr;Schützenstraße;128;12347;Musterstadt-Nord;DE;02.01.2018
+1001386;Bauer;Karl-Heinz;Fröbelstraße;54a;12347;Musterstadt-Nord;DE;18.03.2020
+1001387;Frank;Mehmet;Am Lärchenhang;18;12349;Beispieldorf;DE;20.07.2016
+1001388;Hahn;Thomas;Mühlenweg;102b;12345;Musterstadt;DE;28.04.2017
+1001389;Meier;Björn;Hauptstraße;72b;12345;Musterstadt;DE;13.07.2021
+1001390;Schwarz;Tanja;Birkenallee;13a;12345;Musterstadt;DE;10.02.2010
+1001391;Beck;Käthe;Bahnhofstraße;123;12349;Beispieldorf;DE;05.09.2019
+1001392;Rossi;Sabine;Talstraße;107;12347;Musterstadt-Nord;DE;26.05.2020
+1001393;Berger;Nils;Schützenstraße;27a;12345;Musterstadt;DE;16.03.2017
+1001394;Schubert;Björn;Hauptstraße;128;12349;Beispieldorf;DE;22.10.2015
+1001395;Kaya;Jürgen;Kastanienallee;15;12349;Beispieldorf;DE;27.06.2021
+1001396;Horn;Sabine;Schulstraße;38;12349;Beispieldorf;DE;27.10.2017
+1001397;Günther;Sabine;Am Sägewerk;67;12345;Musterstadt;DE;30.08.2012
+1001398;Dietrich;Monika;Brückenstraße;93b;12347;Musterstadt-Nord;DE;23.03.2014
+1001399;Fischer;Giulia;Gartenstraße;110a;12347;Musterstadt-Nord;DE;19.01.2011
+1001400;Berger;Anna;Kirchgasse;112;12349;Beispieldorf;DE;10.02.2010
+1001401;Schubert;Laura;Lindenweg;31b;12347;Musterstadt-Nord;DE;18.07.2015
+1001402;Schulz;Karl-Heinz;FrÃ¶belstraÃe;90;12347;Musterstadt-Nord;DE;26.06.2018
+1001403;Hofmann;Sophie;Birkenallee;47b;12349;Beispieldorf;DE;30.11.2011
+1001404;Schneider;Merle;Lindenweg;139;12345;Musterstadt;DE;03.03.2013
+1001405;Kaya;Paul;Kirchgasse;66;12345;Musterstadt;DE;19.04.2010
+1001406;Popescu;Ewa;Kastanienallee;66;12347;Musterstadt-Nord;DE;13.02.2016
+1001407;Schmidt;Andreas;Kastanienallee;70a;12347;Musterstadt-Nord;DE;07.10.2020
+1001408;Werner;Jonas;Schützenstraße;73;12349;Beispieldorf;DE;23.06.2021
+1001409;Fuchs;Merle;Wiesengrund;55;12349;Beispieldorf;DE;05.01.2017
+1001410;Günther;Mai;Schützenstraße;111a;12349;Beispieldorf;DE;14.05.2008
+1001411;Vogt;Tanja;Mühlenweg;118;12349;Beispieldorf;DE;25.02.2009
+1001412;Popescu;Ewa;Talstraße;20b;12345;Musterstadt;DE;12.06.2008
+1001413;Lehmann;Björn;Talstraße;105a;12345;Musterstadt;DE;12.09.2015
+1001414;Nowak;Ewa;Kirchgasse;138;12345;Musterstadt;DE;13.11.2011
+1001415;Jäger;Käthe;Goethestraße;19a;12347;Musterstadt-Nord;DE;13.06.2014
+1001416;Werner;Anna;Talstraße;22b;12349;Beispieldorf;DE;05.08.2014
+1001417;Günther;Mehmet;Brückenstraße;55b;12347;Musterstadt-Nord;DE;30.05.2019
+1001418;Hoffmann;Ursula;Kirchgasse;60;12349;Beispieldorf;DE;26.05.2012
+1001419;Roth;Uwe;Am Lärchenhang;63a;12345;Musterstadt;DE;09.01.2015
+1001420;Möller;Lena;Gartenstraße;115a;12347;Musterstadt-Nord;DE;20.05.2013
+1001421;Kaya;Günter;Wiesengrund;108b;12347;Musterstadt-Nord;DE;23.07.2008
+1001422;Becker;Sophie;Gartenstraße;16b;12349;Beispieldorf;DE;16.01.2009
+1001423;Vogt;Sophie;Gartenstraße;34a;12345;Musterstadt;DE;20.04.2008
+1001424;Popescu;Thomas;Ahornweg;27;12345;Musterstadt;DE;16.01.2018
+1001425;Schneider;Paul;Am Lärchenhang;38b;12347;Musterstadt-Nord;DE;26.12.2010
+1001426;Vogel;Giulia;Brückenstraße;5;12347;Musterstadt-Nord;DE;05.06.2013
+1001427;Becker;Felix;Schulstraße;18;12345;Musterstadt;DE;04.07.2009
+1001428;Frank;Monika;Birkenallee;117;12345;Musterstadt;DE;22.01.2008
+1001429;Koch;Thomas;Brückenstraße;25;12347;Musterstadt-Nord;DE;21.03.2016
+1001430;Pohl;Leon;Am Gänseberg;31a;12347;Musterstadt-Nord;DE;19.04.2009
+1001431;Koch;Heike;Brückenstraße;137b;12345;Musterstadt;DE;02.12.2008
+1001432;Schulz;Dörte;Am Sägewerk;27;12345;Musterstadt;DE;19.01.2015
+1001433;Berger;Günter;Bahnhofstraße;49;12345;Musterstadt;DE;25.03.2008
+1001434;Wagner;Merle;Ahornweg;23;12347;Musterstadt-Nord;DE;18.02.2017
+1001435;Zimmermann;Marie;Schützenstraße;69;12345;Musterstadt;DE;08.05.2017
+1001436;Popescu;Monika;Ahornweg;37a;12347;Musterstadt-Nord;DE;29.05.2011
+1001437;Bergmann;Björn;Am SÃ¤gewerk;59;12347;Musterstadt-Nord;DE;26.11.2010
+1001438;Busch;Julia;Mühlenweg;38b;12347;Musterstadt-Nord;DE;15.08.2014
+1001439;Günther;Piotr;Rosenweg;77a;12347;Musterstadt-Nord;DE;13.12.2016
+1001440;Nowak;Käthe;Schulstraße;57b;12347;Musterstadt-Nord;DE;29.05.2019
+1001441;Werner;Elif;Kastanienallee;61;12349;Beispieldorf;DE;05.03.2009
+1001442;Schneider;Julia;Schulstraße;36b;12349;Beispieldorf;DE;11.03.2010
+1001443;Pohl;Andreas;Birkenallee;134b;12349;Beispieldorf;DE;24.07.2020
+1001444;Krause;Marie;Lindenweg;105a;12347;Musterstadt-Nord;DE;28.08.2020
+1001445;Ivanova;Jürgen;Ahornweg;48;12349;Beispieldorf;DE;13.01.2020
+1001446;Ludwig;Jörg;Fröbelstraße;129;12349;Beispieldorf;DE;07.04.2015
+1001447;Vogel;Julia;Birkenallee;138a;12347;Musterstadt-Nord;DE;11.06.2009
+1001448;Vogt;Lukas;Talstraße;19;12347;Musterstadt-Nord;DE;03.07.2010
+1001449;Schmidt;Marie;Goethestraße;110;12347;Musterstadt-Nord;DE;08.09.2020
+1001450;Krüger;Giulia;Ahornweg;56;12347;Musterstadt-Nord;DE;22.07.2016
+1001451;Vogt;Marie;Bahnhofstraße;134;12349;Beispieldorf;DE;09.11.2009
+1001452;Zimmermann;Mehmet;Hauptstraße;89;12347;Musterstadt-Nord;DE;01.12.2008
+1001453;Kowalski;Monika;Birkenallee;104;12347;Musterstadt-Nord;DE;28.01.2009
+1001454;Jäger;Lena;Rosenweg;83;12345;Musterstadt;DE;24.02.2019
+1001455;Braun;Elif;Talstraße;36;12347;Musterstadt-Nord;DE;03.02.2012
+1001456;Yılmaz;Dörte;Gartenstraße;95a;12347;Musterstadt-Nord;DE;27.12.2013
+1001457;Vogel;Lukas;Lindenweg;40b;12347;Musterstadt-Nord;DE;25.02.2010
+1001458;Kühn;Tanja;Schützenstraße;90a;12347;Musterstadt-Nord;DE;27.10.2008
+1001459;Günther;Thomas;Rosenweg;84;12345;Musterstadt;DE;11.11.2014
+1001460;Thomas;Tanja;Mühlenweg;89;12347;Musterstadt-Nord;DE;27.05.2018
+1001461;Wolf;Leon;Bahnhofstraße;13;12345;Musterstadt;DE;28.08.2013
+1001462;Günther;Andreas;Kirchgasse;74b;12347;Musterstadt-Nord;DE;10.08.2009
+1001463;Dietrich;Thomas;Ahornweg;85;12347;Musterstadt-Nord;DE;16.01.2015
+1001464;Günther;Petra;Bahnhofstraße;40b;12347;Musterstadt-Nord;DE;03.05.2012
+1001465;Roth;Anna;Kirchgasse;55;12345;Musterstadt;DE;28.09.2014
+1001466;Kowalski;Günter;Bahnhofstraße;133;12347;Musterstadt-Nord;DE;12.05.2016
+1001467;Lange;Nils;Mühlenweg;119;12345;Musterstadt;DE;15.09.2016
+1001468;Kühn;Jonas;Kastanienallee;46b;12347;Musterstadt-Nord;DE;12.03.2010
+1001469;Köhler;Heike;Schulstraße;29;12349;Beispieldorf;DE;16.02.2021
+1001470;Schmitt;Ewa;Am Lärchenhang;64;12347;Musterstadt-Nord;DE;01.12.2018
+1001471;Müller;Laura;Mühlenweg;50b;12347;Musterstadt-Nord;DE;07.02.2014
+1001472;Schmitt;Anna;Birkenallee;134;12349;Beispieldorf;DE;26.02.2009
+1001473;Thomas;Heike;Kirchgasse;94a;12349;Beispieldorf;DE;10.06.2011
+1001474;Hartmann;Fatma;GoethestraÃe;45;12345;Musterstadt;DE;27.04.2013
+1001475;Popescu;Käthe;Birkenallee;18;12349;Beispieldorf;DE;02.10.2016
+1001476;Schröder;Karl-Heinz;Mühlenweg;23;12349;Beispieldorf;DE;23.09.2011
+1001477;Kühn;Jörg;Gartenstraße;47;12349;Beispieldorf;DE;04.06.2014
+1001478;Schubert;Dörte;Am Sägewerk;56a;12345;Musterstadt;DE;01.10.2014
+1001479;Krüger;Uwe;Mühlenweg;48a;12345;Musterstadt;DE;23.08.2012
+1001480;Yılmaz;Mehmet;Gartenstraße;1b;12345;Musterstadt;DE;12.07.2014
+1001481;Yılmaz;Ewa;Bahnhofstraße;3a;12347;Musterstadt-Nord;DE;07.06.2010
+1001482;Wagner;Lukas;Goethestraße;102b;12349;Beispieldorf;DE;23.04.2010
+1001483;Braun;Elif;Kirchgasse;12;12349;Beispieldorf;DE;02.09.2014
+1001484;Lehmann;Lukas;Bahnhofstraße;125;12349;Beispieldorf;DE;06.12.2010
+1001485;Wolf;Leon;Wiesengrund;71;12345;Musterstadt;DE;13.07.2013
+1001486;Lehmann;Karl-Heinz;Goethestraße;3;12347;Musterstadt-Nord;DE;03.04.2016
+1001487;Koch;Ursula;Lindenweg;78;12345;Musterstadt;DE;06.03.2020
+1001488;Weber;Felix;Fröbelstraße;7;12345;Musterstadt;DE;19.03.2017
+1001489;Engel;Julia;Birkenallee;98;12345;Musterstadt;DE;17.10.2016
+1001490;Meier;Lukas;Hauptstraße;100;12345;Musterstadt;DE;13.04.2015
+1001491;Köhler;Sophie;Kirchgasse;21a;12349;Beispieldorf;DE;07.02.2013
+1001492;Koch;Felix;Wiesengrund;56;12349;Beispieldorf;DE;05.09.2016
+1001493;Beck;Paul;Fröbelstraße;101;12349;Beispieldorf;DE;03.07.2014
+1001494;Sauer;Käthe;Hauptstraße;130;12349;Beispieldorf;DE;28.10.2015
+1001495;Hartmann;Fatma;Schützenstraße;98b;12345;Musterstadt;DE;08.07.2009
+1001496;Kowalski;Mai;SchulstraÃe;97;12347;Musterstadt-Nord;DE;20.03.2021
+1001497;Lange;Andreas;Gartenstraße;42;12347;Musterstadt-Nord;DE;01.03.2009
+1001498;Roth;Uwe;Schulstraße;49;12349;Beispieldorf;DE;14.10.2016
+1001499;Richter;Petra;Fröbelstraße;88;12349;Beispieldorf;DE;23.12.2020
+1001500;Lorenz;Lena;Schützenstraße;136a;12349;Beispieldorf;DE;18.01.2012
+1001501;Ivanova;Giulia;Schulstraße;139a;12349;Beispieldorf;DE;30.07.2011
+1001502;Berger;Ralf;Lindenweg;65;12345;Musterstadt;DE;15.02.2016
+1001503;Lorenz;Lukas;Am Sägewerk;29a;12345;Musterstadt;DE;27.09.2014
+1001504;Schneider;Ursula;Talstraße;21;12347;Musterstadt-Nord;DE;28.07.2011
+1001505;Beck;Stefan;Rosenweg;44a;12345;Musterstadt;DE;09.03.2014
+1001506;Schmidt;Ewa;Ahornweg;56a;12349;Beispieldorf;DE;05.02.2009
+1001507;Vogt;Björn;Rosenweg;12;12345;Musterstadt;DE;31.08.2021
+1001508;Schröder;Felix;Schulstraße;8b;12349;Beispieldorf;DE;26.08.2009
+1001509;Richter;Leon;Goethestraße;42b;12347;Musterstadt-Nord;DE;05.01.2020
+1001510;Jung;Jürgen;Brückenstraße;120;12345;Musterstadt;DE;23.08.2016
+1001511;Horn;Lukas;Gartenstraße;79;12347;Musterstadt-Nord;DE;16.05.2018
+1001512;Kaya;Petra;Kastanienallee;97;12345;Musterstadt;DE;28.07.2015
+1001513;Meyer;Jürgen;Brückenstraße;58b;12349;Beispieldorf;DE;24.10.2020
+1001514;Yılmaz;Fatma;Rosenweg;124;12347;Musterstadt-Nord;DE;10.11.2010
+1001515;Schwarz;Mai;Bahnhofstraße;26;12349;Beispieldorf;DE;03.06.2013
+1001516;Ivanova;Jörg;Kirchgasse;56;12349;Beispieldorf;DE;21.01.2018
+1001517;Köhler;Mehmet;Am Gänseberg;78a;12347;Musterstadt-Nord;DE;11.04.2015
+1001518;Kühn;Stefan;Fröbelstraße;64;12349;Beispieldorf;DE;06.03.2009
+1001519;Schneider;Jörg;Am Sägewerk;103b;12345;Musterstadt;DE;02.03.2015
+1001520;Werner;Marie;Birkenallee;88;12345;Musterstadt;DE;21.01.2012
+1001521;Ludwig;Marie;Bahnhofstraße;83;12347;Musterstadt-Nord;DE;25.10.2010
+1001522;Berger;Laura;Brückenstraße;88a;12349;Beispieldorf;DE;06.10.2009
+1001523;Kaya;Petra;Brückenstraße;66;12349;Beispieldorf;DE;22.06.2015
+1001524;Lorenz;Ewa;Rosenweg;128;12347;Musterstadt-Nord;DE;04.03.2013
+1001525;Kühn;Sophie;Wiesengrund;112;12345;Musterstadt;DE;26.06.2014
+1001526;Meyer;Julia;Am Sägewerk;10;12345;Musterstadt;DE;19.05.2014
+1001527;Zimmermann;Björn;Mühlenweg;13;12349;Beispieldorf;DE;08.07.2019
+1001528;Meyer;Felix;Rosenweg;108b;12349;Beispieldorf;DE;15.10.2008
+1001529;Sauer;Giulia;Am Lärchenhang;138;12347;Musterstadt-Nord;DE;13.12.2011
+1001530;Meier;Marie;Goethestraße;58;12347;Musterstadt-Nord;DE;23.12.2016
+1001531;Möller;Felix;Kastanienallee;96;12349;Beispieldorf;DE;15.05.2014
+1001532;Meyer;Felix;Brückenstraße;91a;12347;Musterstadt-Nord;DE;17.08.2021
+1001533;Yılmaz;Giulia;Gartenstraße;62a;12347;Musterstadt-Nord;DE;05.06.2013
+1001534;Voigt;Günter;Birkenallee;15;12345;Musterstadt;DE;23.07.2015
+1001535;Sauer;Sabine;Fröbelstraße;35;12349;Beispieldorf;DE;14.10.2016
+1001536;Richter;Piotr;Hauptstraße;126;12345;Musterstadt;DE;28.09.2020
+1001537;Zimmermann;Dörte;Birkenallee;106a;12347;Musterstadt-Nord;DE;19.02.2019
+1001538;Voigt;Elif;Kirchgasse;74;12345;Musterstadt;DE;01.07.2018
+1001539;Voigt;Käthe;Am Gänseberg;93;12345;Musterstadt;DE;24.08.2020
+1001540;Nowak;Merle;Goethestraße;76;12347;Musterstadt-Nord;DE;02.10.2008
+1001541;Neumann;Giulia;Schützenstraße;22;12345;Musterstadt;DE;07.10.2016
+1001542;Frank;Paul;Kirchgasse;119;12347;Musterstadt-Nord;DE;06.12.2008
+1001543;Schröder;Jonas;Am Sägewerk;32;12349;Beispieldorf;DE;26.06.2016
+1001544;Braun;Jonas;Talstraße;22;12345;Musterstadt;DE;06.08.2010
+1001545;Hahn;Anna;Bahnhofstraße;129;12347;Musterstadt-Nord;DE;03.11.2020
+1001546;Pohl;Giulia;Schulstraße;40a;12347;Musterstadt-Nord;DE;13.06.2021
+1001547;Fuchs;Julia;Mühlenweg;59a;12349;Beispieldorf;DE;02.03.2012
+1001548;Beck;Felix;Kirchgasse;43a;12345;Musterstadt;DE;29.03.2013
+1001549;Vogel;Piotr;Brückenstraße;6;12347;Musterstadt-Nord;DE;08.07.2014
+1001550;Sauer;Tanja;Kastanienallee;77b;12347;Musterstadt-Nord;DE;21.08.2019
+1001551;Weber;Piotr;Kastanienallee;51;12347;Musterstadt-Nord;DE;02.11.2019
+1001552;Vogel;Michael;Am Sägewerk;109a;12347;Musterstadt-Nord;DE;18.03.2013
+1001553;Ludwig;Felix;Kastanienallee;47a;12347;Musterstadt-Nord;DE;22.10.2012
+1001554;Köhler;Sabine;Mühlenweg;123a;12349;Beispieldorf;DE;11.03.2018
+1001555;Schmitt;Petra;Lindenweg;62;12347;Musterstadt-Nord;DE;20.10.2018
+1001556;Thomas;Paul;Bahnhofstraße;111;12347;Musterstadt-Nord;DE;17.07.2020
+1001557;Werner;Tanja;Am Lärchenhang;78a;12347;Musterstadt-Nord;DE;01.01.2020
+1001558;Thomas;Björn;Mühlenweg;76;12345;Musterstadt;DE;10.02.2008
+1001559;Becker;Julia;Bahnhofstraße;21;12345;Musterstadt;DE;30.04.2015
+1001560;Graf;Karl-Heinz;Schützenstraße;19b;12345;Musterstadt;DE;07.08.2020
+1001561;Schröder;Karl-Heinz;Ahornweg;104a;12345;Musterstadt;DE;21.11.2012
+1001562;Jung;Thomas;SchulstraÃe;36;12349;Beispieldorf;DE;30.10.2009
+1001563;Schulz;Michael;Mühlenweg;124a;12347;Musterstadt-Nord;DE;26.08.2008
+1001564;Schulz;Ralf;Kirchgasse;38;12345;Musterstadt;DE;11.02.2013
+1001565;Hahn;Stefan;Am Gänseberg;81;12345;Musterstadt;DE;15.10.2013
+1001566;Kowalski;Giulia;Goethestraße;7;12349;Beispieldorf;DE;28.11.2009
+1001567;Klein;Fatma;Kirchgasse;120;12347;Musterstadt-Nord;DE;02.01.2012
+1001568;Lange;Jonas;Hauptstraße;56;12347;Musterstadt-Nord;DE;30.05.2019
+1001569;Beck;Jörg;Am Sägewerk;38;12345;Musterstadt;DE;30.11.2009
+1001570;Werner;Lena;Brückenstraße;42;12349;Beispieldorf;DE;28.04.2008
+1001571;Schäfer;Jürgen;Goethestraße;135;12349;Beispieldorf;DE;24.11.2017
+1001572;Vogt;Jürgen;Fröbelstraße;65;12349;Beispieldorf;DE;28.12.2018
+1001573;Braun;Merle;Am Lärchenhang;84;12345;Musterstadt;DE;04.05.2015
+1001574;Hahn;Anna;Bahnhofstraße;4;12349;Beispieldorf;DE;18.02.2018
+1001575;Fischer;Nils;Am Sägewerk;37b;12347;Musterstadt-Nord;DE;05.07.2010
+1001576;Schubert;Ewa;Am Lärchenhang;57;12349;Beispieldorf;DE;24.08.2016
+1001577;Werner;Anna;BrÃ¼ckenstraÃe;3;12349;Beispieldorf;DE;13.09.2013
+1001578;Nowak;Fatma;Mühlenweg;85;12345;Musterstadt;DE;18.09.2014
+1001579;Wolf;Leon;Schützenstraße;26;12349;Beispieldorf;DE;23.08.2011
+1001580;Hofmann;Leon;Brückenstraße;128a;12349;Beispieldorf;DE;13.06.2012
+1001581;Vogel;Uwe;Kirchgasse;22a;12345;Musterstadt;DE;06.03.2021
+1001582;Hartmann;Sophie;TalstraÃe;76;12347;Musterstadt-Nord;DE;24.04.2015
+1001583;Möller;Jonas;Schützenstraße;37a;12347;Musterstadt-Nord;DE;02.05.2010
+1001584;Vogt;Laura;Gartenstraße;70a;12349;Beispieldorf;DE;30.11.2010
+1001585;Rossi;Felix;Gartenstraße;134a;12345;Musterstadt;DE;07.04.2011
+1001586;Frank;Jörg;Fröbelstraße;73b;12345;Musterstadt;DE;05.01.2015
+1001587;Klein;Sophie;Birkenallee;80;12349;Beispieldorf;DE;18.02.2018
+1001588;Arnold;Leon;Am Gänseberg;110;12349;Beispieldorf;DE;22.05.2014
+1001589;Popescu;Jonas;Kastanienallee;110;12347;Musterstadt-Nord;DE;07.02.2018
+1001590;Kühn;Lena;Am Lärchenhang;25;12347;Musterstadt-Nord;DE;22.01.2008
+1001591;Schmidt;Andreas;GoethestraÃe;83;12345;Musterstadt;DE;29.03.2012
+1001592;Engel;Sophie;Am Sägewerk;88;12349;Beispieldorf;DE;14.03.2012
+1001593;BÃ¶hm;Giulia;Schulstraße;33;12345;Musterstadt;DE;05.12.2018
+1001594;Hahn;Lukas;Birkenallee;19;12347;Musterstadt-Nord;DE;14.12.2013
+1001595;Keller;Günter;Hauptstraße;94a;12349;Beispieldorf;DE;27.05.2017
+1001596;Lehmann;Monika;Ahornweg;80;12347;Musterstadt-Nord;DE;12.12.2018
+1001597;Jung;Sophie;Am Sägewerk;16;;Musterstadt;DE;27.08.2008
+1001598;Dietrich;Lena;Wiesengrund;10a;12345;Musterstadt;DE;03.07.2009
+1001599;Lehmann;Tanja;Lindenweg;50;12345;Musterstadt;DE;17.08.2009
+1001600;Roth;Jörg;Goethestraße;60a;12345;Musterstadt;DE;29.01.2012
+1001601;Pohl;Björn;Talstraße;74b;12345;Musterstadt;DE;22.02.2020
+1001602;Ludwig;Karl-Heinz;Ahornweg;38;12345;Musterstadt;DE;19.05.2011
+1001603;Hahn;Lena;Schützenstraße;4b;12347;Musterstadt-Nord;DE;26.07.2017
+1001604;Kühn;Giulia;Hauptstraße;70a;12347;Musterstadt-Nord;DE;01.07.2018
+1001605;Nguyen;Dörte;Schützenstraße;23;12345;Musterstadt;DE;09.08.2021
+1001606;Ludwig;Käthe;Ahornweg;79;12345;Musterstadt;DE;17.05.2009
+1001607;Schmidt;Karl-Heinz;Am Lärchenhang;139b;12347;Musterstadt-Nord;DE;31.08.2009
+1001608;Ivanova;Karl-Heinz;Lindenweg;37a;12347;Musterstadt-Nord;DE;06.10.2010
+1001609;Wolf;Giulia;Goethestraße;113;12345;Musterstadt;DE;10.01.2008
+1001610;Meyer;Giulia;Mühlenweg;94;12347;Musterstadt-Nord;DE;25.06.2018
+1001611;Koch;Sophie;Bahnhofstraße;84;12345;Musterstadt;DE;18.10.2020
+1001612;Kaya;Paul;Hauptstraße;45b;12345;Musterstadt;DE;11.07.2021
+1001613;Schubert;Jonas;Wiesengrund;86;12347;Musterstadt-Nord;DE;06.05.2021
+1001614;Günther;Jürgen;Schulstraße;99b;12347;Musterstadt-Nord;DE;05.04.2009
+1001615;Klein;Elif;Am Sägewerk;115a;12347;Musterstadt-Nord;DE;09.02.2008
+1001616;Krause;Leon;Bahnhofstraße;132;12349;Beispieldorf;DE;16.04.2019
+1001617;Hartmann;Stefan;Am Sägewerk;112;12345;Musterstadt;DE;20.05.2016
+1001618;Jung;Petra;Kirchgasse;92b;12345;Musterstadt;DE;20.03.2019
+1001619;Rossi;Giulia;Brückenstraße;140;12347;Musterstadt-Nord;DE;16.04.2020
+1001620;Hartmann;Julia;Fröbelstraße;65a;12345;Musterstadt;DE;18.11.2013
+1001621;;Uwe;Wiesengrund;47a;12345;Musterstadt;DE;23.01.2009
+1001622;Günther;Piotr;Birkenallee;85b;12347;Musterstadt-Nord;DE;12.08.2014
+1001623;Rossi;Nils;Birkenallee;97;12345;Musterstadt;DE;10.08.2008
+1001624;Dietrich;Lena;Schulstraße;62;12349;Beispieldorf;DE;24.05.2017
+1001625;Jung;Jürgen;Am Gänseberg;126;12349;Beispieldorf;DE;17.05.2014
+1001626;Frank;Felix;Schützenstraße;20;12347;Musterstadt-Nord;DE;15.06.2019
+1001627;Vogt;Tanja;Goethestraße;139a;12345;Musterstadt;DE;05.12.2008
+1001628;Graf;Julia;Lindenweg;57;12345;Musterstadt;DE;04.10.2011
+1001629;Beck;Heike;Hauptstraße;130a;12345;Musterstadt;DE;29.01.2013
+1001630;Möller;Leon;Fröbelstraße;10;12347;Musterstadt-Nord;DE;10.10.2012
+1001631;Horn;Günter;Schulstraße;85;12345;Musterstadt;DE;17.03.2017
+1001632;Vogel;Dörte;Kastanienallee;3;12347;Musterstadt-Nord;DE;07.12.2013
+1001633;Hofmann;Merle;Kirchgasse;54;12347;Musterstadt-Nord;DE;31.07.2009
+1001634;Vogel;Sophie;Birkenallee;41a;12349;Beispieldorf;DE;13.12.2018
+1001635;Becker;Julia;Ahornweg;83;12345;Musterstadt;DE;20.11.2010
+1001636;Hoffmann;Sophie;Bahnhofstraße;83b;12349;Beispieldorf;DE;17.02.2020
+1001637;Vogt;Merle;Am Lärchenhang;94b;12347;Musterstadt-Nord;DE;03.04.2016
+1001638;Kowalski;Leon;Am Sägewerk;76;12349;Beispieldorf;DE;29.09.2020
+1001639;Busch;Jürgen;Ahornweg;58b;12345;Musterstadt;DE;07.01.2015
+1001640;Becker;Thomas;Brückenstraße;82;12347;Musterstadt-Nord;DE;26.11.2008
+1001641;Lehmann;Günter;Am Gänseberg;52a;12349;Beispieldorf;DE;29.06.2008
+1001642;Zimmermann;Jonas;Lindenweg;35;12347;Musterstadt-Nord;DE;13.10.2014
+1001643;Werner;Lukas;Lindenweg;23;12345;Musterstadt;DE;25.03.2013
+1001644;Zimmermann;Lena;Schulstraße;30;12347;Musterstadt-Nord;DE;17.09.2011
+1001645;Sauer;Fatma;Goethestraße;18b;12349;Beispieldorf;DE;10.10.2014
+1001646;Ludwig;Björn;Schulstraße;60a;12347;Musterstadt-Nord;DE;17.03.2009
+1001647;Jäger;Jörg;Gartenstraße;41;12349;Beispieldorf;DE;28.11.2013
+1001648;Lorenz;Lena;Am Lärchenhang;54;12345;Musterstadt;DE;23.05.2012
+1001649;Fischer;Karl-Heinz;Bahnhofstraße;81a;12349;Beispieldorf;DE;09.11.2020
+1001650;Dietrich;Lena;Bahnhofstraße;109a;12345;Musterstadt;DE;21.04.2008
+1001651;Kowalski;Laura;Hauptstraße;7b;12349;Beispieldorf;DE;25.02.2014
+1001652;Dietrich;Leon;Kastanienallee;44;12345;Musterstadt;DE;14.06.2021
+1001653;Berger;Käthe;Schützenstraße;7;12349;Beispieldorf;DE;14.09.2011
+1001654;Rossi;Lukas;Birkenallee;113;12347;Musterstadt-Nord;DE;08.04.2017
+1001655;Böhm;Sabine;Goethestraße;111a;12347;Musterstadt-Nord;DE;23.10.2016
+1001656;Nguyen;Sabine;Goethestraße;78;12347;Musterstadt-Nord;DE;27.06.2010
+1001657;Hoffmann;Julia;Hauptstraße;51a;12347;Musterstadt-Nord;DE;01.08.2019
+1001658;Schmitt;Günter;Lindenweg;69;12347;Musterstadt-Nord;DE;11.02.2014
+1001659;Kaya;Jörg;Goethestraße;97b;12345;Musterstadt;DE;26.10.2010
+1001660;Klein;Laura;Schützenstraße;93;12345;Musterstadt;DE;28.03.2012
+1001661;Vogel;Käthe;Birkenallee;5;12349;Beispieldorf;DE;25.08.2013
+1001662;Engel;Günter;Kastanienallee;100a;12347;Musterstadt-Nord;DE;06.02.2011
+1001663;Hartmann;Michael;Brückenstraße;82b;12349;Beispieldorf;DE;08.01.2015
+1001664;Beck;Mehmet;Schulstraße;73;12345;Musterstadt;DE;05.09.2009
+1001665;Ludwig;Björn;Ahornweg;121;12349;Beispieldorf;DE;13.11.2020
+1001666;Müller;Björn;Goethestraße;72;12345;Musterstadt;DE;08.12.2020
+1001667;Hartmann;Andreas;Goethestraße;140;12345;Musterstadt;DE;23.02.2019
+1001668;Müller;Marie;Ahornweg;127a;;Musterstadt-Nord;DE;07.07.2018
+1001669;Schneider;Ursula;Schützenstraße;104a;12349;Beispieldorf;DE;20.02.2020
+1001670;Thomas;Mai;Gartenstraße;56b;12347;Musterstadt-Nord;DE;01.06.2009
+1001671;Richter;Anna;Am Lärchenhang;136;12347;Musterstadt-Nord;DE;23.04.2008
+1001672;Böhm;Dörte;Bahnhofstraße;132;12347;Musterstadt-Nord;DE;31.01.2014
+1001673;Thomas;Jörg;SchÃ¼tzenstraÃe;121a;12345;Musterstadt;DE;05.01.2010
+1001674;Meier;Marie;Am Gänseberg;102b;12347;Musterstadt-Nord;DE;10.11.2012
+1001675;Ludwig;Giulia;Schulstraße;70a;12349;Beispieldorf;DE;03.04.2016
+1001676;Ludwig;Jürgen;Schulstraße;137;12345;Musterstadt;DE;27.08.2019
+1001677;Weber;Thomas;Schulstraße;54;12347;Musterstadt-Nord;DE;30.12.2017
+1001678;Meier;Piotr;Hauptstraße;69a;12349;Beispieldorf;DE;07.04.2010
+1001679;Keller;Lena;Wiesengrund;41a;12345;Musterstadt;DE;01.04.2015
+1001680;Krause;Thomas;Wiesengrund;120b;12349;Beispieldorf;DE;19.10.2009
+1001681;Ludwig;Mai;Goethestraße;104;12347;Musterstadt-Nord;DE;02.01.2013
+1001682;Schwarz;Giulia;Talstraße;48;12349;Beispieldorf;DE;19.07.2016
+1001683;Busch;Jonas;Brückenstraße;2;12349;Beispieldorf;DE;31.05.2014
+1001684;Hoffmann;Giulia;Schützenstraße;95;12347;Musterstadt-Nord;DE;21.04.2009
+1001685;Koch;Lena;Bahnhofstraße;14;12345;Musterstadt;DE;14.04.2011
+1001686;Krüger;Felix;Am Lärchenhang;97;12345;Musterstadt;DE;04.10.2016
+1001687;Fuchs;Dörte;Am Gänseberg;44;12345;Musterstadt;DE;19.02.2018
+1001688;Zimmermann;Fatma;Hauptstraße;114;12349;Beispieldorf;DE;10.12.2014
+1001689;Thomas;Heike;Mühlenweg;107;12347;Musterstadt-Nord;DE;30.05.2010
+1001690;Lange;Piotr;Schützenstraße;89;12347;Musterstadt-Nord;DE;29.02.2020
+1001691;Lorenz;Jürgen;Gartenstraße;129;12349;Beispieldorf;DE;03.04.2015
+1001692;Klein;Hans-Peter;Kastanienallee;85;12347;Musterstadt-Nord;DE;16.04.2010
+1001693;Vogel;Mai;Am Lärchenhang;67a;12347;Musterstadt-Nord;DE;26.08.2017
+1001694;Wolf;Jonas;Bahnhofstraße;11;12349;Beispieldorf;DE;09.09.2019
+1001695;Richter;Lena;Gartenstraße;133;12347;Musterstadt-Nord;DE;15.07.2009
+1001696;Horn;Petra;Rosenweg;10;12347;Musterstadt-Nord;DE;28.11.2020
+1001697;Thomas;Lena;Gartenstraße;42b;12349;Beispieldorf;DE;31.12.2018
+1001698;Hoffmann;Giulia;Bahnhofstraße;55a;12345;Musterstadt;DE;15.02.2019
+1001699;Schubert;Jonas;Am Lärchenhang;95;12345;Musterstadt;DE;31.12.2018
+1001700;Neumann;Marie;Rosenweg;131a;12347;Musterstadt-Nord;DE;16.08.2017
+1001701;Wagner;Thomas;Lindenweg;17;12345;Musterstadt;DE;20.06.2017
+1001702;Pohl;Stefan;Kirchgasse;70a;12349;Beispieldorf;DE;16.04.2014
+1001703;Meyer;Björn;Ahornweg;90b;12349;Beispieldorf;DE;13.10.2013
+1001704;Schäfer;Nils;Am Lärchenhang;100b;12347;Musterstadt-Nord;DE;30.09.2015
+1001705;Schäfer;Petra;Kastanienallee;115a;12345;Musterstadt;DE;01.10.2016
+1001706;Schmidt;Karl-Heinz;Ahornweg;103a;12345;Musterstadt;DE;01.12.2014
+1001707;Koch;Ursula;Fröbelstraße;34;12347;Musterstadt-Nord;DE;25.03.2015
+1001708;Horn;Ursula;Mühlenweg;93;12345;Musterstadt;DE;08.03.2008
+1001709;Schäfer;Ursula;Schulstraße;32;12345;Musterstadt;DE;23.12.2020
+1001710;Schwarz;Michael;Mühlenweg;110b;12345;Musterstadt;DE;29.01.2010
+1001711;Thomas;Dörte;Schützenstraße;56;12349;Beispieldorf;DE;14.08.2018
+1001712;Krause;Lukas;Rosenweg;33a;12347;Musterstadt-Nord;DE;07.04.2019
+1001713;Möller;Leon;Talstraße;12;12345;Musterstadt;DE;13.03.2016
+1001714;Popescu;Piotr;Fröbelstraße;77;12349;Beispieldorf;DE;09.10.2009
+1001715;Günther;Michael;Brückenstraße;22;12347;Musterstadt-Nord;DE;01.02.2008
+1001716;Wolf;Paul;Kastanienallee;123;12349;Beispieldorf;DE;31.01.2013
+1001717;Bergmann;Heike;Kastanienallee;128;12349;Beispieldorf;DE;09.04.2017
+1001718;Schröder;Björn;Schützenstraße;57b;12347;Musterstadt-Nord;DE;21.06.2014
+1001719;Dietrich;Lukas;Goethestraße;56a;12347;Musterstadt-Nord;DE;24.04.2018
+1001720;Graf;Lena;FrÃ¶belstraÃe;66;12349;Beispieldorf;DE;16.12.2012
+1001721;Schmidt;Anna;Schützenstraße;91a;12347;Musterstadt-Nord;DE;28.01.2018
+1001722;Zimmermann;Petra;Schulstraße;42b;12349;Beispieldorf;DE;22.01.2012
+1001723;Vogt;Ralf;Brückenstraße;93b;12345;Musterstadt;DE;22.09.2011
+1001724;Berger;Ewa;Lindenweg;29b;12349;Beispieldorf;DE;19.11.2015
+1001725;Busch;Paul;Lindenweg;106;12345;Musterstadt;DE;22.05.2020
+1001726;Rossi;Björn;Am Lärchenhang;119a;12347;Musterstadt-Nord;DE;06.09.2018
+1001727;Schubert;Laura;Am Sägewerk;54;12347;Musterstadt-Nord;DE;05.09.2012
+1001728;Ludwig;Petra;Kastanienallee;4a;12345;Musterstadt;DE;24.02.2016
+1001729;Schmidt;Julia;Am Gänseberg;20;12349;Beispieldorf;DE;21.01.2008
+1001730;Schneider;Lukas;Am Lärchenhang;65a;12345;Musterstadt;DE;09.07.2021
+1001731;Graf;Hans-Peter;Bahnhofstraße;47;12345;Musterstadt;DE;11.09.2017
+1001732;Dietrich;Anna;Gartenstraße;41a;12349;Beispieldorf;DE;29.08.2010
+1001733;Weber;Käthe;Ahornweg;108;12349;Beispieldorf;DE;11.09.2015
+1001734;Yılmaz;Tanja;Rosenweg;129a;12345;Musterstadt;DE;31.07.2014
+1001735;Arnold;Elif;Talstraße;133a;12349;Beispieldorf;DE;25.10.2013
+1001736;Lorenz;Jonas;Hauptstraße;70b;12349;Beispieldorf;DE;02.02.2013
+1001737;Wolf;Andreas;Am Sägewerk;49;12347;Musterstadt-Nord;DE;16.02.2017
+1001738;Fischer;Giulia;Goethestraße;11;12347;Musterstadt-Nord;DE;18.12.2012
+1001739;Bergmann;Anna;Bahnhofstraße;71;12345;Musterstadt;DE;30.08.2016
+1001740;Böhm;Mehmet;Wiesengrund;72a;12347;Musterstadt-Nord;DE;07.09.2017
+1001741;Vogt;Sophie;Hauptstraße;46a;12345;Musterstadt;DE;31.10.2018
+1001742;Pohl;Piotr;Birkenallee;65;12345;Musterstadt;DE;28.04.2016
+1001743;Wolf;Jürgen;Bahnhofstraße;124;12347;Musterstadt-Nord;DE;13.06.2021
+1001744;Beck;Anna;Fröbelstraße;106b;12345;Musterstadt;DE;02.07.2015
+1001745;Schmitt;Anna;Goethestraße;69b;12347;Musterstadt-Nord;DE;10.02.2013
+1001746;Popescu;Andreas;Mühlenweg;116b;12345;Musterstadt;DE;29.09.2016
+1001747;Dietrich;Paul;Gartenstraße;48;12345;Musterstadt;DE;09.10.2017
+1001748;Bergmann;Mehmet;Hauptstraße;43;12345;Musterstadt;DE;28.11.2015
+1001749;Pohl;Anna;Gartenstraße;24b;12347;Musterstadt-Nord;DE;29.06.2008
+1001750;Krause;Käthe;Goethestraße;74a;12347;Musterstadt-Nord;DE;19.01.2016
+1001751;Ivanova;Ursula;Kastanienallee;115;12347;Musterstadt-Nord;DE;28.01.2014
+1001752;Thomas;Paul;Goethestraße;88;12345;Musterstadt;DE;22.06.2018
+1001753;Horn;Tanja;Goethestraße;21;12349;Beispieldorf;DE;02.12.2008
+1001754;Fischer;Dörte;Am Sägewerk;30;12347;Musterstadt-Nord;DE;30.10.2020
+1001755;Roth;Leon;Schulstraße;40a;12349;Beispieldorf;DE;23.09.2014
+1001756;Voigt;Ralf;Fröbelstraße;127;12347;Musterstadt-Nord;DE;13.01.2012
+1001757;Fuchs;Heike;Brückenstraße;85;12349;Beispieldorf;DE;18.12.2014
+1001758;Schubert;Monika;Birkenallee;28a;12347;Musterstadt-Nord;DE;05.06.2012
+1001759;Nowak;Ursula;Mühlenweg;40;12347;Musterstadt-Nord;DE;29.10.2018
+1001760;Voigt;Petra;Gartenstraße;17;12347;Musterstadt-Nord;DE;12.07.2012
+1001761;Voigt;Giulia;Schützenstraße;55;12345;Musterstadt;DE;19.04.2017
+1001762;Frank;Tanja;Bahnhofstraße;92;12349;Beispieldorf;DE;20.01.2010
+1001763;Arnold;Sophie;Kirchgasse;101b;12345;Musterstadt;DE;10.06.2013
+1001764;Meyer;Jürgen;Rosenweg;53;12345;Musterstadt;DE;07.02.2017
+1001765;Krause;Käthe;Am Gänseberg;17b;12349;Beispieldorf;DE;31.08.2014
+1001766;Berger;Jörg;Birkenallee;39a;12347;Musterstadt-Nord;DE;02.09.2008
+1001767;Arnold;Käthe;Kastanienallee;44;12347;Musterstadt-Nord;DE;31.12.2017
+1001768;Schmidt;Heike;Hauptstraße;40a;12347;Musterstadt-Nord;DE;05.09.2020
+1001769;Hahn;Käthe;Am Sägewerk;100a;12347;Musterstadt-Nord;DE;07.06.2009
+1001770;Arnold;Laura;Ahornweg;70;12347;Musterstadt-Nord;DE;27.07.2012
+1001771;Günther;Leon;Goethestraße;63;12347;Musterstadt-Nord;DE;09.05.2015
+1001772;Voigt;Mai;Talstraße;116a;12349;Beispieldorf;DE;08.04.2019
+1001773;Horn;Laura;Hauptstraße;14;12349;Beispieldorf;DE;15.12.2010
+1001774;Möller;Nils;Fröbelstraße;109;12349;Beispieldorf;DE;02.12.2013
+1001775;Roth;Stefan;Lindenweg;131a;12345;Musterstadt;DE;23.03.2018
+1001776;Koch;Stefan;Ahornweg;82;12347;Musterstadt-Nord;DE;16.03.2012
+1001777;Thomas;Ursula;Fröbelstraße;12;12345;Musterstadt;DE;05.11.2010
+1001778;Keller;Thomas;Schützenstraße;25;12349;Beispieldorf;DE;06.02.2015
+1001779;Schmitt;Mai;Wiesengrund;74;12349;Beispieldorf;DE;22.06.2010
+1001780;Schmitt;Mehmet;Bahnhofstraße;45;12347;Musterstadt-Nord;DE;09.12.2009
+1001781;Hahn;Ursula;Talstraße;131;12347;Musterstadt-Nord;DE;14.08.2013
+1001782;Hahn;Mai;Talstraße;87;12347;Musterstadt-Nord;DE;11.02.2011
+1001783;Hofmann;Julia;Wiesengrund;20;12347;Musterstadt-Nord;DE;20.09.2019
+1001784;Becker;Piotr;Schützenstraße;85a;12345;Musterstadt;DE;17.01.2021
+1001785;Schulz;Jonas;Bahnhofstraße;78;12345;Musterstadt;DE;01.11.2014
+1001786;Wagner;Anna;Brückenstraße;50a;12349;Beispieldorf;DE;15.12.2020
+1001787;Kaya;Julia;Ahornweg;58;12345;Musterstadt;DE;26.01.2018
+1001788;Schäfer;Elif;Rosenweg;93b;12345;Musterstadt;DE;09.08.2021
+1001789;Dietrich;Lena;Talstraße;52;12345;Musterstadt;DE;27.02.2019
+1001790;Hartmann;Anna;Hauptstraße;67a;12347;Musterstadt-Nord;DE;08.07.2018
+1001791;Müller;Tanja;Kastanienallee;57a;12345;Musterstadt;DE;11.07.2009
+1001792;Vogel;Tanja;Fröbelstraße;13;12347;Musterstadt-Nord;DE;30.05.2018
+1001793;Krüger;Ursula;Am Lärchenhang;29b;12347;Musterstadt-Nord;DE;29.10.2008
+1001794;Kaya;Karl-Heinz;Birkenallee;135a;12347;Musterstadt-Nord;DE;22.02.2016
+1001795;Voigt;Elif;Gartenstraße;138;12347;Musterstadt-Nord;DE;22.07.2021
+1001796;Weber;Julia;Am Gänseberg;90;12345;Musterstadt;DE;27.06.2012
+1001797;Jäger;Heike;Bahnhofstraße;55;12345;Musterstadt;DE;23.09.2018
+1001798;Yılmaz;Dörte;Birkenallee;126;12349;Beispieldorf;DE;11.10.2010
+1001799;Vogt;Leon;Wiesengrund;118b;12345;Musterstadt;DE;07.03.2008
+1001800;Schulz;Leon;Kirchgasse;129;12347;Musterstadt-Nord;DE;06.02.2019
+1001801;Bauer;Fatma;Birkenallee;51;12349;Beispieldorf;DE;07.01.2020
+1001802;KÃ¼hn;Jonas;Hauptstraße;134b;12347;Musterstadt-Nord;DE;15.05.2008
+1001803;Böhm;Jörg;Birkenallee;59b;12349;Beispieldorf;DE;19.05.2010
+1001804;Hahn;Merle;Goethestraße;140b;12345;Musterstadt;DE;19.07.2010
+1001805;Koch;Fatma;Rosenweg;102;12347;Musterstadt-Nord;DE;03.06.2014
+1001806;Nowak;Julia;Kirchgasse;73;12349;Beispieldorf;DE;22.12.2017
+1001807;Hoffmann;Stefan;Gartenstraße;87;12347;Musterstadt-Nord;DE;30.11.2009
+1001808;Lange;Thomas;Talstraße;70;12349;Beispieldorf;DE;02.06.2012
+1001809;Rossi;Leon;Rosenweg;4;12347;Musterstadt-Nord;DE;24.05.2021
+1001810;Klein;Sabine;Am Gänseberg;22b;12345;Musterstadt;DE;08.05.2014
+1001811;Jung;Jonas;Mühlenweg;73;12349;Beispieldorf;DE;14.06.2011
+1001812;Schwarz;Mai;Ahornweg;19b;12347;Musterstadt-Nord;DE;08.03.2012
+1001813;Kühn;Monika;Gartenstraße;16b;12345;Musterstadt;DE;18.11.2012
+1001814;Neumann;Jonas;Kirchgasse;41;12349;Beispieldorf;DE;15.07.2013
+1001815;Wagner;Uwe;Am Lärchenhang;121;12349;Beispieldorf;DE;13.03.2019
+1001816;Horn;Hans-Peter;Lindenweg;11a;12345;Musterstadt;DE;20.07.2014
+1001817;Werner;Tanja;Lindenweg;112b;12347;Musterstadt-Nord;DE;28.12.2011
+1001818;Meier;Heike;Kirchgasse;82;12347;Musterstadt-Nord;DE;27.04.2010
+1001819;Voigt;Tanja;Kirchgasse;21b;12349;Beispieldorf;DE;11.04.2013
+1001820;Fuchs;Ralf;Hauptstraße;77b;12347;Musterstadt-Nord;DE;01.09.2021
+1001821;Popescu;Fatma;Rosenweg;117a;12345;Musterstadt;DE;19.04.2017
+1001822;Lange;Sophie;Talstraße;26;12347;Musterstadt-Nord;DE;06.05.2015
+1001823;Schmidt;Leon;Am Lärchenhang;92b;12345;Musterstadt;DE;06.09.2008
+1001824;Roth;Laura;Schulstraße;133;12345;Musterstadt;DE;21.10.2019
+1001825;Schneider;Uwe;Gartenstraße;62;12349;Beispieldorf;DE;20.04.2019
+1001826;Engel;Tanja;Kirchgasse;14a;12345;Musterstadt;DE;26.10.2013
+1001827;Koch;Piotr;Lindenweg;65;12347;Musterstadt-Nord;DE;08.01.2009
+1001828;Lange;Lukas;Schulstraße;6;12345;Musterstadt;DE;11.02.2019
+1001829;Horn;Paul;Gartenstraße;32;12345;Musterstadt;DE;28.06.2015
+1001830;Kaya;Ursula;Brückenstraße;35;12349;Beispieldorf;DE;13.11.2010
+1001831;Dietrich;Laura;Gartenstraße;129a;12345;Musterstadt;DE;21.11.2010
+1001832;Schäfer;Mai;Goethestraße;105b;12349;Beispieldorf;DE;03.01.2013
+1001833;Köhler;Mehmet;Mühlenweg;139;12349;Beispieldorf;DE;22.02.2011
+1001834;Wagner;Mai;Wiesengrund;3;12347;Musterstadt-Nord;DE;03.09.2009
+1001835;Popescu;Käthe;Schützenstraße;117a;12349;Beispieldorf;DE;25.01.2020
+1001836;Schmidt;Jörg;Wiesengrund;94a;12349;Beispieldorf;DE;15.02.2010
+1001837;Schäfer;Petra;Ahornweg;107a;12349;Beispieldorf;DE;08.05.2008
+1001838;Yılmaz;Stefan;Schützenstraße;136b;12347;Musterstadt-Nord;DE;22.06.2021
+1001839;Ivanova;Petra;Wiesengrund;6;12347;Musterstadt-Nord;DE;12.05.2010
+1001840;Becker;Lena;Kastanienallee;21a;12347;Musterstadt-Nord;DE;06.07.2013
+1001841;Richter;Laura;Lindenweg;87;12345;Musterstadt;DE;19.07.2010
+1001842;Thomas;Karl-Heinz;Schützenstraße;113;12345;Musterstadt;DE;27.07.2020
+1001843;Kühn;Uwe;Talstraße;54a;12347;Musterstadt-Nord;DE;17.06.2011
+1001844;Richter;Jörg;Schulstraße;95;12349;Beispieldorf;DE;07.01.2021
+1001845;Kühn;Sophie;Talstraße;8a;12345;Musterstadt;DE;24.02.2019
+1001846;Berger;Ewa;Birkenallee;63;12347;Musterstadt-Nord;DE;01.05.2014
+1001847;Bergmann;Günter;Am Sägewerk;59b;12347;Musterstadt-Nord;DE;08.07.2016
+1001848;Möller;Mai;Am Sägewerk;57;12345;Musterstadt;DE;11.09.2008
+1001849;Thomas;Sabine;Schulstraße;102;12349;Beispieldorf;DE;11.09.2018
+1001850;Jäger;Ewa;Ahornweg;92;12347;Musterstadt-Nord;DE;13.01.2010
+1001851;Horn;Lukas;Birkenallee;107;12349;Beispieldorf;DE;23.07.2021
+1001852;Krause;Nils;Birkenallee;7;12349;Beispieldorf;DE;05.09.2012
+1001853;Richter;Mai;Schulstraße;122a;12349;Beispieldorf;DE;01.03.2017
+1001854;Braun;Sophie;Schulstraße;34b;12345;Musterstadt;DE;11.09.2018
+1001855;Roth;Käthe;Wiesengrund;50;12345;Musterstadt;DE;04.11.2012
+1001856;Roth;Jürgen;Am Lärchenhang;1a;12345;Musterstadt;DE;08.07.2009
+1001857;Graf;Michael;Ahornweg;50;12345;Musterstadt;DE;05.09.2008
+1001858;Fischer;Käthe;Am Gänseberg;117;12345;Musterstadt;DE;08.05.2011
+1001859;Becker;Giulia;Hauptstraße;1b;12349;Beispieldorf;DE;19.05.2011
+1001860;Rossi;Mai;Gartenstraße;20;12345;Musterstadt;DE;13.11.2015
+1001861;Vogel;Petra;Talstraße;4;12347;Musterstadt-Nord;DE;15.12.2012
+1001862;Roth;Hans-Peter;Talstraße;12;12347;Musterstadt-Nord;DE;25.07.2013
+1001863;Schröder;Piotr;Kastanienallee;75a;12347;Musterstadt-Nord;DE;29.12.2011
+1001864;Fuchs;Monika;Mühlenweg;139;12347;Musterstadt-Nord;DE;18.11.2008
+1001865;MÃ¶ller;Sophie;Schützenstraße;97a;12345;Musterstadt;DE;26.11.2017
+1001866;Kühn;Piotr;Goethestraße;93b;12349;Beispieldorf;DE;26.01.2014
+1001867;Hoffmann;Jürgen;Wiesengrund;122;12345;Musterstadt;DE;02.04.2014
+1001868;Busch;Laura;Am Sägewerk;52a;12349;Beispieldorf;DE;01.06.2019
+1001869;Neumann;Marie;Am Lärchenhang;46a;12347;Musterstadt-Nord;DE;11.12.2012
+1001870;Klein;Paul;Goethestraße;90b;12349;Beispieldorf;DE;01.04.2013
+1001871;Jäger;Mehmet;Gartenstraße;69;;Musterstadt;DE;03.08.2015
+1001872;Wagner;Jörg;Kirchgasse;114;12345;Musterstadt;DE;05.04.2021
+1001873;Voigt;Dörte;Hauptstraße;84;12347;Musterstadt-Nord;DE;20.10.2017
+1001874;Kowalski;Lukas;Goethestraße;39;12345;Musterstadt;DE;03.07.2009
+1001875;Meier;Ralf;Am Gänseberg;35;12345;Musterstadt;DE;15.02.2021
+1001876;Dietrich;Elif;Rosenweg;69;12345;Musterstadt;DE;04.10.2016
+1001877;Möller;Giulia;Schützenstraße;99a;12347;Musterstadt-Nord;DE;02.11.2016
+1001878;Kowalski;Käthe;Kastanienallee;138b;12349;Beispieldorf;DE;05.01.2011
+1001879;Vogel;Ursula;Wiesengrund;93;12345;Musterstadt;DE;26.09.2011
+1001880;Vogt;Karl-Heinz;Schulstraße;79a;12347;Musterstadt-Nord;DE;06.02.2021
+1001881;Möller;Dörte;Hauptstraße;103;12347;Musterstadt-Nord;DE;05.12.2019
+1001882;Rossi;Thomas;Birkenallee;89a;12347;Musterstadt-Nord;DE;12.02.2015
+1001883;Schulz;Mai;Ahornweg;112;12347;Musterstadt-Nord;DE;22.12.2019
+1001884;Neumann;Ewa;Am Lärchenhang;138;12345;Musterstadt;DE;12.10.2019
+1001885;Graf;Jürgen;SchulstraÃe;3;12347;Musterstadt-Nord;DE;06.04.2010
+1001886;Krause;Felix;Schützenstraße;56;12347;Musterstadt-Nord;DE;25.10.2008
+1001887;Becker;Ursula;Lindenweg;71;12347;Musterstadt-Nord;DE;08.05.2014
+1001888;Frank;Karl-Heinz;Birkenallee;70;12345;Musterstadt;DE;05.12.2009
+1001889;Roth;Monika;Wiesengrund;102;12347;Musterstadt-Nord;DE;14.12.2017
+1001890;Böhm;Hans-Peter;Am Sägewerk;33b;12345;Musterstadt;DE;18.05.2018
+1001891;Kaya;Karl-Heinz;Am Gänseberg;74a;12349;Beispieldorf;DE;29.10.2012
+1001892;Schäfer;Julia;Lindenweg;74;12349;Beispieldorf;DE;14.06.2017
+1001893;Koch;Stefan;Am Gänseberg;108b;12345;Musterstadt;DE;22.04.2011
+1001894;Krause;Karl-Heinz;Fröbelstraße;28;12349;Beispieldorf;DE;14.02.2020
+1001895;Yılmaz;Jürgen;Ahornweg;106;12347;Musterstadt-Nord;DE;25.05.2020
+1001896;Wolf;Mai;Schützenstraße;52;12349;Beispieldorf;DE;04.01.2015
+1001897;Thomas;Sabine;Talstraße;18b;12345;Musterstadt;DE;17.03.2019
+1001898;Thomas;Tanja;Am Lärchenhang;92b;12349;Beispieldorf;DE;27.02.2017
+1001899;Koch;Stefan;Am Gänseberg;33;12345;Musterstadt;DE;05.08.2015
+1001900;Hoffmann;Michael;Am Gänseberg;121;12345;Musterstadt;DE;30.11.2018
+1001901;Günther;Lena;Brückenstraße;101;12345;Musterstadt;DE;03.05.2018
+1001902;Wagner;Uwe;Am Sägewerk;85;12349;Beispieldorf;DE;29.06.2018
+1001903;Müller;Ralf;Ahornweg;57a;12349;Beispieldorf;DE;08.12.2014
+1001904;Schwarz;Jonas;Am Sägewerk;38;12347;Musterstadt-Nord;DE;17.01.2018
+1001905;Bauer;Lukas;Mühlenweg;12;12347;Musterstadt-Nord;DE;12.06.2021
+1001906;Nguyen;Mehmet;Ahornweg;13a;12345;Musterstadt;DE;14.10.2011
+1001907;Krüger;Jörg;Goethestraße;134a;12349;Beispieldorf;DE;14.08.2013
+1001908;Jäger;Uwe;Kirchgasse;26b;12349;Beispieldorf;DE;14.08.2008
+1001909;Hoffmann;Elif;Am Gänseberg;41;12349;Beispieldorf;DE;27.10.2012
+1001910;Hartmann;Sophie;Mühlenweg;110a;12345;Musterstadt;DE;09.07.2010
+1001911;Keller;Lukas;Talstraße;55;12347;Musterstadt-Nord;DE;17.11.2019
+1001912;Schwarz;Uwe;Hauptstraße;35a;12347;Musterstadt-Nord;DE;06.03.2012
+1001913;Günther;Laura;Rosenweg;55;12345;Musterstadt;DE;02.04.2020
+1001914;Krause;Jürgen;Brückenstraße;43b;12349;Beispieldorf;DE;30.08.2016
+1001915;Ludwig;Piotr;Hauptstraße;26;12349;Beispieldorf;DE;04.05.2019
+1001916;Yılmaz;Leon;Bahnhofstraße;77;12345;Musterstadt;DE;05.09.2012
+1001917;Keller;Fatma;Talstraße;42b;12349;Beispieldorf;DE;23.12.2018
+1001918;Möller;Ewa;Kirchgasse;128b;12345;Musterstadt;DE;20.02.2018
+1001919;Beck;Mehmet;Hauptstraße;59;12345;Musterstadt;DE;11.02.2014
+1001920;Köhler;Monika;Am Sägewerk;7;12345;Musterstadt;DE;30.03.2008
+1001921;Kühn;Laura;Brückenstraße;11a;12345;Musterstadt;DE;25.06.2009
+1001922;Lorenz;Jörg;Lindenweg;118;12349;Beispieldorf;DE;16.02.2020
+1001923;Becker;Petra;Ahornweg;134;12345;Musterstadt;DE;28.03.2010
+1001924;Schubert;Lukas;Schulstraße;25a;12349;Beispieldorf;DE;05.06.2015
+1001925;Bergmann;Tanja;Gartenstraße;39;12347;Musterstadt-Nord;DE;04.02.2012
+1001926;Jäger;Ralf;Birkenallee;8b;12345;Musterstadt;DE;13.04.2019
+1001927;Ivanova;Lukas;Schützenstraße;51b;12349;Beispieldorf;DE;12.08.2016
+1001928;Zimmermann;Giulia;Wiesengrund;104;12347;Musterstadt-Nord;DE;01.08.2013
+1001929;Horn;Hans-Peter;Am Lärchenhang;51;12347;Musterstadt-Nord;DE;27.04.2017
+1001930;Schäfer;Laura;Birkenallee;75;12345;Musterstadt;DE;12.05.2010
+1001931;Krüger;Julia;Talstraße;123;12349;Beispieldorf;DE;06.06.2020
+1001932;Popescu;Piotr;Am Lärchenhang;74;12349;Beispieldorf;DE;22.11.2011
+1001933;Meier;Jörg;Rosenweg;20b;12347;Musterstadt-Nord;DE;08.10.2018
+1001934;Krüger;Lukas;Fröbelstraße;137a;12349;Beispieldorf;DE;11.08.2012
+1001935;Weber;Elif;Lindenweg;133a;12345;Musterstadt;DE;02.08.2015
+1001936;Yılmaz;Jürgen;Birkenallee;14;12345;Musterstadt;DE;06.07.2020
+1001937;Hofmann;Marie;Kirchgasse;35;12349;Beispieldorf;DE;05.06.2020
+1001938;Voigt;Sophie;Birkenallee;76;12345;Musterstadt;DE;13.05.2018
+1001939;Günther;Jürgen;Kastanienallee;116b;12347;Musterstadt-Nord;DE;22.09.2008
+1001940;Pohl;Nils;Rosenweg;44b;12349;Beispieldorf;DE;13.06.2021
+1001941;Arnold;Piotr;Kastanienallee;137;12349;Beispieldorf;DE;29.09.2017
+1001942;Ivanova;Felix;Schützenstraße;7;12347;Musterstadt-Nord;DE;15.05.2020
+1001943;Hahn;Thomas;Am Lärchenhang;109;12349;Beispieldorf;DE;05.01.2016
+1001944;Schneider;Monika;Brückenstraße;27b;12349;Beispieldorf;DE;22.03.2014
+1001945;Thomas;Jonas;Bahnhofstraße;115a;12347;Musterstadt-Nord;DE;16.04.2018
+1001946;Hofmann;Merle;Am Gänseberg;41a;12347;Musterstadt-Nord;DE;20.02.2014
+1001947;Lorenz;Björn;Am Gänseberg;54b;12347;Musterstadt-Nord;DE;18.09.2013
+1001948;;Michael;Schützenstraße;82a;12345;Musterstadt;DE;09.03.2020
+1001949;Schneider;Mehmet;Goethestraße;91;12345;Musterstadt;DE;08.07.2013
+1001950;Fuchs;Sabine;Gartenstraße;130;12349;Beispieldorf;DE;24.06.2009
+1001951;Schmitt;Michael;Am Lärchenhang;13;12345;Musterstadt;DE;15.05.2009
+1001952;Köhler;Fatma;Am Gänseberg;18;12345;Musterstadt;DE;21.11.2018
+1001953;KÃ¶hler;Fatma;Wiesengrund;119a;12347;Musterstadt-Nord;DE;03.09.2015
+1001954;Frank;Leon;Brückenstraße;92;12347;Musterstadt-Nord;DE;21.04.2009
+1001955;Neumann;Karl-Heinz;Kirchgasse;13b;12345;Musterstadt;DE;05.08.2013
+1001956;Richter;Jonas;Am Lärchenhang;113;12345;Musterstadt;DE;07.10.2010
+1001957;Pohl;Giulia;Brückenstraße;14a;12349;Beispieldorf;DE;15.10.2011
+1001958;Frank;Nils;Kastanienallee;22b;12349;Beispieldorf;DE;13.01.2016
+1001959;Krüger;Lukas;Birkenallee;19;12345;Musterstadt;DE;03.07.2011
+1001960;Möller;Björn;Ahornweg;94;12347;Musterstadt-Nord;DE;17.03.2008
+1001961;Yılmaz;Sophie;Brückenstraße;20a;12345;Musterstadt;DE;09.02.2019
+1001962;Busch;Günter;Talstraße;46a;12347;Musterstadt-Nord;DE;07.01.2012
+1001963;Hahn;Julia;Talstraße;94a;12349;Beispieldorf;DE;13.06.2017
+1001964;Köhler;Fatma;Am Sägewerk;78;12349;Beispieldorf;DE;11.05.2013
+1001965;Voigt;Jonas;Schützenstraße;4;12347;Musterstadt-Nord;DE;05.09.2010
+1001966;Hartmann;Monika;Talstraße;107;12349;Beispieldorf;DE;06.11.2013
+1001967;Yılmaz;Ralf;Fröbelstraße;78b;12349;Beispieldorf;DE;20.05.2019
+1001968;Schubert;Michael;Gartenstraße;22b;12349;Beispieldorf;DE;23.04.2009
+1001969;Schmidt;Petra;Fröbelstraße;73a;12345;Musterstadt;DE;10.12.2018
+1001970;Popescu;Ewa;Mühlenweg;24b;12345;Musterstadt;DE;19.06.2013
+1001971;Busch;Michael;Hauptstraße;135;12349;Beispieldorf;DE;16.09.2016
+1001972;Schulz;Anna;Kastanienallee;134;12345;Musterstadt;DE;06.09.2014
+1001973;Nguyen;Ursula;Schützenstraße;21;12347;Musterstadt-Nord;DE;15.04.2008
+1001974;Lorenz;Michael;Am Lärchenhang;109a;12349;Beispieldorf;DE;18.10.2016
+1001975;Meier;Björn;Am Gänseberg;72;12349;Beispieldorf;DE;07.02.2016
+1001976;Becker;Mai;Am Lärchenhang;129a;12347;Musterstadt-Nord;DE;03.07.2009
+1001977;Vogel;Tanja;Lindenweg;84;12345;Musterstadt;DE;21.06.2018
+1001978;Koch;Andreas;Schützenstraße;69b;12347;Musterstadt-Nord;DE;20.12.2016
+1001979;Keller;Karl-Heinz;Ahornweg;68b;12347;Musterstadt-Nord;DE;28.09.2013
+1001980;Lange;Ursula;Am Lärchenhang;114b;12349;Beispieldorf;DE;02.09.2012
+1001981;Meyer;Piotr;Goethestraße;127b;12345;Musterstadt;DE;17.01.2011
+1001982;Meier;Günter;Hauptstraße;52a;12345;Musterstadt;DE;11.08.2013
+1001983;Lorenz;Piotr;Bahnhofstraße;82;12347;Musterstadt-Nord;DE;06.07.2012
+1001984;Engel;Thomas;Mühlenweg;15;12349;Beispieldorf;DE;13.02.2010
+1001985;Dietrich;Anna;Am Lärchenhang;32;12347;Musterstadt-Nord;DE;30.11.2008
+1001986;Vogel;Sabine;Kirchgasse;9b;12349;Beispieldorf;DE;21.09.2012
+1001987;Bergmann;Nils;Lindenweg;11;12345;Musterstadt;DE;25.09.2014
+1001988;Arnold;Ewa;Wiesengrund;108a;12349;Beispieldorf;DE;24.10.2008
+1001989;Schmitt;Lukas;Goethestraße;82;12345;Musterstadt;DE;16.05.2008
+1001990;Beck;Anna;Am Sägewerk;53b;12349;Beispieldorf;DE;17.01.2012
+1001991;Müller;Giulia;Kirchgasse;131;12347;Musterstadt-Nord;DE;29.09.2010
+1001992;Roth;Jonas;Bahnhofstraße;40b;12345;Musterstadt;DE;26.10.2017
+1001993;Sauer;Jonas;Kastanienallee;121;12347;Musterstadt-Nord;DE;30.08.2015
+1001994;Hahn;Giulia;Gartenstraße;104;12345;Musterstadt;DE;20.10.2013
+1001995;Thomas;Sabine;Bahnhofstraße;29b;12349;Beispieldorf;DE;23.04.2010
+1001996;Meier;Stefan;Gartenstraße;18b;12349;Beispieldorf;DE;24.09.2017
+1001997;Vogel;Jonas;Kastanienallee;93;12347;Musterstadt-Nord;DE;20.02.2018
+1001998;Braun;Dörte;Mühlenweg;135a;12347;Musterstadt-Nord;DE;22.06.2016
+1001999;Hartmann;Thomas;Birkenallee;124a;12349;Beispieldorf;DE;12.07.2018
+1002000;Neumann;Dörte;Lindenweg;45;12347;Musterstadt-Nord;DE;08.01.2008
+1002001;Lorenz;Nils;Brückenstrasse;12;12349;Beispieldorf;DE;22.03.2024
+1002002;Richter;Leon;Schulstrasse;16a;12349;Beispieldorf;DE;16.01.2023
+1002003;Graf;Felix;Am Laerchenhang;59;12349;Beispieldorf;DE;24.07.2024
+1002004;Ivanova;Ewa;Am Saegewerk;33;12345;Musterstadt;DE;24.07.2022
+1002005;Schulz;Heike;Am Saegewerk;41;12345;Musterstadt;DE;23.05.2021
+1002006;Zimmermann;Piotr;Muehlenweg;45b;12345;Musterstadt;DE;09.08.2021
+1002007;Schmitt;Ewa;Froebelstraße;57;12345;Musterstadt;DE;17.07.2024
+1002008;Krüger;Stefan;Brückenstrasse;34;12347;Musterstadt-Nord;DE;29.09.2022
+1002009;Sauer;Sabine;Am Saegewerk;7;12349;Beispieldorf;DE;09.12.2021
+1002010;Klein;Piotr;Froebelstraße;47b;12345;Musterstadt;DE;20.11.2023
+1002011;Kuehn;Laura;Brueckenstraße;62;12349;Beispieldorf;DE;22.11.2022
+1002012;Schmitt;Leon;Talstrasse;108;12345;Musterstadt;DE;30.01.2024
+1002013;Weber;Fatma;Froebelstraße;54;12345;Musterstadt;DE;30.05.2024
+1002014;Beck;Stefan;Brückenstrasse;114;12347;Musterstadt-Nord;DE;23.07.2023
+1002015;Frank;Leon;Gartenstrasse;116;12347;Musterstadt-Nord;DE;05.11.2022
+1002016;Hahn;Fama;Rosenweg;54a;12345;Musterstadt;DE;04.01.2024
+1002017;Nguyen;Lena;Talstrasse;67b;12345;Musterstadt;DE;19.09.2024
+1002018;Nguyen;Pera;Lindenweg;96;12345;Musterstadt;DE;29.01.2025
+1002019;Ludwig;Tanja;Goethestrasse;88;12347;Musterstadt-Nord;DE;12.11.2022
+1002020;Arnold;Joerg;Schützenstraße;31;12349;Beispieldorf;DE;15.05.2022
+1002021;Kuehn;Lena;Wiesengrund;122b;12347;Musterstadt-Nord;DE;12.07.2022
+1002022;Engel;Paul;Brückenstrasse;120b;12349;Beispieldorf;DE;11.12.2024
+1002023;Koch;Doerte;Birkenallee;34;12347;Musterstadt-Nord;DE;17.09.2022
+1002024;Fuchs;Heie;Lindenweg;27;12349;Beispieldorf;DE;22.10.2023
+1002025;Wagner;Petra;Brueckenstraße;36a;12347;Musterstadt-Nord;DE;10.07.2023
+1002026;Neumann;Monika;Fröbelstrasse;76;12345;Musterstadt;DE;01.03.2021
+1002027;Hahn;Thomas;Muehlenweg;102b;12345;Musterstadt;DE;19.09.2022
+1002028;Roth;Uwe;Am Laerchenhang;63a;12345;Musterstadt;DE;04.05.2021
+1002029;Meyer;Juergen;Brueckenstraße;58b;12349;Beispieldorf;DE;23.06.2023
+1002030;Meier;Felix;Rosenweg;108b;12349;Beispieldorf;DE;14.02.2023
+1002031;Moeller;Felix;Kastanienallee;96;12349;Beispieldorf;DE;21.02.2021
+1002032;Nguyen;Sabine;Goethestrasse;78;12347;Musterstadt-Nord;DE;01.01.2023
+1002033;Keller;Lna;Wiesengrund;41a;12345;Musterstadt;DE;28.11.2021
+1002034;Kaya;Jlia;Ahornweg;58;12345;Musterstadt;DE;19.04.2024
+1002035;Koehler;Mehmet;Mühlenweg;139;12349;Beispieldorf;DE;16.01.2022
+1002036;Möller;Giulia;Schützenstrasse;99a;12347;Musterstadt-Nord;DE;26.12.2022
+1002037;Becker;Ptra;Ahornweg;134;12345;Musterstadt;DE;03.11.2022
+1002038;Horn;Hans Peter;Am Lärchenhang;51;12347;Musterstadt-Nord;DE;24.02.2024
+1002039;Arnold;Pior;Kastanienallee;137;12349;Beispieldorf;DE;29.12.2024
+1002040;Lorenz;Piotr;Bahnhofstrasse;82;12347;Musterstadt-Nord;DE;26.06.2023

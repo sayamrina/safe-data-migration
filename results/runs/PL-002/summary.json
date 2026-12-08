@@ -1,0 +1,194 @@
+{
+  "run_id": "PL-002",
+  "probelauf": 2,
+  "zeitpunkt": "2026-12-08T23:02:48",
+  "modell": {
+    "datei": "model.yaml",
+    "version": "2.0",
+    "hash": "ac5a88924a02",
+    "beschreibung": "Version 2 nach Probelauf 1: zusätzliches Datumsformat TT.MM.JJ, Umlaut-Reparatur, Abschlags-Plausibilisierung und unscharfe Dublettensuche."
+  },
+  "abstimmung": {
+    "anzahlen": [
+      {
+        "entitaet": "kunde",
+        "quelle": 2040,
+        "geladen": 1980,
+        "abgelehnt": 60,
+        "davon_folgefehler": 0,
+        "warnungen": 0,
+        "korrekturen": 60,
+        "aufgegangen": true
+      },
+      {
+        "entitaet": "vertragskonto",
+        "quelle": 2008,
+        "geladen": 1980,
+        "abgelehnt": 28,
+        "davon_folgefehler": 20,
+        "warnungen": 25,
+        "korrekturen": 0,
+        "aufgegangen": true
+      },
+      {
+        "entitaet": "marktlokation",
+        "quelle": 2743,
+        "geladen": 2677,
+        "abgelehnt": 66,
+        "davon_folgefehler": 26,
+        "warnungen": 0,
+        "korrekturen": 40,
+        "aufgegangen": true
+      },
+      {
+        "entitaet": "zaehler",
+        "quelle": 2751,
+        "geladen": 2672,
+        "abgelehnt": 79,
+        "davon_folgefehler": 66,
+        "warnungen": 0,
+        "korrekturen": 0,
+        "aufgegangen": true
+      },
+      {
+        "entitaet": "zaehlerstand",
+        "quelle": 15407,
+        "geladen": 14986,
+        "abgelehnt": 421,
+        "davon_folgefehler": 413,
+        "warnungen": 29,
+        "korrekturen": 420,
+        "aufgegangen": true
+      },
+      {
+        "entitaet": "abschlag",
+        "quelle": 22560,
+        "geladen": 22315,
+        "abgelehnt": 245,
+        "davon_folgefehler": 240,
+        "warnungen": 25,
+        "korrekturen": 0,
+        "aufgegangen": true
+      }
+    ],
+    "summen": [
+      {
+        "groesse": "Abschläge gesamt (€)",
+        "quelle": 4223604.0,
+        "ziel": 4186692.0,
+        "abgelehnt": 36912.0,
+        "aufgegangen": true
+      },
+      {
+        "groesse": "Verbrauch Strom (kWh)",
+        "quelle": 26263907,
+        "ziel": 25457936,
+        "abgelehnt": 805971,
+        "aufgegangen": true
+      },
+      {
+        "groesse": "Verbrauch Gas (m³)",
+        "quelle": 5017254,
+        "ziel": 4938684,
+        "abgelehnt": 78570,
+        "aufgegangen": true
+      }
+    ]
+  },
+  "befunde": {
+    "pflichtfeld_leer|Fehler": 30,
+    "umlaut_defekt|Korrektur": 60,
+    "dublette|Fehler": 40,
+    "iban_ungueltig|Warnung": 25,
+    "folgefehler|Fehler": 765,
+    "verwaist|Fehler": 24,
+    "datumsformat|Korrektur": 460,
+    "malo_pruefziffer|Fehler": 25,
+    "lieferzeitraum_ueberschneidung|Fehler": 15,
+    "zaehlerstand_ruecklaeufig|Warnung": 29,
+    "abschlag_unplausibel|Warnung": 25
+  },
+  "ledger": {
+    "je_typ": [
+      {
+        "fehlertyp": "abschlag_unplausibel",
+        "injiziert": 25,
+        "erkannt": 25,
+        "richtig_behandelt": 25,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "datumsformat",
+        "injiziert": 460,
+        "erkannt": 460,
+        "richtig_behandelt": 460,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "dublette",
+        "injiziert": 40,
+        "erkannt": 40,
+        "richtig_behandelt": 40,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "iban_ungueltig",
+        "injiziert": 25,
+        "erkannt": 25,
+        "richtig_behandelt": 25,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "lieferzeitraum_ueberschneidung",
+        "injiziert": 15,
+        "erkannt": 15,
+        "richtig_behandelt": 15,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "malo_pruefziffer",
+        "injiziert": 25,
+        "erkannt": 25,
+        "richtig_behandelt": 25,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "pflichtfeld_leer",
+        "injiziert": 30,
+        "erkannt": 30,
+        "richtig_behandelt": 30,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "umlaut_defekt",
+        "injiziert": 60,
+        "erkannt": 60,
+        "richtig_behandelt": 60,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "verwaist",
+        "injiziert": 24,
+        "erkannt": 24,
+        "richtig_behandelt": 24,
+        "recall": 1.0
+      },
+      {
+        "fehlertyp": "zaehlerstand_ruecklaeufig",
+        "injiziert": 30,
+        "erkannt": 29,
+        "richtig_behandelt": 29,
+        "recall": 0.967
+      }
+    ],
+    "gesamt": {
+      "injiziert": 734,
+      "erkannt": 733,
+      "richtig_behandelt": 733,
+      "recall": 0.999
+    },
+    "ungeplante_befunde": 0,
+    "ungeplante_beispiele": []
+  },
+  "dauer_s": 1.72
+}

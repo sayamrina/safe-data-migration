@@ -1,0 +1,735 @@
+fehler_id;fehlertyp;tabelle;zeile;spalte;detail;erwartete_behandlung
+E0071;datumsformat;ablesungen;95;ABL_DAT;TT.MM.JJ: 28.05.20;korrigieren
+E0072;datumsformat;ablesungen;104;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0073;datumsformat;ablesungen;108;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0074;datumsformat;ablesungen;137;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0041;zaehlerstand_ruecklaeufig;ablesungen;139;ZSTAND;Zähler 70000039: 30821 < 31097;markieren
+E0075;datumsformat;ablesungen;151;ABL_DAT;TT.MM.JJ: 18.04.22;korrigieren
+E0371;datumsformat;ablesungen;175;ABL_DAT;ISO: 2021-05-14;korrigieren
+E0372;datumsformat;ablesungen;203;ABL_DAT;ISO: 2020-12-31;korrigieren
+E0373;datumsformat;ablesungen;204;ABL_DAT;ISO: 2021-04-06;korrigieren
+E0076;datumsformat;ablesungen;274;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0374;datumsformat;ablesungen;295;ABL_DAT;ISO: 2023-07-17;korrigieren
+E0077;datumsformat;ablesungen;324;ABL_DAT;TT.MM.JJ: 25.11.21;korrigieren
+E0042;zaehlerstand_ruecklaeufig;ablesungen;374;ZSTAND;Zähler 70000108: 9560 < 10332;markieren
+E0078;datumsformat;ablesungen;382;ABL_DAT;TT.MM.JJ: 11.09.20;korrigieren
+E0079;datumsformat;ablesungen;400;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0080;datumsformat;ablesungen;486;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0081;datumsformat;ablesungen;524;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0375;datumsformat;ablesungen;539;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0082;datumsformat;ablesungen;554;ABL_DAT;TT.MM.JJ: 04.03.20;korrigieren
+E0376;datumsformat;ablesungen;564;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0083;datumsformat;ablesungen;596;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0084;datumsformat;ablesungen;612;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0043;zaehlerstand_ruecklaeufig;ablesungen;630;ZSTAND;Zähler 70000158: 36158 < 36356;markieren
+E0377;datumsformat;ablesungen;660;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0085;datumsformat;ablesungen;683;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0086;datumsformat;ablesungen;763;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0378;datumsformat;ablesungen;808;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0087;datumsformat;ablesungen;844;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0088;datumsformat;ablesungen;910;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0044;zaehlerstand_ruecklaeufig;ablesungen;912;ZSTAND;Zähler 70000207: 41114 < 41929;markieren
+E0379;datumsformat;ablesungen;998;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0089;datumsformat;ablesungen;999;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0090;datumsformat;ablesungen;1001;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0091;datumsformat;ablesungen;1019;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0380;datumsformat;ablesungen;1050;ABL_DAT;ISO: 2020-07-30;korrigieren
+E0045;zaehlerstand_ruecklaeufig;ablesungen;1161;ZSTAND;Zähler 70000248: 28778 < 29357;markieren
+E0092;datumsformat;ablesungen;1268;ABL_DAT;TT.MM.JJ: 24.05.23;korrigieren
+E0093;datumsformat;ablesungen;1322;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0381;datumsformat;ablesungen;1378;ABL_DAT;ISO: 2021-12-31;korrigieren
+E0094;datumsformat;ablesungen;1398;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0095;datumsformat;ablesungen;1438;ABL_DAT;TT.MM.JJ: 06.08.23;korrigieren
+E0096;datumsformat;ablesungen;1528;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0382;datumsformat;ablesungen;1533;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0046;zaehlerstand_ruecklaeufig;ablesungen;1539;ZSTAND;Zähler 70000321: 10922 < 11667;markieren
+E0097;datumsformat;ablesungen;1554;ABL_DAT;TT.MM.JJ: 15.06.22;korrigieren
+E0098;datumsformat;ablesungen;1557;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0099;datumsformat;ablesungen;1561;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0100;datumsformat;ablesungen;1573;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0101;datumsformat;ablesungen;1613;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0102;datumsformat;ablesungen;1640;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0103;datumsformat;ablesungen;1677;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0383;datumsformat;ablesungen;1704;ABL_DAT;ISO: 2021-04-08;korrigieren
+E0104;datumsformat;ablesungen;1711;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0105;datumsformat;ablesungen;1714;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0106;datumsformat;ablesungen;1796;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0107;datumsformat;ablesungen;1847;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0108;datumsformat;ablesungen;1849;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0047;zaehlerstand_ruecklaeufig;ablesungen;1852;ZSTAND;Zähler 70000379: 25557 < 26111;markieren
+E0109;datumsformat;ablesungen;1858;ABL_DAT;TT.MM.JJ: 02.06.24;korrigieren
+E0110;datumsformat;ablesungen;1885;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0111;datumsformat;ablesungen;1888;ABL_DAT;TT.MM.JJ: 09.11.22;korrigieren
+E0112;datumsformat;ablesungen;1897;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0113;datumsformat;ablesungen;1899;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0114;datumsformat;ablesungen;1903;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0384;datumsformat;ablesungen;1949;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0048;zaehlerstand_ruecklaeufig;ablesungen;2059;ZSTAND;Zähler 70000416: 23035 < 23883;markieren
+E0115;datumsformat;ablesungen;2080;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0049;zaehlerstand_ruecklaeufig;ablesungen;2168;ZSTAND;Zähler 70000434: 29973 < 30670;markieren
+E0385;datumsformat;ablesungen;2173;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0050;zaehlerstand_ruecklaeufig;ablesungen;2178;ZSTAND;Zähler 70000436: 7896 < 8061;markieren
+E0116;datumsformat;ablesungen;2180;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0386;datumsformat;ablesungen;2320;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0117;datumsformat;ablesungen;2344;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0118;datumsformat;ablesungen;2400;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0119;datumsformat;ablesungen;2471;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0051;zaehlerstand_ruecklaeufig;ablesungen;2495;ZSTAND;Zähler 70000490: 27463 < 28005;markieren
+E0120;datumsformat;ablesungen;2515;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0121;datumsformat;ablesungen;2524;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0122;datumsformat;ablesungen;2559;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0123;datumsformat;ablesungen;2562;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0124;datumsformat;ablesungen;2591;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0125;datumsformat;ablesungen;2644;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0126;datumsformat;ablesungen;2648;ABL_DAT;TT.MM.JJ: 10.12.19;korrigieren
+E0387;datumsformat;ablesungen;2674;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0127;datumsformat;ablesungen;2803;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0128;datumsformat;ablesungen;2823;ABL_DAT;TT.MM.JJ: 15.06.23;korrigieren
+E0388;datumsformat;ablesungen;2929;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0129;datumsformat;ablesungen;2930;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0389;datumsformat;ablesungen;2963;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0130;datumsformat;ablesungen;3021;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0131;datumsformat;ablesungen;3025;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0390;datumsformat;ablesungen;3036;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0052;zaehlerstand_ruecklaeufig;ablesungen;3098;ZSTAND;Zähler 70000593: 34416 < 34548;markieren
+E0132;datumsformat;ablesungen;3138;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0133;datumsformat;ablesungen;3170;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0134;datumsformat;ablesungen;3213;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0135;datumsformat;ablesungen;3234;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0136;datumsformat;ablesungen;3250;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0391;datumsformat;ablesungen;3292;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0392;datumsformat;ablesungen;3380;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0393;datumsformat;ablesungen;3387;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0394;datumsformat;ablesungen;3399;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0137;datumsformat;ablesungen;3402;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0395;datumsformat;ablesungen;3442;ABL_DAT;ISO: 2023-05-23;korrigieren
+E0138;datumsformat;ablesungen;3508;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0139;datumsformat;ablesungen;3575;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0396;datumsformat;ablesungen;3643;ABL_DAT;ISO: 2022-10-09;korrigieren
+E0140;datumsformat;ablesungen;3770;ABL_DAT;TT.MM.JJ: 29.03.19;korrigieren
+E0141;datumsformat;ablesungen;3778;ABL_DAT;TT.MM.JJ: 19.06.21;korrigieren
+E0397;datumsformat;ablesungen;3793;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0142;datumsformat;ablesungen;3810;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0143;datumsformat;ablesungen;3949;ABL_DAT;TT.MM.JJ: 02.02.21;korrigieren
+E0144;datumsformat;ablesungen;4014;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0398;datumsformat;ablesungen;4043;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0399;datumsformat;ablesungen;4107;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0145;datumsformat;ablesungen;4138;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0146;datumsformat;ablesungen;4142;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0147;datumsformat;ablesungen;4159;ABL_DAT;TT.MM.JJ: 21.03.22;korrigieren
+E0400;datumsformat;ablesungen;4161;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0053;zaehlerstand_ruecklaeufig;ablesungen;4204;ZSTAND;Zähler 70000785: 1771 < 2345;markieren
+E0148;datumsformat;ablesungen;4222;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0401;datumsformat;ablesungen;4232;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0149;datumsformat;ablesungen;4391;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0150;datumsformat;ablesungen;4430;ABL_DAT;TT.MM.JJ: 13.10.22;korrigieren
+E0151;datumsformat;ablesungen;4435;ABL_DAT;TT.MM.JJ: 08.06.20;korrigieren
+E0152;datumsformat;ablesungen;4479;ABL_DAT;TT.MM.JJ: 04.01.24;korrigieren
+E0153;datumsformat;ablesungen;4522;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0054;zaehlerstand_ruecklaeufig;ablesungen;4529;ZSTAND;Zähler 70000847: 43929 < 44299;markieren
+E0154;datumsformat;ablesungen;4597;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0155;datumsformat;ablesungen;4643;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0055;zaehlerstand_ruecklaeufig;ablesungen;4655;ZSTAND;Zähler 70000869: 30303 < 30751;markieren
+E0056;zaehlerstand_ruecklaeufig;ablesungen;4697;ZSTAND;Zähler 70000875: 33988 < 34072;markieren
+E0156;datumsformat;ablesungen;4714;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0057;zaehlerstand_ruecklaeufig;ablesungen;4726;ZSTAND;Zähler 70000880: 44923 < 45362;markieren
+E0402;datumsformat;ablesungen;4891;ABL_DAT;ISO: 2020-05-28;korrigieren
+E0157;datumsformat;ablesungen;4921;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0403;datumsformat;ablesungen;4963;ABL_DAT;ISO: 2022-11-30;korrigieren
+E0404;datumsformat;ablesungen;5009;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0405;datumsformat;ablesungen;5171;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0158;datumsformat;ablesungen;5187;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0159;datumsformat;ablesungen;5212;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0058;zaehlerstand_ruecklaeufig;ablesungen;5325;ZSTAND;Zähler 70000987: 33850 < 34633;markieren
+E0160;datumsformat;ablesungen;5329;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0406;datumsformat;ablesungen;5347;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0161;datumsformat;ablesungen;5384;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0162;datumsformat;ablesungen;5418;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0163;datumsformat;ablesungen;5425;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0164;datumsformat;ablesungen;5470;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0165;datumsformat;ablesungen;5472;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0166;datumsformat;ablesungen;5487;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0167;datumsformat;ablesungen;5495;ABL_DAT;TT.MM.JJ: 27.07.20;korrigieren
+E0168;datumsformat;ablesungen;5500;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0407;datumsformat;ablesungen;5523;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0169;datumsformat;ablesungen;5525;ABL_DAT;TT.MM.JJ: 12.09.21;korrigieren
+E0170;datumsformat;ablesungen;5534;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0171;datumsformat;ablesungen;5600;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0172;datumsformat;ablesungen;5616;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0408;datumsformat;ablesungen;5628;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0173;datumsformat;ablesungen;5714;ABL_DAT;TT.MM.JJ: 03.11.19;korrigieren
+E0174;datumsformat;ablesungen;5737;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0409;datumsformat;ablesungen;5810;ABL_DAT;ISO: 2020-12-31;korrigieren
+E0175;datumsformat;ablesungen;5826;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0176;datumsformat;ablesungen;5832;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0177;datumsformat;ablesungen;5860;ABL_DAT;TT.MM.JJ: 06.09.20;korrigieren
+E0178;datumsformat;ablesungen;5917;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0179;datumsformat;ablesungen;5921;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0180;datumsformat;ablesungen;5960;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0410;datumsformat;ablesungen;5963;ABL_DAT;ISO: 2021-12-31;korrigieren
+E0181;datumsformat;ablesungen;6018;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0182;datumsformat;ablesungen;6071;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0183;datumsformat;ablesungen;6073;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0184;datumsformat;ablesungen;6098;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0411;datumsformat;ablesungen;6162;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0412;datumsformat;ablesungen;6174;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0185;datumsformat;ablesungen;6175;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0186;datumsformat;ablesungen;6343;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0413;datumsformat;ablesungen;6356;ABL_DAT;ISO: 2019-12-31;korrigieren
+E0414;datumsformat;ablesungen;6358;ABL_DAT;ISO: 2021-12-31;korrigieren
+E0187;datumsformat;ablesungen;6376;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0188;datumsformat;ablesungen;6382;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0189;datumsformat;ablesungen;6408;ABL_DAT;TT.MM.JJ: 09.01.21;korrigieren
+E0415;datumsformat;ablesungen;6414;ABL_DAT;ISO: 2023-04-12;korrigieren
+E0190;datumsformat;ablesungen;6418;ABL_DAT;TT.MM.JJ: 26.10.21;korrigieren
+E0191;datumsformat;ablesungen;6527;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0416;datumsformat;ablesungen;6584;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0192;datumsformat;ablesungen;6597;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0193;datumsformat;ablesungen;6629;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0194;datumsformat;ablesungen;6641;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0195;datumsformat;ablesungen;6645;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0196;datumsformat;ablesungen;6725;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0417;datumsformat;ablesungen;6732;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0418;datumsformat;ablesungen;6737;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0419;datumsformat;ablesungen;6760;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0197;datumsformat;ablesungen;6781;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0198;datumsformat;ablesungen;6794;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0420;datumsformat;ablesungen;6810;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0199;datumsformat;ablesungen;6861;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0200;datumsformat;ablesungen;6928;ABL_DAT;TT.MM.JJ: 03.10.19;korrigieren
+E0201;datumsformat;ablesungen;6943;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0421;datumsformat;ablesungen;6961;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0422;datumsformat;ablesungen;7022;ABL_DAT;ISO: 2020-04-01;korrigieren
+E0202;datumsformat;ablesungen;7028;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0423;datumsformat;ablesungen;7100;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0203;datumsformat;ablesungen;7121;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0204;datumsformat;ablesungen;7169;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0205;datumsformat;ablesungen;7177;ABL_DAT;TT.MM.JJ: 08.12.23;korrigieren
+E0424;datumsformat;ablesungen;7256;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0206;datumsformat;ablesungen;7332;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0425;datumsformat;ablesungen;7361;ABL_DAT;ISO: 2023-06-09;korrigieren
+E0426;datumsformat;ablesungen;7393;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0207;datumsformat;ablesungen;7440;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0208;datumsformat;ablesungen;7502;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0209;datumsformat;ablesungen;7636;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0210;datumsformat;ablesungen;7699;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0427;datumsformat;ablesungen;7759;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0211;datumsformat;ablesungen;7767;ABL_DAT;TT.MM.JJ: 22.06.22;korrigieren
+E0212;datumsformat;ablesungen;7774;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0213;datumsformat;ablesungen;7813;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0214;datumsformat;ablesungen;7836;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0215;datumsformat;ablesungen;7958;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0216;datumsformat;ablesungen;7968;ABL_DAT;TT.MM.JJ: 08.11.22;korrigieren
+E0217;datumsformat;ablesungen;8035;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0218;datumsformat;ablesungen;8041;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0219;datumsformat;ablesungen;8226;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0220;datumsformat;ablesungen;8236;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0221;datumsformat;ablesungen;8283;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0222;datumsformat;ablesungen;8284;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0223;datumsformat;ablesungen;8309;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0224;datumsformat;ablesungen;8328;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0059;zaehlerstand_ruecklaeufig;ablesungen;8334;ZSTAND;Zähler 70001518: 37546 < 38078;markieren
+E0225;datumsformat;ablesungen;8368;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0226;datumsformat;ablesungen;8399;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0227;datumsformat;ablesungen;8404;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0228;datumsformat;ablesungen;8423;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0229;datumsformat;ablesungen;8444;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0230;datumsformat;ablesungen;8449;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0231;datumsformat;ablesungen;8463;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0428;datumsformat;ablesungen;8483;ABL_DAT;ISO: 2021-12-31;korrigieren
+E0232;datumsformat;ablesungen;8499;ABL_DAT;TT.MM.JJ: 17.02.21;korrigieren
+E0429;datumsformat;ablesungen;8507;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0430;datumsformat;ablesungen;8528;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0233;datumsformat;ablesungen;8613;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0234;datumsformat;ablesungen;8614;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0235;datumsformat;ablesungen;8662;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0431;datumsformat;ablesungen;8679;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0236;datumsformat;ablesungen;8688;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0237;datumsformat;ablesungen;8717;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0238;datumsformat;ablesungen;8764;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0239;datumsformat;ablesungen;8765;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0240;datumsformat;ablesungen;8778;ABL_DAT;TT.MM.JJ: 07.09.20;korrigieren
+E0241;datumsformat;ablesungen;8861;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0242;datumsformat;ablesungen;8873;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0432;datumsformat;ablesungen;8882;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0433;datumsformat;ablesungen;8967;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0434;datumsformat;ablesungen;8974;ABL_DAT;ISO: 2023-05-28;korrigieren
+E0060;zaehlerstand_ruecklaeufig;ablesungen;8989;ZSTAND;Zähler 70001629: 13312 < 13479;markieren
+E0243;datumsformat;ablesungen;9016;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0244;datumsformat;ablesungen;9048;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0245;datumsformat;ablesungen;9081;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0246;datumsformat;ablesungen;9157;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0435;datumsformat;ablesungen;9216;ABL_DAT;ISO: 2019-12-31;korrigieren
+E0436;datumsformat;ablesungen;9233;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0437;datumsformat;ablesungen;9301;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0438;datumsformat;ablesungen;9313;ABL_DAT;ISO: 2023-07-31;korrigieren
+E0247;datumsformat;ablesungen;9335;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0248;datumsformat;ablesungen;9337;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0249;datumsformat;ablesungen;9339;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0439;datumsformat;ablesungen;9340;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0250;datumsformat;ablesungen;9347;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0251;datumsformat;ablesungen;9372;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0440;datumsformat;ablesungen;9373;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0252;datumsformat;ablesungen;9405;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0441;datumsformat;ablesungen;9437;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0253;datumsformat;ablesungen;9494;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0254;datumsformat;ablesungen;9537;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0061;zaehlerstand_ruecklaeufig;ablesungen;9565;ZSTAND;Zähler 70001726: 14295 < 14626;markieren
+E0255;datumsformat;ablesungen;9602;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0256;datumsformat;ablesungen;9604;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0257;datumsformat;ablesungen;9648;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0258;datumsformat;ablesungen;9664;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0259;datumsformat;ablesungen;9688;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0260;datumsformat;ablesungen;9707;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0442;datumsformat;ablesungen;9718;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0261;datumsformat;ablesungen;9733;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0262;datumsformat;ablesungen;9780;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0263;datumsformat;ablesungen;9786;ABL_DAT;TT.MM.JJ: 30.09.20;korrigieren
+E0264;datumsformat;ablesungen;9803;ABL_DAT;TT.MM.JJ: 07.08.23;korrigieren
+E0265;datumsformat;ablesungen;9836;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0062;zaehlerstand_ruecklaeufig;ablesungen;9891;ZSTAND;Zähler 70001784: 27161 < 27756;markieren
+E0266;datumsformat;ablesungen;9915;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0267;datumsformat;ablesungen;9920;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0268;datumsformat;ablesungen;9952;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0269;datumsformat;ablesungen;9993;ABL_DAT;TT.MM.JJ: 19.07.22;korrigieren
+E0270;datumsformat;ablesungen;10002;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0443;datumsformat;ablesungen;10031;ABL_DAT;ISO: 2021-12-31;korrigieren
+E0271;datumsformat;ablesungen;10095;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0272;datumsformat;ablesungen;10112;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0273;datumsformat;ablesungen;10115;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0444;datumsformat;ablesungen;10158;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0274;datumsformat;ablesungen;10190;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0275;datumsformat;ablesungen;10279;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0445;datumsformat;ablesungen;10347;ABL_DAT;ISO: 2019-12-31;korrigieren
+E0446;datumsformat;ablesungen;10396;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0063;zaehlerstand_ruecklaeufig;ablesungen;10403;ZSTAND;Zähler 70001870: 24314 < 25016;markieren
+E0447;datumsformat;ablesungen;10405;ABL_DAT;ISO: 2020-12-27;korrigieren
+E0064;zaehlerstand_ruecklaeufig;ablesungen;10431;ZSTAND;Zähler 70001874: 19266 < 19954;markieren
+E0448;datumsformat;ablesungen;10446;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0276;datumsformat;ablesungen;10491;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0277;datumsformat;ablesungen;10532;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0065;zaehlerstand_ruecklaeufig;ablesungen;10598;ZSTAND;Zähler 70001902: 41134 < 41924;markieren
+E0278;datumsformat;ablesungen;10622;ABL_DAT;TT.MM.JJ: 21.06.21;korrigieren
+E0279;datumsformat;ablesungen;10642;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0280;datumsformat;ablesungen;10700;ABL_DAT;TT.MM.JJ: 17.02.22;korrigieren
+E0281;datumsformat;ablesungen;10729;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0449;datumsformat;ablesungen;10753;ABL_DAT;ISO: 2020-09-09;korrigieren
+E0282;datumsformat;ablesungen;10765;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0283;datumsformat;ablesungen;10877;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0450;datumsformat;ablesungen;10914;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0284;datumsformat;ablesungen;10924;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0285;datumsformat;ablesungen;10925;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0286;datumsformat;ablesungen;10942;ABL_DAT;TT.MM.JJ: 21.10.23;korrigieren
+E0287;datumsformat;ablesungen;10968;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0288;datumsformat;ablesungen;10971;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0451;datumsformat;ablesungen;10996;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0452;datumsformat;ablesungen;11032;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0289;datumsformat;ablesungen;11070;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0290;datumsformat;ablesungen;11076;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0453;datumsformat;ablesungen;11079;ABL_DAT;ISO: 2024-02-18;korrigieren
+E0454;datumsformat;ablesungen;11092;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0455;datumsformat;ablesungen;11103;ABL_DAT;ISO: 2021-12-31;korrigieren
+E0291;datumsformat;ablesungen;11153;ABL_DAT;TT.MM.JJ: 29.01.20;korrigieren
+E0292;datumsformat;ablesungen;11175;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0293;datumsformat;ablesungen;11198;ABL_DAT;TT.MM.JJ: 31.01.21;korrigieren
+E0456;datumsformat;ablesungen;11233;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0457;datumsformat;ablesungen;11317;ABL_DAT;ISO: 2023-06-15;korrigieren
+E0066;zaehlerstand_ruecklaeufig;ablesungen;11337;ZSTAND;Zähler 70002029: 24632 < 25218;markieren
+E0294;datumsformat;ablesungen;11349;ABL_DAT;TT.MM.JJ: 08.04.22;korrigieren
+E0458;datumsformat;ablesungen;11369;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0459;datumsformat;ablesungen;11409;ABL_DAT;ISO: 2019-05-24;korrigieren
+E0295;datumsformat;ablesungen;11419;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0067;zaehlerstand_ruecklaeufig;ablesungen;11420;ZSTAND;Zähler 70002044: 40885 < 41003;markieren
+E0296;datumsformat;ablesungen;11493;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0297;datumsformat;ablesungen;11507;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0298;datumsformat;ablesungen;11544;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0460;datumsformat;ablesungen;11547;ABL_DAT;ISO: 2020-12-31;korrigieren
+E0461;datumsformat;ablesungen;11619;ABL_DAT;ISO: 2021-12-31;korrigieren
+E0462;datumsformat;ablesungen;11728;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0299;datumsformat;ablesungen;11831;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0300;datumsformat;ablesungen;11865;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0301;datumsformat;ablesungen;11909;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0463;datumsformat;ablesungen;11915;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0302;datumsformat;ablesungen;11918;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0464;datumsformat;ablesungen;11980;ABL_DAT;ISO: 2021-04-03;korrigieren
+E0303;datumsformat;ablesungen;12052;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0304;datumsformat;ablesungen;12082;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0068;zaehlerstand_ruecklaeufig;ablesungen;12101;ZSTAND;Zähler 70002162: 38191 < 38614;markieren
+E0465;datumsformat;ablesungen;12121;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0305;datumsformat;ablesungen;12215;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0306;datumsformat;ablesungen;12282;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0307;datumsformat;ablesungen;12407;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0308;datumsformat;ablesungen;12446;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0309;datumsformat;ablesungen;12453;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0466;datumsformat;ablesungen;12461;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0467;datumsformat;ablesungen;12536;ABL_DAT;ISO: 2023-07-20;korrigieren
+E0468;datumsformat;ablesungen;12550;ABL_DAT;ISO: 2020-12-31;korrigieren
+E0469;datumsformat;ablesungen;12552;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0310;datumsformat;ablesungen;12589;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0311;datumsformat;ablesungen;12591;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0312;datumsformat;ablesungen;12592;ABL_DAT;TT.MM.JJ: 28.05.19;korrigieren
+E0313;datumsformat;ablesungen;12599;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0470;datumsformat;ablesungen;12601;ABL_DAT;ISO: 2019-12-31;korrigieren
+E0314;datumsformat;ablesungen;12640;ABL_DAT;TT.MM.JJ: 20.04.24;korrigieren
+E0315;datumsformat;ablesungen;12691;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0316;datumsformat;ablesungen;12729;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0471;datumsformat;ablesungen;12790;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0317;datumsformat;ablesungen;12823;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0472;datumsformat;ablesungen;12888;ABL_DAT;ISO: 2023-12-27;korrigieren
+E0473;datumsformat;ablesungen;12928;ABL_DAT;ISO: 2022-07-05;korrigieren
+E0474;datumsformat;ablesungen;12943;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0318;datumsformat;ablesungen;12966;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0319;datumsformat;ablesungen;12999;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0320;datumsformat;ablesungen;13000;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0321;datumsformat;ablesungen;13020;ABL_DAT;TT.MM.JJ: 31.12.19;korrigieren
+E0475;datumsformat;ablesungen;13023;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0322;datumsformat;ablesungen;13025;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0323;datumsformat;ablesungen;13100;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0324;datumsformat;ablesungen;13121;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0325;datumsformat;ablesungen;13178;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0326;datumsformat;ablesungen;13187;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0327;datumsformat;ablesungen;13194;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0328;datumsformat;ablesungen;13196;ABL_DAT;TT.MM.JJ: 05.08.23;korrigieren
+E0329;datumsformat;ablesungen;13244;ABL_DAT;TT.MM.JJ: 16.12.19;korrigieren
+E0330;datumsformat;ablesungen;13296;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0331;datumsformat;ablesungen;13348;ABL_DAT;TT.MM.JJ: 18.11.20;korrigieren
+E0332;datumsformat;ablesungen;13408;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0333;datumsformat;ablesungen;13516;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0334;datumsformat;ablesungen;13519;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0335;datumsformat;ablesungen;13524;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0476;datumsformat;ablesungen;13579;ABL_DAT;ISO: 2021-12-31;korrigieren
+E0336;datumsformat;ablesungen;13603;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0337;datumsformat;ablesungen;13656;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0338;datumsformat;ablesungen;13669;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0339;datumsformat;ablesungen;13747;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0340;datumsformat;ablesungen;13754;ABL_DAT;TT.MM.JJ: 20.04.22;korrigieren
+E0477;datumsformat;ablesungen;13759;ABL_DAT;ISO: 2023-08-21;korrigieren
+E0341;datumsformat;ablesungen;13795;ABL_DAT;TT.MM.JJ: 30.01.19;korrigieren
+E0342;datumsformat;ablesungen;13827;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0343;datumsformat;ablesungen;13838;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0344;datumsformat;ablesungen;13849;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0478;datumsformat;ablesungen;13861;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0479;datumsformat;ablesungen;13872;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0480;datumsformat;ablesungen;13924;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0345;datumsformat;ablesungen;14007;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0346;datumsformat;ablesungen;14013;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0347;datumsformat;ablesungen;14159;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0069;zaehlerstand_ruecklaeufig;ablesungen;14167;ZSTAND;Zähler 70002520: 15836 < 16606;markieren
+E0481;datumsformat;ablesungen;14212;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0348;datumsformat;ablesungen;14228;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0349;datumsformat;ablesungen;14234;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0482;datumsformat;ablesungen;14272;ABL_DAT;ISO: 2022-12-31;korrigieren
+E0483;datumsformat;ablesungen;14285;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0350;datumsformat;ablesungen;14289;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0351;datumsformat;ablesungen;14335;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0352;datumsformat;ablesungen;14357;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0353;datumsformat;ablesungen;14370;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0484;datumsformat;ablesungen;14447;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0354;datumsformat;ablesungen;14453;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0355;datumsformat;ablesungen;14496;ABL_DAT;TT.MM.JJ: 31.12.21;korrigieren
+E0356;datumsformat;ablesungen;14520;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0485;datumsformat;ablesungen;14524;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0357;datumsformat;ablesungen;14594;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0358;datumsformat;ablesungen;14601;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0359;datumsformat;ablesungen;14602;ABL_DAT;TT.MM.JJ: 31.12.24;korrigieren
+E0486;datumsformat;ablesungen;14638;ABL_DAT;ISO: 2021-04-02;korrigieren
+E0360;datumsformat;ablesungen;14663;ABL_DAT;TT.MM.JJ: 11.03.23;korrigieren
+E0361;datumsformat;ablesungen;14671;ABL_DAT;TT.MM.JJ: 10.03.21;korrigieren
+E0362;datumsformat;ablesungen;14722;ABL_DAT;TT.MM.JJ: 31.12.20;korrigieren
+E0363;datumsformat;ablesungen;14738;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0364;datumsformat;ablesungen;14803;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0365;datumsformat;ablesungen;14873;ABL_DAT;TT.MM.JJ: 31.12.23;korrigieren
+E0487;datumsformat;ablesungen;14883;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0366;datumsformat;ablesungen;14897;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0488;datumsformat;ablesungen;14912;ABL_DAT;ISO: 2025-12-31;korrigieren
+E0367;datumsformat;ablesungen;14956;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0489;datumsformat;ablesungen;14986;ABL_DAT;ISO: 2024-12-31;korrigieren
+E0368;datumsformat;ablesungen;15082;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0369;datumsformat;ablesungen;15105;ABL_DAT;TT.MM.JJ: 31.12.25;korrigieren
+E0370;datumsformat;ablesungen;15125;ABL_DAT;TT.MM.JJ: 31.12.22;korrigieren
+E0490;datumsformat;ablesungen;15184;ABL_DAT;ISO: 2023-12-31;korrigieren
+E0070;zaehlerstand_ruecklaeufig;ablesungen;15348;ZSTAND;Zähler 70002734: 37210 < 37498;markieren
+E0713;verwaist;ablesungen;15400;ZAEHL_NR;Zähler 79500001 existiert nicht;ablehnen
+E0716;verwaist;ablesungen;15401;ZAEHL_NR;Zähler 79500002 existiert nicht;ablehnen
+E0719;verwaist;ablesungen;15402;ZAEHL_NR;Zähler 79500003 existiert nicht;ablehnen
+E0722;verwaist;ablesungen;15403;ZAEHL_NR;Zähler 79500004 existiert nicht;ablehnen
+E0725;verwaist;ablesungen;15404;ZAEHL_NR;Zähler 79500005 existiert nicht;ablehnen
+E0728;verwaist;ablesungen;15405;ZAEHL_NR;Zähler 79500006 existiert nicht;ablehnen
+E0731;verwaist;ablesungen;15406;ZAEHL_NR;Zähler 79500007 existiert nicht;ablehnen
+E0734;verwaist;ablesungen;15407;ZAEHL_NR;Zähler 79500008 existiert nicht;ablehnen
+E0616;pflichtfeld_leer;abschlaege;177;ABSCHL_BTR;Betrag fehlt;ablehnen
+E0617;pflichtfeld_leer;abschlaege;1590;ABSCHL_BTR;Betrag fehlt;ablehnen
+E0651;abschlag_unplausibel;abschlaege;2065;ABSCHL_BTR;VK 500000185: Abschlag 39,00 € (Faktor 0.1);markieren
+E0666;abschlag_unplausibel;abschlaege;3433;ABSCHL_BTR;VK 500000305: Abschlag 1000,00 € (Faktor 10);markieren
+E0657;abschlag_unplausibel;abschlaege;5281;ABSCHL_BTR;VK 500000470: Abschlag 6,00 € (Faktor 0.1);markieren
+E0649;abschlag_unplausibel;abschlaege;5953;ABSCHL_BTR;VK 500000532: Abschlag 850,00 € (Faktor 10);markieren
+E0661;abschlag_unplausibel;abschlaege;7045;ABSCHL_BTR;VK 500000628: Abschlag 29,00 € (Faktor 0.1);markieren
+E0646;abschlag_unplausibel;abschlaege;7405;ABSCHL_BTR;VK 500000660: Abschlag 28,00 € (Faktor 0.1);markieren
+E0659;abschlag_unplausibel;abschlaege;8341;ABSCHL_BTR;VK 500000740: Abschlag 8,00 € (Faktor 0.1);markieren
+E0650;abschlag_unplausibel;abschlaege;8509;ABSCHL_BTR;VK 500000754: Abschlag 13,00 € (Faktor 0.1);markieren
+E0647;abschlag_unplausibel;abschlaege;8857;ABSCHL_BTR;VK 500000784: Abschlag 11,00 € (Faktor 0.1);markieren
+E0618;pflichtfeld_leer;abschlaege;9806;ABSCHL_BTR;Betrag fehlt;ablehnen
+E0670;abschlag_unplausibel;abschlaege;9913;ABSCHL_BTR;VK 500000877: Abschlag 1080,00 € (Faktor 10);markieren
+E0656;abschlag_unplausibel;abschlaege;10501;ABSCHL_BTR;VK 500000928: Abschlag 1170,00 € (Faktor 10);markieren
+E0654;abschlag_unplausibel;abschlaege;11101;ABSCHL_BTR;VK 500000980: Abschlag 2860,00 € (Faktor 10);markieren
+E0663;abschlag_unplausibel;abschlaege;11221;ABSCHL_BTR;VK 500000990: Abschlag 16,00 € (Faktor 0.1);markieren
+E0619;pflichtfeld_leer;abschlaege;11312;ABSCHL_BTR;Betrag fehlt;ablehnen
+E0664;abschlag_unplausibel;abschlaege;11389;ABSCHL_BTR;VK 500001004: Abschlag 26,00 € (Faktor 0.1);markieren
+E0658;abschlag_unplausibel;abschlaege;12805;ABSCHL_BTR;VK 500001129: Abschlag 8,00 € (Faktor 0.1);markieren
+E0652;abschlag_unplausibel;abschlaege;12889;ABSCHL_BTR;VK 500001137: Abschlag 1140,00 € (Faktor 10);markieren
+E0660;abschlag_unplausibel;abschlaege;13201;ABSCHL_BTR;VK 500001164: Abschlag 31,00 € (Faktor 0.1);markieren
+E0655;abschlag_unplausibel;abschlaege;13633;ABSCHL_BTR;VK 500001200: Abschlag 2620,00 € (Faktor 10);markieren
+E0620;pflichtfeld_leer;abschlaege;15307;ABSCHL_BTR;Betrag fehlt;ablehnen
+E0669;abschlag_unplausibel;abschlaege;16741;ABSCHL_BTR;VK 500001478: Abschlag 930,00 € (Faktor 10);markieren
+E0665;abschlag_unplausibel;abschlaege;17485;ABSCHL_BTR;VK 500001546: Abschlag 17,00 € (Faktor 0.1);markieren
+E0653;abschlag_unplausibel;abschlaege;17905;ABSCHL_BTR;VK 500001584: Abschlag 11,00 € (Faktor 0.1);markieren
+E0662;abschlag_unplausibel;abschlaege;18757;ABSCHL_BTR;VK 500001661: Abschlag 12,00 € (Faktor 0.1);markieren
+E0667;abschlag_unplausibel;abschlaege;18865;ABSCHL_BTR;VK 500001670: Abschlag 11,00 € (Faktor 0.1);markieren
+E0648;abschlag_unplausibel;abschlaege;19933;ABSCHL_BTR;VK 500001764: Abschlag 1350,00 € (Faktor 10);markieren
+E0668;abschlag_unplausibel;abschlaege;21829;ABSCHL_BTR;VK 500001935: Abschlag 2510,00 € (Faktor 10);markieren
+E0008;lieferzeitraum_ueberschneidung;anlagen;130;LIEFBEG;MaLo 52355285879: Lieferbeginn 01.03.2022 vor Lieferende 30.04.2022;ablehnen
+E0015;lieferzeitraum_ueberschneidung;anlagen;191;LIEFBEG;MaLo 91464402619: Lieferbeginn 24.01.2021 vor Lieferende 10.03.2021;ablehnen
+E0491;datumsformat;anlagen;236;LIEFBEG;ISO: 2019-06-19;korrigieren
+E0016;malo_pruefziffer;anlagen;278;MALO_ID;79219105071 (richtig: 79219105076);ablehnen
+E0492;datumsformat;anlagen;338;LIEFBEG;ISO: 2020-03-25;korrigieren
+E0493;datumsformat;anlagen;346;LIEFBEG;ISO: 2021-01-20;korrigieren
+E0017;malo_pruefziffer;anlagen;348;MALO_ID;53246447102 (richtig: 53246447106);ablehnen
+E0009;lieferzeitraum_ueberschneidung;anlagen;487;LIEFBEG;MaLo 81682140737: Lieferbeginn 12.11.2021 vor Lieferende 01.12.2021;ablehnen
+E0018;malo_pruefziffer;anlagen;508;MALO_ID;74905389056 (richtig: 74905389059);ablehnen
+E0019;malo_pruefziffer;anlagen;533;MALO_ID;85893674287 (richtig: 85893674288);ablehnen
+E0494;datumsformat;anlagen;582;LIEFBEG;ISO: 2020-02-03;korrigieren
+E0495;datumsformat;anlagen;588;LIEFBEG;ISO: 2023-02-22;korrigieren
+E0020;malo_pruefziffer;anlagen;593;MALO_ID;85656219296 (richtig: 85656219297);ablehnen
+E0496;datumsformat;anlagen;615;LIEFBEG;ISO: 2023-05-28;korrigieren
+E0497;datumsformat;anlagen;649;LIEFBEG;ISO: 2024-05-05;korrigieren
+E0005;lieferzeitraum_ueberschneidung;anlagen;653;LIEFBEG;MaLo 85794745089: Lieferbeginn 08.08.2020 vor Lieferende 03.10.2020;ablehnen
+E0021;malo_pruefziffer;anlagen;765;MALO_ID;80843881687 (richtig: 80843881685);ablehnen
+E0022;malo_pruefziffer;anlagen;814;MALO_ID;88113008436 (richtig: 88113008434);ablehnen
+E0023;malo_pruefziffer;anlagen;840;MALO_ID;47752969425 (richtig: 47752969423);ablehnen
+E0003;lieferzeitraum_ueberschneidung;anlagen;855;LIEFBEG;MaLo 43177905349: Lieferbeginn 08.07.2020 vor Lieferende 26.07.2020;ablehnen
+E0498;datumsformat;anlagen;878;LIEFBEG;ISO: 2023-11-21;korrigieren
+E0499;datumsformat;anlagen;929;LIEFBEG;ISO: 2022-04-17;korrigieren
+E0007;lieferzeitraum_ueberschneidung;anlagen;931;LIEFBEG;MaLo 69415671179: Lieferbeginn 09.06.2021 vor Lieferende 27.07.2021;ablehnen
+E0024;malo_pruefziffer;anlagen;1017;MALO_ID;53538379027 (richtig: 53538379025);ablehnen
+E0001;lieferzeitraum_ueberschneidung;anlagen;1034;LIEFBEG;MaLo 44154474737: Lieferbeginn 13.06.2023 vor Lieferende 17.07.2023;ablehnen
+E0025;malo_pruefziffer;anlagen;1059;MALO_ID;76534797101 (richtig: 76534797108);ablehnen
+E0500;datumsformat;anlagen;1069;LIEFBEG;ISO: 2021-07-14;korrigieren
+E0501;datumsformat;anlagen;1155;LIEFBEG;ISO: 2019-01-16;korrigieren
+E0502;datumsformat;anlagen;1157;LIEFBEG;ISO: 2020-10-31;korrigieren
+E0026;malo_pruefziffer;anlagen;1203;MALO_ID;88069043982 (richtig: 88069043980);ablehnen
+E0027;malo_pruefziffer;anlagen;1235;MALO_ID;78160964050 (richtig: 78160964052);ablehnen
+E0028;malo_pruefziffer;anlagen;1292;MALO_ID;60048965603 (richtig: 60048965608);ablehnen
+E0503;datumsformat;anlagen;1352;LIEFBEG;ISO: 2021-01-14;korrigieren
+E0504;datumsformat;anlagen;1387;LIEFBEG;ISO: 2019-11-18;korrigieren
+E0006;lieferzeitraum_ueberschneidung;anlagen;1393;LIEFBEG;MaLo 53157160425: Lieferbeginn 23.05.2021 vor Lieferende 03.06.2021;ablehnen
+E0029;malo_pruefziffer;anlagen;1410;MALO_ID;96296682739 (richtig: 96296682736);ablehnen
+E0505;datumsformat;anlagen;1412;LIEFBEG;ISO: 2019-06-07;korrigieren
+E0506;datumsformat;anlagen;1425;LIEFBEG;ISO: 2023-03-04;korrigieren
+E0011;lieferzeitraum_ueberschneidung;anlagen;1444;LIEFBEG;MaLo 48335142444: Lieferbeginn 27.01.2022 vor Lieferende 06.03.2022;ablehnen
+E0507;datumsformat;anlagen;1447;LIEFBEG;ISO: 2022-12-01;korrigieren
+E0508;datumsformat;anlagen;1478;LIEFBEG;ISO: 2020-08-06;korrigieren
+E0509;datumsformat;anlagen;1526;LIEFBEG;ISO: 2020-09-30;korrigieren
+E0030;malo_pruefziffer;anlagen;1571;MALO_ID;80625094669 (richtig: 80625094662);ablehnen
+E0510;datumsformat;anlagen;1605;LIEFBEG;ISO: 2024-03-02;korrigieren
+E0511;datumsformat;anlagen;1626;LIEFBEG;ISO: 2021-03-14;korrigieren
+E0031;malo_pruefziffer;anlagen;1636;MALO_ID;43760207074 (richtig: 43760207079);ablehnen
+E0512;datumsformat;anlagen;1639;LIEFBEG;ISO: 2023-12-25;korrigieren
+E0032;malo_pruefziffer;anlagen;1660;MALO_ID;93727259060 (richtig: 93727259068);ablehnen
+E0002;lieferzeitraum_ueberschneidung;anlagen;1663;LIEFBEG;MaLo 83442462715: Lieferbeginn 06.03.2022 vor Lieferende 25.04.2022;ablehnen
+E0513;datumsformat;anlagen;1700;LIEFBEG;ISO: 2022-09-05;korrigieren
+E0514;datumsformat;anlagen;1704;LIEFBEG;ISO: 2022-12-11;korrigieren
+E0515;datumsformat;anlagen;1721;LIEFBEG;ISO: 2020-10-02;korrigieren
+E0516;datumsformat;anlagen;1741;LIEFBEG;ISO: 2019-09-06;korrigieren
+E0517;datumsformat;anlagen;1832;LIEFBEG;ISO: 2022-01-20;korrigieren
+E0033;malo_pruefziffer;anlagen;1837;MALO_ID;52058359577 (richtig: 52058359575);ablehnen
+E0034;malo_pruefziffer;anlagen;1855;MALO_ID;64157239740 (richtig: 64157239748);ablehnen
+E0010;lieferzeitraum_ueberschneidung;anlagen;1905;LIEFBEG;MaLo 80550957927: Lieferbeginn 27.10.2020 vor Lieferende 16.11.2020;ablehnen
+E0012;lieferzeitraum_ueberschneidung;anlagen;1911;LIEFBEG;MaLo 54104150740: Lieferbeginn 05.05.2021 vor Lieferende 05.06.2021;ablehnen
+E0518;datumsformat;anlagen;1932;LIEFBEG;ISO: 2021-04-07;korrigieren
+E0519;datumsformat;anlagen;1948;LIEFBEG;ISO: 2023-01-02;korrigieren
+E0035;malo_pruefziffer;anlagen;1990;MALO_ID;56497707038 (richtig: 56497707030);ablehnen
+E0520;datumsformat;anlagen;2037;LIEFBEG;ISO: 2022-05-31;korrigieren
+E0036;malo_pruefziffer;anlagen;2174;MALO_ID;98471693614 (richtig: 98471693611);ablehnen
+E0521;datumsformat;anlagen;2211;LIEFBEG;ISO: 2022-02-07;korrigieren
+E0522;datumsformat;anlagen;2249;LIEFBEG;ISO: 2019-03-27;korrigieren
+E0523;datumsformat;anlagen;2255;LIEFBEG;ISO: 2019-05-19;korrigieren
+E0524;datumsformat;anlagen;2256;LIEFBEG;ISO: 2021-01-29;korrigieren
+E0525;datumsformat;anlagen;2340;LIEFBEG;ISO: 2019-02-25;korrigieren
+E0013;lieferzeitraum_ueberschneidung;anlagen;2379;LIEFBEG;MaLo 64469645899: Lieferbeginn 20.03.2021 vor Lieferende 05.04.2021;ablehnen
+E0526;datumsformat;anlagen;2412;LIEFBEG;ISO: 2024-06-21;korrigieren
+E0037;malo_pruefziffer;anlagen;2568;MALO_ID;65067282368 (richtig: 65067282364);ablehnen
+E0004;lieferzeitraum_ueberschneidung;anlagen;2575;LIEFBEG;MaLo 98226080998: Lieferbeginn 10.08.2020 vor Lieferende 06.10.2020;ablehnen
+E0527;datumsformat;anlagen;2576;LIEFBEG;ISO: 2021-01-20;korrigieren
+E0038;malo_pruefziffer;anlagen;2602;MALO_ID;78690300458 (richtig: 78690300453);ablehnen
+E0039;malo_pruefziffer;anlagen;2625;MALO_ID;44909873131 (richtig: 44909873134);ablehnen
+E0528;datumsformat;anlagen;2646;LIEFBEG;ISO: 2022-01-02;korrigieren
+E0529;datumsformat;anlagen;2663;LIEFBEG;ISO: 2019-11-12;korrigieren
+E0014;lieferzeitraum_ueberschneidung;anlagen;2667;LIEFBEG;MaLo 88130384693: Lieferbeginn 03.03.2021 vor Lieferende 05.04.2021;ablehnen
+E0530;datumsformat;anlagen;2721;LIEFBEG;ISO: 2022-04-24;korrigieren
+E0040;malo_pruefziffer;anlagen;2738;MALO_ID;43860655125 (richtig: 43860655128);ablehnen
+E0601;pflichtfeld_leer;geschaeftspartner;44;PSTLZ;Postleitzahl fehlt;ablehnen
+E0531;umlaut_defekt;geschaeftspartner;48;STRAS;BrÃ¼ckenstraÃe;korrigieren
+E0591;pflichtfeld_leer;geschaeftspartner;126;NAME1;Nachname fehlt;ablehnen
+E0592;pflichtfeld_leer;geschaeftspartner;149;NAME1;Nachname fehlt;ablehnen
+E0532;umlaut_defekt;geschaeftspartner;157;STRAS;Am LÃ¤rchenhang;korrigieren
+E0533;umlaut_defekt;geschaeftspartner;168;STRAS;Am SÃ¤gewerk;korrigieren
+E0534;umlaut_defekt;geschaeftspartner;219;STRAS;Am LÃ¤rchenhang;korrigieren
+E0535;umlaut_defekt;geschaeftspartner;288;STRAS;TalstraÃe;korrigieren
+E0536;umlaut_defekt;geschaeftspartner;316;STRAS;SchulstraÃe;korrigieren
+E0537;umlaut_defekt;geschaeftspartner;318;NAME1;MÃ¼ller;korrigieren
+E0538;umlaut_defekt;geschaeftspartner;330;STRAS;Am LÃ¤rchenhang;korrigieren
+E0539;umlaut_defekt;geschaeftspartner;364;STRAS;BrÃ¼ckenstraÃe;korrigieren
+E0593;pflichtfeld_leer;geschaeftspartner;418;NAME1;Nachname fehlt;ablehnen
+E0602;pflichtfeld_leer;geschaeftspartner;426;PSTLZ;Postleitzahl fehlt;ablehnen
+E0540;umlaut_defekt;geschaeftspartner;453;STRAS;GartenstraÃe;korrigieren
+E0541;umlaut_defekt;geschaeftspartner;459;STRAS;Am LÃ¤rchenhang;korrigieren
+E0542;umlaut_defekt;geschaeftspartner;511;STRAS;SchÃ¼tzenstraÃe;korrigieren
+E0543;umlaut_defekt;geschaeftspartner;522;STRAS;HauptstraÃe;korrigieren
+E0544;umlaut_defekt;geschaeftspartner;523;STRAS;BahnhofstraÃe;korrigieren
+E0545;umlaut_defekt;geschaeftspartner;536;STRAS;HauptstraÃe;korrigieren
+E0603;pflichtfeld_leer;geschaeftspartner;540;PSTLZ;Postleitzahl fehlt;ablehnen
+E0546;umlaut_defekt;geschaeftspartner;541;STRAS;BahnhofstraÃe;korrigieren
+E0547;umlaut_defekt;geschaeftspartner;571;STRAS;Am LÃ¤rchenhang;korrigieren
+E0548;umlaut_defekt;geschaeftspartner;581;STRAS;Am LÃ¤rchenhang;korrigieren
+E0549;umlaut_defekt;geschaeftspartner;612;STRAS;Am GÃ¤nseberg;korrigieren
+E0550;umlaut_defekt;geschaeftspartner;615;STRAS;GoethestraÃe;korrigieren
+E0551;umlaut_defekt;geschaeftspartner;632;STRAS;Am GÃ¤nseberg;korrigieren
+E0604;pflichtfeld_leer;geschaeftspartner;644;PSTLZ;Postleitzahl fehlt;ablehnen
+E0552;umlaut_defekt;geschaeftspartner;671;STRAS;GoethestraÃe;korrigieren
+E0553;umlaut_defekt;geschaeftspartner;680;STRAS;MÃ¼hlenweg;korrigieren
+E0554;umlaut_defekt;geschaeftspartner;689;NAME1;JÃ¤ger;korrigieren
+E0555;umlaut_defekt;geschaeftspartner;714;STRAS;SchulstraÃe;korrigieren
+E0556;umlaut_defekt;geschaeftspartner;745;STRAS;SchulstraÃe;korrigieren
+E0594;pflichtfeld_leer;geschaeftspartner;752;NAME1;Nachname fehlt;ablehnen
+E0557;umlaut_defekt;geschaeftspartner;790;STRAS;Am LÃ¤rchenhang;korrigieren
+E0558;umlaut_defekt;geschaeftspartner;814;STRAS;FrÃ¶belstraÃe;korrigieren
+E0559;umlaut_defekt;geschaeftspartner;817;STRAS;HauptstraÃe;korrigieren
+E0560;umlaut_defekt;geschaeftspartner;850;STRAS;MÃ¼hlenweg;korrigieren
+E0561;umlaut_defekt;geschaeftspartner;883;STRAS;HauptstraÃe;korrigieren
+E0595;pflichtfeld_leer;geschaeftspartner;896;NAME1;Nachname fehlt;ablehnen
+E0562;umlaut_defekt;geschaeftspartner;931;NAME1;MÃ¶ller;korrigieren
+E0563;umlaut_defekt;geschaeftspartner;946;STRAS;GoethestraÃe;korrigieren
+E0596;pflichtfeld_leer;geschaeftspartner;956;NAME1;Nachname fehlt;ablehnen
+E0564;umlaut_defekt;geschaeftspartner;968;STRAS;Am GÃ¤nseberg;korrigieren
+E0565;umlaut_defekt;geschaeftspartner;988;STRAS;MÃ¼hlenweg;korrigieren
+E0566;umlaut_defekt;geschaeftspartner;1035;STRAS;MÃ¼hlenweg;korrigieren
+E0567;umlaut_defekt;geschaeftspartner;1094;STRAS;Am LÃ¤rchenhang;korrigieren
+E0605;pflichtfeld_leer;geschaeftspartner;1101;PSTLZ;Postleitzahl fehlt;ablehnen
+E0568;umlaut_defekt;geschaeftspartner;1184;NAME1;MÃ¶ller;korrigieren
+E0597;pflichtfeld_leer;geschaeftspartner;1194;NAME1;Nachname fehlt;ablehnen
+E0569;umlaut_defekt;geschaeftspartner;1202;NAME1;BÃ¶hm;korrigieren
+E0606;pflichtfeld_leer;geschaeftspartner;1216;PSTLZ;Postleitzahl fehlt;ablehnen
+E0570;umlaut_defekt;geschaeftspartner;1263;STRAS;TalstraÃe;korrigieren
+E0571;umlaut_defekt;geschaeftspartner;1267;STRAS;BahnhofstraÃe;korrigieren
+E0572;umlaut_defekt;geschaeftspartner;1282;STRAS;GartenstraÃe;korrigieren
+E0607;pflichtfeld_leer;geschaeftspartner;1298;PSTLZ;Postleitzahl fehlt;ablehnen
+E0573;umlaut_defekt;geschaeftspartner;1318;NAME1;JÃ¤ger;korrigieren
+E0598;pflichtfeld_leer;geschaeftspartner;1323;NAME1;Nachname fehlt;ablehnen
+E0574;umlaut_defekt;geschaeftspartner;1343;STRAS;GartenstraÃe;korrigieren
+E0575;umlaut_defekt;geschaeftspartner;1362;STRAS;HauptstraÃe;korrigieren
+E0576;umlaut_defekt;geschaeftspartner;1402;STRAS;FrÃ¶belstraÃe;korrigieren
+E0577;umlaut_defekt;geschaeftspartner;1437;STRAS;Am SÃ¤gewerk;korrigieren
+E0578;umlaut_defekt;geschaeftspartner;1474;STRAS;GoethestraÃe;korrigieren
+E0579;umlaut_defekt;geschaeftspartner;1496;STRAS;SchulstraÃe;korrigieren
+E0580;umlaut_defekt;geschaeftspartner;1562;STRAS;SchulstraÃe;korrigieren
+E0581;umlaut_defekt;geschaeftspartner;1577;STRAS;BrÃ¼ckenstraÃe;korrigieren
+E0582;umlaut_defekt;geschaeftspartner;1582;STRAS;TalstraÃe;korrigieren
+E0583;umlaut_defekt;geschaeftspartner;1591;STRAS;GoethestraÃe;korrigieren
+E0584;umlaut_defekt;geschaeftspartner;1593;NAME1;BÃ¶hm;korrigieren
+E0608;pflichtfeld_leer;geschaeftspartner;1597;PSTLZ;Postleitzahl fehlt;ablehnen
+E0599;pflichtfeld_leer;geschaeftspartner;1621;NAME1;Nachname fehlt;ablehnen
+E0609;pflichtfeld_leer;geschaeftspartner;1668;PSTLZ;Postleitzahl fehlt;ablehnen
+E0585;umlaut_defekt;geschaeftspartner;1673;STRAS;SchÃ¼tzenstraÃe;korrigieren
+E0586;umlaut_defekt;geschaeftspartner;1720;STRAS;FrÃ¶belstraÃe;korrigieren
+E0587;umlaut_defekt;geschaeftspartner;1802;NAME1;KÃ¼hn;korrigieren
+E0588;umlaut_defekt;geschaeftspartner;1865;NAME1;MÃ¶ller;korrigieren
+E0610;pflichtfeld_leer;geschaeftspartner;1871;PSTLZ;Postleitzahl fehlt;ablehnen
+E0589;umlaut_defekt;geschaeftspartner;1885;STRAS;SchulstraÃe;korrigieren
+E0600;pflichtfeld_leer;geschaeftspartner;1948;NAME1;Nachname fehlt;ablehnen
+E0590;umlaut_defekt;geschaeftspartner;1953;NAME1;KÃ¶hler;korrigieren
+E0671;dublette;geschaeftspartner;2001;NAME1;Dublette von GP 1000065;ablehnen
+E0672;dublette;geschaeftspartner;2002;NAME1;Dublette von GP 1000072;ablehnen
+E0673;dublette;geschaeftspartner;2003;NAME1;Dublette von GP 1000114;ablehnen
+E0674;dublette;geschaeftspartner;2004;NAME1;Dublette von GP 1000238;ablehnen
+E0675;dublette;geschaeftspartner;2005;NAME1;Dublette von GP 1000274;ablehnen
+E0676;dublette;geschaeftspartner;2006;NAME1;Dublette von GP 1000306;ablehnen
+E0677;dublette;geschaeftspartner;2007;NAME1;Dublette von GP 1000322;ablehnen
+E0678;dublette;geschaeftspartner;2008;NAME1;Dublette von GP 1000340;ablehnen
+E0679;dublette;geschaeftspartner;2009;NAME1;Dublette von GP 1000362;ablehnen
+E0680;dublette;geschaeftspartner;2010;NAME1;Dublette von GP 1000468;ablehnen
+E0681;dublette;geschaeftspartner;2011;NAME1;Dublette von GP 1000554;ablehnen
+E0682;dublette;geschaeftspartner;2012;NAME1;Dublette von GP 1000575;ablehnen
+E0683;dublette;geschaeftspartner;2013;NAME1;Dublette von GP 1000599;ablehnen
+E0684;dublette;geschaeftspartner;2014;NAME1;Dublette von GP 1000650;ablehnen
+E0685;dublette;geschaeftspartner;2015;NAME1;Dublette von GP 1000697;ablehnen
+E0686;dublette;geschaeftspartner;2016;NAME1;Dublette von GP 1000718;ablehnen
+E0687;dublette;geschaeftspartner;2017;NAME1;Dublette von GP 1001036;ablehnen
+E0688;dublette;geschaeftspartner;2018;NAME1;Dublette von GP 1001037;ablehnen
+E0689;dublette;geschaeftspartner;2019;NAME1;Dublette von GP 1001052;ablehnen
+E0690;dublette;geschaeftspartner;2020;NAME1;Dublette von GP 1001081;ablehnen
+E0691;dublette;geschaeftspartner;2021;NAME1;Dublette von GP 1001087;ablehnen
+E0692;dublette;geschaeftspartner;2022;NAME1;Dublette von GP 1001119;ablehnen
+E0693;dublette;geschaeftspartner;2023;NAME1;Dublette von GP 1001151;ablehnen
+E0694;dublette;geschaeftspartner;2024;NAME1;Dublette von GP 1001227;ablehnen
+E0695;dublette;geschaeftspartner;2025;NAME1;Dublette von GP 1001259;ablehnen
+E0696;dublette;geschaeftspartner;2026;NAME1;Dublette von GP 1001311;ablehnen
+E0697;dublette;geschaeftspartner;2027;NAME1;Dublette von GP 1001388;ablehnen
+E0698;dublette;geschaeftspartner;2028;NAME1;Dublette von GP 1001419;ablehnen
+E0699;dublette;geschaeftspartner;2029;NAME1;Dublette von GP 1001513;ablehnen
+E0700;dublette;geschaeftspartner;2030;NAME1;Dublette von GP 1001528;ablehnen
+E0701;dublette;geschaeftspartner;2031;NAME1;Dublette von GP 1001531;ablehnen
+E0702;dublette;geschaeftspartner;2032;NAME1;Dublette von GP 1001656;ablehnen
+E0703;dublette;geschaeftspartner;2033;NAME1;Dublette von GP 1001679;ablehnen
+E0704;dublette;geschaeftspartner;2034;NAME1;Dublette von GP 1001787;ablehnen
+E0705;dublette;geschaeftspartner;2035;NAME1;Dublette von GP 1001833;ablehnen
+E0706;dublette;geschaeftspartner;2036;NAME1;Dublette von GP 1001877;ablehnen
+E0707;dublette;geschaeftspartner;2037;NAME1;Dublette von GP 1001923;ablehnen
+E0708;dublette;geschaeftspartner;2038;NAME1;Dublette von GP 1001929;ablehnen
+E0709;dublette;geschaeftspartner;2039;NAME1;Dublette von GP 1001941;ablehnen
+E0710;dublette;geschaeftspartner;2040;NAME1;Dublette von GP 1001983;ablehnen
+E0621;iban_ungueltig;vertragskonten;14;IBAN;DE60513542748980841241;markieren
+E0622;iban_ungueltig;vertragskonten;175;IBAN;DE46370450544471324754;markieren
+E0623;iban_ungueltig;vertragskonten;266;IBAN;DE88517098641686227837;markieren
+E0624;iban_ungueltig;vertragskonten;360;IBAN;DE64677002842762476197;markieren
+E0625;iban_ungueltig;vertragskonten;591;IBAN;DE24122886652683415599;markieren
+E0626;iban_ungueltig;vertragskonten;617;IBAN;DE57758309451548049047;markieren
+E0627;iban_ungueltig;vertragskonten;658;IBAN;DE25133484581749392523;markieren
+E0628;iban_ungueltig;vertragskonten;691;IBAN;DE74116942585626149915;markieren
+E0629;iban_ungueltig;vertragskonten;739;IBAN;DE54763425073305957824;markieren
+E0630;iban_ungueltig;vertragskonten;902;IBAN;DE81810306831764712680;markieren
+E0631;iban_ungueltig;vertragskonten;998;IBAN;DE44503673118046741307;markieren
+E0632;iban_ungueltig;vertragskonten;1036;IBAN;DE77133138040983211221;markieren
+E0633;iban_ungueltig;vertragskonten;1113;IBAN;DE07046682121546952549;markieren
+E0634;iban_ungueltig;vertragskonten;1306;IBAN;DE16652761368149802350;markieren
+E0635;iban_ungueltig;vertragskonten;1371;IBAN;DE94267312343888084514;markieren
+E0636;iban_ungueltig;vertragskonten;1382;IBAN;DE96603891763907894767;markieren
+E0637;iban_ungueltig;vertragskonten;1384;IBAN;DE71945445697296556192;markieren
+E0638;iban_ungueltig;vertragskonten;1467;IBAN;DE31017950017067949078;markieren
+E0639;iban_ungueltig;vertragskonten;1518;IBAN;DE85231697920675499334;markieren
+E0640;iban_ungueltig;vertragskonten;1569;IBAN;DE10173673086256761125;markieren
+E0641;iban_ungueltig;vertragskonten;1584;IBAN;DE03074161399799271560;markieren
+E0642;iban_ungueltig;vertragskonten;1671;IBAN;DE08709070387088669320;markieren
+E0643;iban_ungueltig;vertragskonten;1718;IBAN;DE72332122395480704731;markieren
+E0644;iban_ungueltig;vertragskonten;1798;IBAN;DE77228699345173922293;markieren
+E0645;iban_ungueltig;vertragskonten;1924;IBAN;DE66770223804534787272;markieren
+E0711;verwaist;vertragskonten;2001;GP_NR;GP 1900001 existiert nicht;ablehnen
+E0714;verwaist;vertragskonten;2002;GP_NR;GP 1900002 existiert nicht;ablehnen
+E0717;verwaist;vertragskonten;2003;GP_NR;GP 1900003 existiert nicht;ablehnen
+E0720;verwaist;vertragskonten;2004;GP_NR;GP 1900004 existiert nicht;ablehnen
+E0723;verwaist;vertragskonten;2005;GP_NR;GP 1900005 existiert nicht;ablehnen
+E0726;verwaist;vertragskonten;2006;GP_NR;GP 1900006 existiert nicht;ablehnen
+E0729;verwaist;vertragskonten;2007;GP_NR;GP 1900007 existiert nicht;ablehnen
+E0732;verwaist;vertragskonten;2008;GP_NR;GP 1900008 existiert nicht;ablehnen
+E0611;pflichtfeld_leer;zaehler;154;OBIS;OBIS-Kennzahl fehlt;ablehnen
+E0612;pflichtfeld_leer;zaehler;2188;OBIS;OBIS-Kennzahl fehlt;ablehnen
+E0613;pflichtfeld_leer;zaehler;2316;OBIS;OBIS-Kennzahl fehlt;ablehnen
+E0614;pflichtfeld_leer;zaehler;2393;OBIS;OBIS-Kennzahl fehlt;ablehnen
+E0615;pflichtfeld_leer;zaehler;2531;OBIS;OBIS-Kennzahl fehlt;ablehnen
+E0712;verwaist;zaehler;2744;ANLAGE;Anlage 3900001 existiert nicht;ablehnen
+E0715;verwaist;zaehler;2745;ANLAGE;Anlage 3900002 existiert nicht;ablehnen
+E0718;verwaist;zaehler;2746;ANLAGE;Anlage 3900003 existiert nicht;ablehnen
+E0721;verwaist;zaehler;2747;ANLAGE;Anlage 3900004 existiert nicht;ablehnen
+E0724;verwaist;zaehler;2748;ANLAGE;Anlage 3900005 existiert nicht;ablehnen
+E0727;verwaist;zaehler;2749;ANLAGE;Anlage 3900006 existiert nicht;ablehnen
+E0730;verwaist;zaehler;2750;ANLAGE;Anlage 3900007 existiert nicht;ablehnen
+E0733;verwaist;zaehler;2751;ANLAGE;Anlage 3900008 existiert nicht;ablehnen

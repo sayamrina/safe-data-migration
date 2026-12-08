@@ -1,0 +1,123 @@
+{
+ "a": "PL-001",
+ "b": "PL-002",
+ "recall": [
+  {
+   "fehlertyp": "abschlag_unplausibel",
+   "recall_a": 0.0,
+   "recall_b": 1.0,
+   "richtig_a": 0,
+   "richtig_b": 25
+  },
+  {
+   "fehlertyp": "datumsformat",
+   "recall_a": 1.0,
+   "recall_b": 1.0,
+   "richtig_a": 160,
+   "richtig_b": 460
+  },
+  {
+   "fehlertyp": "dublette",
+   "recall_a": 0.8,
+   "recall_b": 1.0,
+   "richtig_a": 32,
+   "richtig_b": 40
+  },
+  {
+   "fehlertyp": "iban_ungueltig",
+   "recall_a": 1.0,
+   "recall_b": 1.0,
+   "richtig_a": 25,
+   "richtig_b": 25
+  },
+  {
+   "fehlertyp": "lieferzeitraum_ueberschneidung",
+   "recall_a": 1.0,
+   "recall_b": 1.0,
+   "richtig_a": 15,
+   "richtig_b": 15
+  },
+  {
+   "fehlertyp": "malo_pruefziffer",
+   "recall_a": 1.0,
+   "recall_b": 1.0,
+   "richtig_a": 25,
+   "richtig_b": 25
+  },
+  {
+   "fehlertyp": "pflichtfeld_leer",
+   "recall_a": 1.0,
+   "recall_b": 1.0,
+   "richtig_a": 30,
+   "richtig_b": 30
+  },
+  {
+   "fehlertyp": "umlaut_defekt",
+   "recall_a": 0.0,
+   "recall_b": 1.0,
+   "richtig_a": 0,
+   "richtig_b": 60
+  },
+  {
+   "fehlertyp": "verwaist",
+   "recall_a": 1.0,
+   "recall_b": 1.0,
+   "richtig_a": 24,
+   "richtig_b": 24
+  },
+  {
+   "fehlertyp": "zaehlerstand_ruecklaeufig",
+   "recall_a": 0.933,
+   "recall_b": 0.967,
+   "richtig_a": 28,
+   "richtig_b": 29
+  }
+ ],
+ "anzahlen": [
+  {
+   "entitaet": "kunde",
+   "geladen_a": 1988,
+   "geladen_b": 1980,
+   "abgelehnt_a": 52,
+   "abgelehnt_b": 60
+  },
+  {
+   "entitaet": "vertragskonto",
+   "geladen_a": 1980,
+   "geladen_b": 1980,
+   "abgelehnt_a": 28,
+   "abgelehnt_b": 28
+  },
+  {
+   "entitaet": "marktlokation",
+   "geladen_a": 2677,
+   "geladen_b": 2677,
+   "abgelehnt_a": 66,
+   "abgelehnt_b": 66
+  },
+  {
+   "entitaet": "zaehler",
+   "geladen_a": 2672,
+   "geladen_b": 2672,
+   "abgelehnt_a": 79,
+   "abgelehnt_b": 79
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "geladen_a": 14697,
+   "geladen_b": 14986,
+   "abgelehnt_a": 710,
+   "abgelehnt_b": 421
+  },
+  {
+   "entitaet": "abschlag",
+   "geladen_a": 22315,
+   "geladen_b": 22315,
+   "abgelehnt_a": 245,
+   "abgelehnt_b": 245
+  }
+ ],
+ "fehlerliste_geloest": 300,
+ "fehlerliste_neu": 34,
+ "fehlerliste_gleich": 944
+}

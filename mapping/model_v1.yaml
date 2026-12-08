@@ -1,0 +1,71 @@
+# Mapping-Modell: Altsystem-Export -> generisches Zielschema (SQLite)
+# Das Modell steuert Transformation und Prüfungen. Eine Änderung hier ändert das Verhalten ohne Code-Änderung.
+version: "1.0"
+beschreibung: >
+  Version 1, erster Entwurf aus der Spezifikation des Altsystems (Datum TT.MM.JJJJ, ISO als Ausweichformat).
+  Wird im Probelauf 1 getestet.
+
+entitaeten:          # Reihenfolge = Ladereihenfolge (Eltern vor Kindern)
+  kunde:
+    quelle: geschaeftspartner
+    schluessel: kunden_nr
+    felder:
+      kunden_nr: {quelle: GP_NR, typ: text, transform: [trim], regeln: [pflicht], beschreibung: "Eindeutige Kundennummer der Person"}
+      nachname: {quelle: NAME1, typ: text, transform: [trim], regeln: [pflicht], beschreibung: "Familienname des Kunden"}
+      vorname: {quelle: NAME2, typ: text, transform: [trim], beschreibung: "Vorname des Kunden"}
+      strasse: {quelle: STRAS, typ: text, transform: [trim], beschreibung: "Straßenname der Postanschrift"}
+      hausnummer: {quelle: HSNR, typ: text, transform: [trim], beschreibung: "Hausnummer mit Zusatz"}
+      plz: {quelle: PSTLZ, typ: text, transform: [trim, plz_fuenfstellig], regeln: [pflicht], beschreibung: "Postleitzahl"}
+      ort: {quelle: ORT01, typ: text, transform: [trim], beschreibung: "Wohnort"}
+      land: {quelle: LAND1, typ: text, transform: [trim, gross], beschreibung: "Land der Anschrift als ISO-Code"}
+    pruefungen:
+      dubletten: {felder: [nachname, vorname, strasse, hausnummer, plz], schwelle: 100}
+
+  vertragskonto:
+    quelle: vertragskonten
+    schluessel: vk_nr
+    felder:
+      vk_nr: {quelle: VK_NR, typ: text, transform: [trim], regeln: [pflicht], beschreibung: "Nummer des Kontos für Abrechnung und Zahlungen"}
+      kunden_nr: {quelle: GP_NR, typ: text, transform: [trim], regeln: [pflicht, {referenz: kunde}], beschreibung: "Kunde, dem das Konto gehört"}
+      iban: {quelle: IBAN, typ: text, transform: [leerzeichen_entfernen, gross], regeln: [iban], beschreibung: "Bankverbindung für die Lastschrift"}
+      zahlungsart: {quelle: ZAHLWEG, typ: text, transform: [trim], werte: {E: lastschrift, U: ueberweisung}, beschreibung: "Wie der Kunde zahlt"}
+
+  marktlokation:
+    quelle: anlagen
+    schluessel: anlage_nr
+    felder:
+      anlage_nr: {quelle: ANLAGE, typ: text, transform: [trim], regeln: [pflicht], beschreibung: "Nummer des Lieferverhältnisses"}
+      malo_id: {quelle: MALO_ID, typ: text, transform: [trim], regeln: [pflicht, malo_pruefziffer], beschreibung: "Marktlokations-Identifikationsnummer der Entnahmestelle"}
+      vk_nr: {quelle: VK_NR, typ: text, transform: [trim], regeln: [pflicht, {referenz: vertragskonto}], beschreibung: "Konto, über das die Lieferung abgerechnet wird"}
+      sparte: {quelle: SPARTE, typ: text, transform: [trim], werte: {"01": strom, "02": gas}, regeln: [pflicht], beschreibung: "Energieart Strom oder Gas"}
+      lieferbeginn: {quelle: LIEFBEG, typ: datum, formate: ["%d.%m.%Y", "%Y-%m-%d"], regeln: [pflicht], beschreibung: "Erster Liefertag"}
+      lieferende: {quelle: LIEFEND, typ: datum, transform: [offenes_ende], formate: ["%d.%m.%Y", "%Y-%m-%d"], beschreibung: "Letzter Liefertag, leer wenn unbefristet"}
+      jahresverbrauch_kwh: {quelle: JVERBR, typ: zahl, beschreibung: "Erwarteter Verbrauch pro Jahr in kWh"}
+    pruefungen:
+      lieferzeitraum_ueberschneidung: {}
+
+  zaehler:
+    quelle: zaehler
+    schluessel: zaehler_nr
+    felder:
+      zaehler_nr: {quelle: ZAEHL_NR, typ: text, transform: [trim], regeln: [pflicht], beschreibung: "Gerätenummer des Messgeräts"}
+      anlage_nr: {quelle: ANLAGE, typ: text, transform: [trim], regeln: [pflicht, {referenz: marktlokation}], beschreibung: "Lieferverhältnis, in dem das Gerät eingebaut ist"}
+      obis: {quelle: OBIS, typ: text, transform: [trim], regeln: [pflicht], beschreibung: "Kennzahl der gemessenen Größe"}
+      einbaudatum: {quelle: EINBAU, typ: datum, formate: ["%d.%m.%Y", "%Y-%m-%d"], beschreibung: "Datum des Geräteeinbaus"}
+
+  zaehlerstand:
+    quelle: ablesungen
+    felder:
+      zaehler_nr: {quelle: ZAEHL_NR, typ: text, transform: [trim], regeln: [pflicht, {referenz: zaehler}], beschreibung: "Messgerät, an dem abgelesen wurde"}
+      ablesedatum: {quelle: ABL_DAT, typ: datum, formate: ["%d.%m.%Y", "%Y-%m-%d"], regeln: [pflicht], beschreibung: "Tag der Ablesung"}
+      stand: {quelle: ZSTAND, typ: zahl, regeln: [pflicht], beschreibung: "Abgelesener Wert des Zählwerks"}
+      ablesegrund: {quelle: ABL_GRUND, typ: text, transform: [trim], werte: {"01": turnus, "02": einzug, "03": auszug}, beschreibung: "Anlass der Ablesung"}
+    pruefungen:
+      zaehlerstand_monoton: {}
+
+  abschlag:
+    quelle: abschlaege
+    felder:
+      vk_nr: {quelle: VK_NR, typ: text, transform: [trim], regeln: [pflicht, {referenz: vertragskonto}], beschreibung: "Konto, zu dem die Vorauszahlung gehört"}
+      betrag_eur: {quelle: ABSCHL_BTR, typ: zahl, transform: [dezimal_komma], regeln: [pflicht], beschreibung: "Monatliche Vorauszahlung in Euro"}
+      faellig_am: {quelle: FAELLIG, typ: datum, formate: ["%d.%m.%Y", "%Y-%m-%d"], regeln: [pflicht], beschreibung: "Fälligkeitstag der Vorauszahlung"}
