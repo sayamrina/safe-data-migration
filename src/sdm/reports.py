@@ -187,7 +187,7 @@ Folgefehler stehen am Ende: Sie verschwinden, sobald der jeweilige Hauptfehler b
 
 
 def to_pdf(html_path: Path) -> Path | None:
-    chrome = CHROME if Path(CHROME).exists() else shutil.which("chromium") or shutil.which("google-chrome")
+    chrome = CHROME if os.path.exists(CHROME) else shutil.which("chromium") or shutil.which("google-chrome")
     if not chrome:
         return None
     pdf = html_path.with_suffix(".pdf")
