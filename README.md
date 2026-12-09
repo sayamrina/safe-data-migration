@@ -1,5 +1,7 @@
 # SDM – Safe Data Migration
 
+**Live app:** https://safe-data-migration.streamlit.app
+
 A migration test bench for utility master data. It takes a legacy export of an energy utility (customers, contract
 accounts, market locations, meters, meter readings, monthly instalments), maps it to a target schema through a
 declarative model, checks every record with deterministic rules, loads it into a target database and reconciles
