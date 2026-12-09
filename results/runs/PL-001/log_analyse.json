@@ -281,162 +281,108 @@
  ],
  "ursachen": [
   {
-   "titel": "Datumsformat in ABL_DAT nicht im Modell (ERROR)",
+   "titel": "ERROR: Fehlende Pflichtwerte in PSTLZ, NAME1, OBIS und ABSCHL_BTR",
+   "gruppen": [
+    "G02",
+    "G03",
+    "G08",
+    "G15"
+   ],
+   "erklaerung": "10 PSTLZ-, 10 NAME1-, 5 OBIS- und 5 ABSCHL_BTR-Werte fehlen. Dadurch wurden zusätzlich 243, 221 bzw. 33 Kinddatensätze abgelehnt.",
+   "empfehlung": "Die zuständigen Datenverantwortlichen müssen die Pflichtwerte im Altsystem nachpflegen; anschließend sind die betroffenen Datensätze erneut zu exportieren. Keine Defaultwerte im Mapping erzeugen.",
+   "prioritaet": "hoch",
+   "anzahl": 527
+  },
+  {
+   "titel": "ERROR: Datumsformat TT.MM.JJ in ABL_DAT nicht im Modell",
    "gruppen": [
     "G01"
    ],
-   "erklaerung": "Datum in Spalte ABL_DAT der Tabelle ablesungen entspricht nicht den erwarteten Formaten TT.MM.JJJJ oder JJJJ-MM-TT, z.B. '28.05.20'.",
-   "empfehlung": "Altsystemdaten bereinigen: Datumswerte im Format TT.MM.JJJJ oder JJJJ-MM-TT speichern. Alternativ Mapping-Modell um Format TT.MM.JJ erweitern, wenn zulässig. Verantwortlich: Datenverantwortlicher Altsystem.",
+   "erklaerung": "300 Ablesungen wurden wegen des zweistelligen Jahresformats 99.99.99 abgelehnt.",
+   "empfehlung": "Das Mapping-Modell um das Eingabeformat TT.MM.JJ erweitern und in ein normiertes Datum umwandeln; alternativ muss das Altsystem ABL_DAT im Format TT.MM.JJJJ oder JJJJ-MM-TT liefern.",
    "prioritaet": "hoch",
    "anzahl": 300
   },
   {
-   "titel": "Pflichtfeld PLZ in geschaeftspartner leer (ERROR)",
-   "gruppen": [
-    "G02"
-   ],
-   "erklaerung": "Pflichtfeld PSTLZ (Postleitzahl) in Tabelle geschaeftspartner ist leer, Folgefehler bei 243 Kinddatensätzen.",
-   "empfehlung": "Altsystemdaten prüfen und fehlende PLZ ergänzen. Verantwortlich: Datenpflege Altsystem.",
-   "prioritaet": "hoch",
-   "anzahl": 253
-  },
-  {
-   "titel": "Pflichtfeld NAME1 in geschaeftspartner leer (ERROR)",
-   "gruppen": [
-    "G03"
-   ],
-   "erklaerung": "Pflichtfeld NAME1 (Nachname) in Tabelle geschaeftspartner ist leer, Folgefehler bei 221 Kinddatensätzen.",
-   "empfehlung": "Altsystemdaten prüfen und fehlende Nachnamen ergänzen. Verantwortlich: Datenpflege Altsystem.",
-   "prioritaet": "hoch",
-   "anzahl": 231
-  },
-  {
-   "titel": "MaLo-ID in MALO_ID fehlerhaft (ERROR)",
+   "titel": "ERROR: Ungültige Prüfziffer oder Struktur in MALO_ID",
    "gruppen": [
     "G04"
    ],
-   "erklaerung": "MaLo-ID in Spalte MALO_ID der Tabelle anlagen hat falsche Prüfziffer oder falschen Aufbau, z.B. '79219105071'. Folgefehler bei 164 Kinddatensätzen.",
-   "empfehlung": "Altsystemdaten auf korrekte MaLo-ID prüfen und korrigieren. Verantwortlich: Datenverantwortlicher Altsystem.",
+   "erklaerung": "25 MaLo-IDs sind formal ungültig; dadurch wurden 164 zugehörige Kinddatensätze abgelehnt.",
+   "empfehlung": "Die MaLo-IDs im Altsystem anhand des vorgeschriebenen Aufbaus und der Prüfziffer korrigieren; die Korrektur ist durch den Stammdatenverantwortlichen vorzunehmen.",
    "prioritaet": "hoch",
    "anzahl": 189
   },
   {
-   "titel": "Datum in ABL_DAT automatisch umgewandelt (INFO)",
+   "titel": "INFO: Datumsformat JJJJ-MM-TT in ABL_DAT und LIEFBEG automatisch umgewandelt",
    "gruppen": [
-    "G05"
+    "G05",
+    "G07"
    ],
-   "erklaerung": "Datum in Spalte ABL_DAT der Tabelle ablesungen im Format JJJJ-MM-TT wurde automatisch ins Modell-Format umgewandelt.",
-   "empfehlung": "Keine Aktion nötig, Modell verarbeitet dieses Format korrekt.",
+   "erklaerung": "120 ABL_DAT- und 40 LIEFBEG-Werte wurden vom Modell erfolgreich in das interne Datumsformat überführt.",
+   "empfehlung": "Keine Modelländerung erforderlich. Optional kann das Altsystem ein einheitliches ISO-Format JJJJ-MM-TT liefern, um die Transformation zu vermeiden.",
    "prioritaet": "niedrig",
-   "anzahl": 120
+   "anzahl": 160
   },
   {
-   "titel": "Lieferzeitraum überschneidet sich in LIEFBEG (ERROR)",
+   "titel": "ERROR: Überschneidung von Lieferzeiträumen in LIEFBEG",
    "gruppen": [
     "G06"
    ],
-   "erklaerung": "Lieferbeginn (LIEFBEG) einer Anlage liegt vor dem Lieferende einer anderen Anlage, z.B. Lieferbeginn 2022-03-01 vor Lieferende 2022-04-30. Folgefehler bei 104 Kinddatensätzen.",
-   "empfehlung": "Altsystemdaten prüfen und Lieferzeiträume bereinigen, sodass keine Überschneidungen bestehen. Verantwortlich: Fachbereich / Datenverantwortlicher.",
+   "erklaerung": "Bei 15 Anlagen liegt LIEFBEG vor dem bereits vorhandenen Lieferende; 104 abhängige Datensätze wurden als Folgefehler abgelehnt.",
+   "empfehlung": "Die zuständigen Vertrags- oder Anlagenverantwortlichen müssen Lieferbeginn und Lieferende im Altsystem zeitlich widerspruchsfrei korrigieren; anschließend erneut migrieren.",
    "prioritaet": "hoch",
    "anzahl": 119
   },
   {
-   "titel": "Datum in LIEFBEG automatisch umgewandelt (INFO)",
-   "gruppen": [
-    "G07"
-   ],
-   "erklaerung": "Datum in Spalte LIEFBEG der Tabelle anlagen im Format JJJJ-MM-TT wurde automatisch ins Modell-Format umgewandelt.",
-   "empfehlung": "Keine Aktion nötig, Modell verarbeitet dieses Format korrekt.",
-   "prioritaet": "niedrig",
-   "anzahl": 40
-  },
-  {
-   "titel": "Pflichtfeld OBIS in zaehler leer (ERROR)",
-   "gruppen": [
-    "G08"
-   ],
-   "erklaerung": "Pflichtfeld OBIS in Tabelle zaehler ist leer, Folgefehler bei 33 Kinddatensätzen.",
-   "empfehlung": "Altsystemdaten prüfen und fehlende OBIS-Werte ergänzen. Verantwortlich: Datenpflege Altsystem.",
-   "prioritaet": "hoch",
-   "anzahl": 38
-  },
-  {
-   "titel": "Dublette in NAME1 geschaeftspartner (ERROR)",
+   "titel": "ERROR: Dublette in NAME1",
    "gruppen": [
     "G09"
    ],
-   "erklaerung": "Dublettenverdacht bei geschaeftspartnern mit identischem NAME1 (100% Ähnlichkeit), z.B. Kunde 1000362.",
-   "empfehlung": "Dubletten im Altsystem bereinigen oder im Mapping-Modell Dublettenprüfung anpassen. Verantwortlich: Datenverantwortlicher / Fachbereich.",
+   "erklaerung": "32 Geschäftspartner wurden wegen einer vollständigen Namensdublette abgelehnt.",
+   "empfehlung": "Dubletten im Altsystem fachlich prüfen, echte Dubletten zusammenführen und die verbleibenden Datensätze mit einer eindeutigen Kundenidentifikation erneut bereitstellen.",
    "prioritaet": "mittel",
    "anzahl": 32
   },
   {
-   "titel": "Zählerstand rückläufig in ZSTAND (WARNING)",
+   "titel": "WARNING: Rückläufiger Zählerstand in ZSTAND",
    "gruppen": [
     "G10"
    ],
-   "erklaerung": "Zählerstand in Tabelle ablesungen ist kleiner als vorheriger Wert, z.B. Stand 30821 am 2021-06-10 kleiner als 31097.",
-   "empfehlung": "Daten prüfen und ggf. korrigieren. Im Mapping-Modell Warnung setzen, Übernahme mit Markierung zulassen. Verantwortlich: Datenverantwortlicher.",
+   "erklaerung": "28 Ablesungen wurden trotz eines gegenüber der Vorablesung kleineren Zählerstands übernommen und markiert.",
+   "empfehlung": "Die Ableseverantwortlichen müssen ZSTAND und Ablesedatum im Altsystem prüfen und fehlerhafte Stände korrigieren; nur bei plausiblen Zählerwechseln eine entsprechende Mapping-Regel verwenden.",
    "prioritaet": "mittel",
    "anzahl": 28
   },
   {
-   "titel": "IBAN Prüfsumme falsch in IBAN (WARNING)",
+   "titel": "WARNING: Ungültige IBAN in IBAN",
    "gruppen": [
     "G11"
    ],
-   "erklaerung": "IBAN in vertragskonten hat falsche Prüfsumme, z.B. DE60513542748980841241.",
-   "empfehlung": "Altsystemdaten prüfen und IBAN korrigieren. Im Mapping-Modell Warnung setzen, Übernahme mit Markierung zulassen. Verantwortlich: Datenpflege.",
+   "erklaerung": "25 Vertragskonten wurden trotz fehlerhafter IBAN-Prüfsumme übernommen und markiert.",
+   "empfehlung": "Die Zahlungsdatenverantwortlichen müssen die IBAN im Altsystem anhand der Bankdaten korrigieren; keine automatische Ersetzung der IBAN im Mapping ohne fachliche Quelle.",
    "prioritaet": "mittel",
    "anzahl": 25
   },
   {
-   "titel": "Referenz fehlt in GP_NR vertragskonten (ERROR)",
+   "titel": "ERROR: Fehlende Referenz in GP_NR, ANLAGE und ZAEHL_NR",
    "gruppen": [
-    "G12"
-   ],
-   "erklaerung": "Referenz auf geschaeftspartner fehlt, z.B. kunden_nr 1900001 existiert nicht.",
-   "empfehlung": "Altsystemdaten prüfen und fehlende Referenzen ergänzen. Verantwortlich: Datenpflege Altsystem.",
-   "prioritaet": "hoch",
-   "anzahl": 8
-  },
-  {
-   "titel": "Referenz fehlt in ANLAGE zaehler (ERROR)",
-   "gruppen": [
-    "G13"
-   ],
-   "erklaerung": "Referenz auf anlage fehlt, z.B. anlage_nr 3900001 existiert nicht.",
-   "empfehlung": "Altsystemdaten prüfen und fehlende Referenzen ergänzen. Verantwortlich: Datenpflege Altsystem.",
-   "prioritaet": "hoch",
-   "anzahl": 8
-  },
-  {
-   "titel": "Referenz fehlt in ZAEHL_NR ablesungen (ERROR)",
-   "gruppen": [
+    "G12",
+    "G13",
     "G14"
    ],
-   "erklaerung": "Referenz auf zaehler fehlt, z.B. zaehler_nr 79500001 existiert nicht.",
-   "empfehlung": "Altsystemdaten prüfen und fehlende Referenzen ergänzen. Verantwortlich: Datenpflege Altsystem.",
+   "erklaerung": "Je 8 Vertragskonten, Zähler und Ablesungen verweisen auf nicht vorhandene Stammdaten. Es wurden keine weiteren Folgefehler gemeldet.",
+   "empfehlung": "Die Stammdatenverantwortlichen müssen die fehlenden Geschäftspartner, Anlagen und Zähler im Altsystem bereitstellen oder die Fremdschlüssel korrekt zuordnen; danach die abhängigen Datensätze erneut migrieren.",
    "prioritaet": "hoch",
-   "anzahl": 8
-  },
-  {
-   "titel": "Pflichtfeld ABSCHL_BTR in abschlaege leer (ERROR)",
-   "gruppen": [
-    "G15"
-   ],
-   "erklaerung": "Pflichtfeld ABSCHL_BTR (Betrag EUR) in Tabelle abschlaege ist leer.",
-   "empfehlung": "Altsystemdaten prüfen und fehlende Beträge ergänzen. Verantwortlich: Datenpflege Altsystem.",
-   "prioritaet": "hoch",
-   "anzahl": 5
+   "anzahl": 24
   }
  ],
  "nicht_zugeordnet": [],
  "llm": {
-  "modell": "gpt-4.1-mini",
-  "tokens_ein": 1105,
-  "tokens_aus": 1696,
-  "kosten_usd": 0.003156,
-  "latenz_s": 22.57
+  "modell": "gpt-5.6-luna",
+  "tokens_ein": 1104,
+  "tokens_aus": 1847,
+  "kosten_usd": 0.002437,
+  "latenz_s": 47.87
  }
 }

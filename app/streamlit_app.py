@@ -295,9 +295,10 @@ with tab_map:
                  column_config={"Accuracy": st.column_config.NumberColumn(format="percent"),
                                 "Precision": st.column_config.NumberColumn(format="percent"),
                                 "Kosten (USD, 33 Felder)": st.column_config.NumberColumn(format="%.4f")})
-    st.markdown('<p class="note">Mit Tabellenhinweis lösen beide Modelle alle 33 Felder. Ohne Hinweis fällt gpt-4o-mini auf 87,9 %: '
-                'Dreimal schreibt es den Tabellennamen falsch ("anlangen" statt "anlagen"), und bei falschen Antworten ist es '
-                'sicherer als bei richtigen. Deshalb prüft der Code jeden Vorschlag gegen die abgerufenen Katalogeinträge, und '
+    st.markdown('<p class="note">Die beiden GPT-5.6-Modelle lösen alle 33 Felder, mit und ohne Tabellenhinweis; gpt-5.6-luna kostet dabei '
+                'ein Zehntel von gpt-5.6-terra und ist deshalb voreingestellt. Ohne Hinweis fällt gpt-4o-mini auf 81,8 %: '
+                'Fünfmal schreibt es den Tabellennamen falsch ("anlangen" statt "anlagen"), und bei falschen Antworten ist es '
+                'sicherer als bei richtigen (0,98 gegenüber 0,88). Deshalb prüft der Code jeden Vorschlag gegen die abgerufenen Katalogeinträge, und '
                 'ein Mensch gibt das Mapping frei. Retrieval: Die richtige Spalte war in allen Fällen unter den Top 5.</p>',
                 unsafe_allow_html=True)
 
@@ -410,10 +411,10 @@ with tab_log:
     with st.expander("Ausschnitt aus dem Rohlog"):
         lines = (RUNS / lrid / "log.jsonl").read_text(encoding="utf-8").splitlines()
         st.code("\n".join(lines[:4] + lines[200:206] + lines[-3:]), language="json")
-    if st.button("Log jetzt neu analysieren (gpt-4.1-mini)", disabled=not api_key() or live_left() <= 0):
+    if st.button("Log jetzt neu analysieren (gpt-5.6-luna)", disabled=not api_key() or live_left() <= 0):
         from sdm.logs import analyse
         with st.spinner("Analysiere…"):
-            st.session_state[f"la_{lrid}"] = analyse(RUNS / lrid / "log.jsonl", "gpt-4.1-mini")
+            st.session_state[f"la_{lrid}"] = analyse(RUNS / lrid / "log.jsonl", "gpt-5.6-luna")
         use_live_call()
         st.rerun()
 

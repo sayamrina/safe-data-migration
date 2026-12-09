@@ -13,8 +13,8 @@
   "konfidenz_richtig": 0.99,
   "konfidenz_falsch": null,
   "kosten_usd": 0.0086,
-  "latenz_mittel_s": 1.92,
-  "latenz_p95_s": 2.3,
+  "latenz_mittel_s": 1.61,
+  "latenz_p95_s": 1.86,
   "fehler": [],
   "tabellenhinweis": true
  },
@@ -23,9 +23,10 @@
    "entitaet": "kunde",
    "feld": "kunden_nr",
    "quelle": "geschaeftspartner.GP_NR",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "Die GP_NR ist die eindeutige Geschäftspartnernummer und entspricht der eindeutigen Kundennummer im Altsystem.",
-   "konfidenz": 1,
+   "begruendung": "Die GP_NR ist die eindeutige Kundennummer im Altsystem und entspricht genau dem Zielfeld kunden_nr.",
+   "konfidenz": 1.0,
    "rag_quellen": [
     {
      "id": "geschaeftspartner.GP_NR",
@@ -50,15 +51,15 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 394,
-   "tokens_aus": 66,
-   "kosten_usd": 0.000263,
-   "latenz_s": 1.88,
-   "quelle_im_katalog": true
+   "tokens_aus": 67,
+   "kosten_usd": 0.000265,
+   "latenz_s": 1.64
   },
   {
    "entitaet": "kunde",
    "feld": "nachname",
    "quelle": "geschaeftspartner.NAME1",
+   "quelle_im_katalog": true,
    "transformation": "keine",
    "begruendung": "Das Feld NAME1 enthält bei Personen den Familiennamen (Nachname) und ist ein Pflichtfeld, somit passt es direkt zum Zielfeld nachname.",
    "konfidenz": 1,
@@ -88,13 +89,13 @@
    "tokens_ein": 370,
    "tokens_aus": 70,
    "kosten_usd": 0.00026,
-   "latenz_s": 2.14,
-   "quelle_im_katalog": true
+   "latenz_s": 1.51
   },
   {
    "entitaet": "kunde",
    "feld": "vorname",
    "quelle": "geschaeftspartner.NAME2",
+   "quelle_im_katalog": true,
    "transformation": "keine, direkt übernehmen",
    "begruendung": "Das Feld NAME2 enthält bei Personen den Vornamen, auch Doppelvornamen mit Bindestrich, was genau dem Zielfeld entspricht.",
    "konfidenz": 0.95,
@@ -124,13 +125,13 @@
    "tokens_ein": 368,
    "tokens_aus": 74,
    "kosten_usd": 0.000266,
-   "latenz_s": 2.0,
-   "quelle_im_katalog": true
+   "latenz_s": 2.44
   },
   {
    "entitaet": "kunde",
    "feld": "strasse",
    "quelle": "geschaeftspartner.STRAS",
+   "quelle_im_katalog": true,
    "transformation": "keine",
    "begruendung": "Das Feld STRAS enthält explizit die Straße der Postanschrift ohne Hausnummer, was genau dem Zielfeld entspricht.",
    "konfidenz": 1,
@@ -160,14 +161,14 @@
    "tokens_ein": 334,
    "tokens_aus": 66,
    "kosten_usd": 0.000239,
-   "latenz_s": 1.8,
-   "quelle_im_katalog": true
+   "latenz_s": 1.49
   },
   {
    "entitaet": "kunde",
    "feld": "hausnummer",
    "quelle": "geschaeftspartner.HSNR",
-   "transformation": "keine, da Hausnummer bereits mit Zusatz vorliegt",
+   "quelle_im_katalog": true,
+   "transformation": "keine",
    "begruendung": "Die Spalte HSNR enthält explizit die Hausnummer mit Zusatz, was genau dem Zielfeld entspricht.",
    "konfidenz": 1.0,
    "rag_quellen": [
@@ -194,17 +195,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 332,
-   "tokens_aus": 74,
-   "kosten_usd": 0.000251,
-   "latenz_s": 1.94,
-   "quelle_im_katalog": true
+   "tokens_aus": 65,
+   "kosten_usd": 0.000237,
+   "latenz_s": 1.42
   },
   {
    "entitaet": "kunde",
    "feld": "plz",
    "quelle": "geschaeftspartner.PSTLZ",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "Die Spalte PSTLZ enthält die Postleitzahl der Anschrift und ist ein Pflichtfeld, somit passt sie direkt zum Zielfeld plz.",
+   "begruendung": "Die Spalte geschaeftspartner.PSTLZ enthält die Postleitzahl der Anschrift und ist ein Pflichtfeld, somit passt sie direkt zum Zielfeld plz.",
    "konfidenz": 1.0,
    "rag_quellen": [
     {
@@ -230,15 +231,15 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 332,
-   "tokens_aus": 75,
-   "kosten_usd": 0.000253,
-   "latenz_s": 2.16,
-   "quelle_im_katalog": true
+   "tokens_aus": 80,
+   "kosten_usd": 0.000261,
+   "latenz_s": 1.67
   },
   {
    "entitaet": "kunde",
    "feld": "ort",
    "quelle": "geschaeftspartner.ORT01",
+   "quelle_im_katalog": true,
    "transformation": "keine",
    "begruendung": "Das Feld ORT01 enthält explizit den Ort bzw. Wohnort der Postanschrift, was genau dem Zielfeld entspricht.",
    "konfidenz": 1,
@@ -268,15 +269,15 @@
    "tokens_ein": 329,
    "tokens_aus": 68,
    "kosten_usd": 0.00024,
-   "latenz_s": 1.98,
-   "quelle_im_katalog": true
+   "latenz_s": 1.43
   },
   {
    "entitaet": "kunde",
    "feld": "land",
    "quelle": "geschaeftspartner.LAND1",
+   "quelle_im_katalog": true,
    "transformation": "keine, da bereits ISO 3166 Code",
-   "begruendung": "Das Feld LAND1 enthält den Länderschlüssel der Anschrift im ISO 3166 Format, was genau dem Zielfeld entspricht.",
+   "begruendung": "Das Feld LAND1 enthält den Länderschlüssel der Anschrift nach ISO 3166, was genau dem Zielfeld entspricht.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -302,18 +303,18 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 329,
-   "tokens_aus": 76,
-   "kosten_usd": 0.000253,
-   "latenz_s": 1.89,
-   "quelle_im_katalog": true
+   "tokens_aus": 75,
+   "kosten_usd": 0.000252,
+   "latenz_s": 1.52
   },
   {
    "entitaet": "vertragskonto",
    "feld": "vk_nr",
    "quelle": "vertragskonten.VK_NR",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "Die Spalte vertragskonten.VK_NR ist der Primärschlüssel und enthält die Vertragskontonummer, die genau dem Zielfeld vk_nr entspricht.",
-   "konfidenz": 1.0,
+   "begruendung": "Das Feld vk_nr entspricht genau der Vertragskontonummer in vertragskonten.VK_NR, die als Primärschlüssel und eindeutige Nummer des Vertragskontos dient.",
+   "konfidenz": 1,
    "rag_quellen": [
     {
      "id": "anlagen.VK_NR",
@@ -338,17 +339,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 354,
-   "tokens_aus": 74,
-   "kosten_usd": 0.00026,
-   "latenz_s": 1.77,
-   "quelle_im_katalog": true
+   "tokens_aus": 76,
+   "kosten_usd": 0.000263,
+   "latenz_s": 1.57
   },
   {
    "entitaet": "vertragskonto",
    "feld": "kunden_nr",
    "quelle": "vertragskonten.GP_NR",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "GP_NR verweist auf den Geschäftspartner, der als Kontoinhaber dem Vertragskonto zugeordnet ist, somit entspricht dies der Kunden-Nr.",
+   "begruendung": "GP_NR verweist direkt auf den Geschäftspartner (Kunden), dem das Vertragskonto gehört, und ist somit die passende Quelle für kunden_nr.",
    "konfidenz": 0.95,
    "rag_quellen": [
     {
@@ -376,15 +377,15 @@
    "tokens_ein": 375,
    "tokens_aus": 72,
    "kosten_usd": 0.000265,
-   "latenz_s": 1.96,
-   "quelle_im_katalog": true
+   "latenz_s": 1.8
   },
   {
    "entitaet": "vertragskonto",
    "feld": "iban",
    "quelle": "vertragskonten.IBAN",
+   "quelle_im_katalog": true,
    "transformation": "keine, direkt übernehmen",
-   "begruendung": "Die Spalte vertragskonten.IBAN enthält die internationale Bankkontonummer für das SEPA-Lastschriftmandat, was genau dem Zielfeld iban entspricht.",
+   "begruendung": "Die Spalte vertragskonten.IBAN enthält die internationale Bankkontonummer für das SEPA-Lastschriftmandat, passend zum Zielfeld iban für die Lastschrift.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -410,15 +411,15 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 372,
-   "tokens_aus": 77,
-   "kosten_usd": 0.000272,
-   "latenz_s": 1.78,
-   "quelle_im_katalog": true
+   "tokens_aus": 79,
+   "kosten_usd": 0.000275,
+   "latenz_s": 1.48
   },
   {
    "entitaet": "vertragskonto",
    "feld": "zahlungsart",
    "quelle": "vertragskonten.ZAHLWEG",
+   "quelle_im_katalog": true,
    "transformation": "Direkte Übernahme, ggf. Umwandlung der Codes in Zielwerte",
    "begruendung": "Das Feld ZAHLWEG beschreibt explizit den Zahlungsweg des Kontos und entspricht somit direkt dem Zielfeld zahlungsart.",
    "konfidenz": 0.95,
@@ -448,16 +449,16 @@
    "tokens_ein": 372,
    "tokens_aus": 85,
    "kosten_usd": 0.000285,
-   "latenz_s": 2.06,
-   "quelle_im_katalog": true
+   "latenz_s": 1.71
   },
   {
    "entitaet": "marktlokation",
    "feld": "anlage_nr",
    "quelle": "anlagen.ANLAGE",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "Die Spalte anlagen.ANLAGE ist die eindeutige Nummer des Lieferverhältnisses im Altsystem und entspricht somit der Anlage_NR im Zielschema.",
-   "konfidenz": 0.95,
+   "begruendung": "Die Spalte anlagen.ANLAGE ist die eindeutige Nummer des Lieferverhältnisses im Altsystem und entspricht somit direkt der Anlage_nr im Zielschema.",
+   "konfidenz": 1,
    "rag_quellen": [
     {
      "id": "anlagen.ANLAGE",
@@ -482,17 +483,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 381,
-   "tokens_aus": 74,
-   "kosten_usd": 0.000271,
-   "latenz_s": 2.01,
-   "quelle_im_katalog": true
+   "tokens_aus": 73,
+   "kosten_usd": 0.000269,
+   "latenz_s": 1.54
   },
   {
    "entitaet": "marktlokation",
    "feld": "malo_id",
    "quelle": "anlagen.MALO_ID",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "Die Spalte anlagen.MALO_ID entspricht exakt der Marktlokations-ID nach BDEW, die das Zielfeld malo_id beschreibt.",
+   "begruendung": "Die Spalte anlagen.MALO_ID entspricht exakt der Marktlokations-ID nach BDEW, die die Entnahmestelle dauerhaft identifiziert.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -518,17 +519,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 386,
-   "tokens_aus": 67,
-   "kosten_usd": 0.000262,
-   "latenz_s": 1.96,
-   "quelle_im_katalog": true
+   "tokens_aus": 69,
+   "kosten_usd": 0.000265,
+   "latenz_s": 1.62
   },
   {
    "entitaet": "marktlokation",
    "feld": "vk_nr",
    "quelle": "anlagen.VK_NR",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "Das Feld anlagen.VK_NR beschreibt genau das Vertragskonto, über das die Versorgung abgerechnet wird, und passt somit direkt zum Zielfeld vk_nr.",
+   "begruendung": "Das Feld anlagen.VK_NR beschreibt genau das Vertragskonto, über das die Versorgung abgerechnet wird, und entspricht somit dem Zielfeld vk_nr.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -554,17 +555,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 349,
-   "tokens_aus": 67,
-   "kosten_usd": 0.000247,
-   "latenz_s": 1.72,
-   "quelle_im_katalog": true
+   "tokens_aus": 66,
+   "kosten_usd": 0.000245,
+   "latenz_s": 1.68
   },
   {
    "entitaet": "marktlokation",
    "feld": "sparte",
    "quelle": "anlagen.SPARTE",
-   "transformation": "Direkte Zuordnung, 01 = Strom, 02 = Gas",
-   "begruendung": "Die Spalte anlagen.SPARTE enthält genau die Information zur Energieart, die im Zielfeld sparte benötigt wird.",
+   "quelle_im_katalog": true,
+   "transformation": "Keine, Werte 01 und 02 direkt zuordnen",
+   "begruendung": "Die Spalte anlagen.SPARTE enthält genau die Energieart als Code (01=Strom, 02=Gas), was direkt dem Zielfeld entspricht.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -590,17 +591,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 396,
-   "tokens_aus": 75,
-   "kosten_usd": 0.000278,
-   "latenz_s": 2.05,
-   "quelle_im_katalog": true
+   "tokens_aus": 81,
+   "kosten_usd": 0.000288,
+   "latenz_s": 1.62
   },
   {
    "entitaet": "marktlokation",
    "feld": "lieferbeginn",
    "quelle": "anlagen.LIEFBEG",
-   "transformation": "keine, direkt übernehmen",
-   "begruendung": "Das Feld anlagen.LIEFBEG beschreibt genau den ersten Liefertag der Marktlokation über das Vertragskonto, was dem Zielfeld lieferbeginn entspricht.",
+   "quelle_im_katalog": true,
+   "transformation": "keine, Datum direkt übernehmen",
+   "begruendung": "Das Feld anlagen.LIEFBEG beschreibt genau den ersten Liefertag der Marktlokation über das Vertragskonto, was dem Zielfeld entspricht.",
    "konfidenz": 0.95,
    "rag_quellen": [
     {
@@ -626,17 +627,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 386,
-   "tokens_aus": 78,
-   "kosten_usd": 0.000279,
-   "latenz_s": 2.3,
-   "quelle_im_katalog": true
+   "tokens_aus": 76,
+   "kosten_usd": 0.000276,
+   "latenz_s": 1.5
   },
   {
    "entitaet": "marktlokation",
    "feld": "lieferende",
    "quelle": "anlagen.LIEFEND",
+   "quelle_im_katalog": true,
    "transformation": "31.12.9999 in null umwandeln, sonst Datum übernehmen",
-   "begruendung": "Das Feld anlagen.LIEFEND entspricht genau dem Zielfeld, wobei der Wert 31.12.9999 als unbefristet interpretiert und daher leer gesetzt werden muss.",
+   "begruendung": "Das Feld anlagen.LIEFEND entspricht genau dem Zielfeld Lieferende, wobei der Wert 31.12.9999 als unbefristet interpretiert und daher leer gesetzt wird.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -662,16 +663,16 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 394,
-   "tokens_aus": 89,
-   "kosten_usd": 0.0003,
-   "latenz_s": 3.08,
-   "quelle_im_katalog": true
+   "tokens_aus": 90,
+   "kosten_usd": 0.000302,
+   "latenz_s": 1.71
   },
   {
    "entitaet": "marktlokation",
    "feld": "jahresverbrauch_kwh",
    "quelle": "anlagen.JVERBR",
-   "transformation": "keine, Wert direkt übernehmen",
+   "quelle_im_katalog": true,
+   "transformation": "keine, Wert kann direkt übernommen werden",
    "begruendung": "Das Feld anlagen.JVERBR gibt die Jahresverbrauchsprognose in kWh an, was genau dem erwarteten Verbrauch pro Jahr entspricht.",
    "konfidenz": 0.95,
    "rag_quellen": [
@@ -698,15 +699,15 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 405,
-   "tokens_aus": 74,
-   "kosten_usd": 0.00028,
-   "latenz_s": 2.38,
-   "quelle_im_katalog": true
+   "tokens_aus": 76,
+   "kosten_usd": 0.000284,
+   "latenz_s": 1.57
   },
   {
    "entitaet": "zaehler",
    "feld": "zaehler_nr",
    "quelle": "zaehler.ZAEHL_NR",
+   "quelle_im_katalog": true,
    "transformation": "keine",
    "begruendung": "Die Spalte zaehler.ZAEHL_NR enthält die eindeutige Gerätenummer des Messgeräts mit 8 Ziffern, beginnend mit 7, was genau der gesuchten Gerätenummer entspricht.",
    "konfidenz": 1,
@@ -736,13 +737,13 @@
    "tokens_ein": 375,
    "tokens_aus": 86,
    "kosten_usd": 0.000288,
-   "latenz_s": 2.05,
-   "quelle_im_katalog": true
+   "latenz_s": 1.63
   },
   {
    "entitaet": "zaehler",
    "feld": "anlage_nr",
    "quelle": "zaehler.ANLAGE",
+   "quelle_im_katalog": true,
    "transformation": "keine",
    "begruendung": "Das Feld zaehler.ANLAGE verweist direkt auf die Anlage, in der der Zähler eingebaut ist, was dem Lieferverhältnis entspricht.",
    "konfidenz": 0.95,
@@ -772,16 +773,16 @@
    "tokens_ein": 346,
    "tokens_aus": 73,
    "kosten_usd": 0.000255,
-   "latenz_s": 1.71,
-   "quelle_im_katalog": true
+   "latenz_s": 1.86
   },
   {
    "entitaet": "zaehler",
    "feld": "obis",
    "quelle": "zaehler.OBIS",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "Das Feld zaehler.OBIS enthält direkt die OBIS-Kennzahl der gemessenen Größe, die genau dem Zielfeld entspricht.",
-   "konfidenz": 1,
+   "begruendung": "Das Feld zaehler.OBIS enthält direkt die OBIS-Kennzahl der Messgröße, die exakt dem Zielfeld entspricht.",
+   "konfidenz": 1.0,
    "rag_quellen": [
     {
      "id": "zaehler.OBIS",
@@ -808,13 +809,13 @@
    "tokens_ein": 382,
    "tokens_aus": 69,
    "kosten_usd": 0.000263,
-   "latenz_s": 2.07,
-   "quelle_im_katalog": true
+   "latenz_s": 1.66
   },
   {
    "entitaet": "zaehler",
    "feld": "einbaudatum",
    "quelle": "zaehler.EINBAU",
+   "quelle_im_katalog": true,
    "transformation": "keine",
    "begruendung": "Das Feld zaehler.EINBAU enthält direkt das Einbaudatum des Zählers, was exakt dem Zielfeld entspricht.",
    "konfidenz": 1.0,
@@ -844,15 +845,15 @@
    "tokens_ein": 374,
    "tokens_aus": 70,
    "kosten_usd": 0.000262,
-   "latenz_s": 1.59,
-   "quelle_im_katalog": true
+   "latenz_s": 1.5
   },
   {
    "entitaet": "zaehlerstand",
    "feld": "zaehler_nr",
    "quelle": "ablesungen.ZAEHL_NR",
+   "quelle_im_katalog": true,
    "transformation": "keine",
-   "begruendung": "Das Feld ablesungen.ZAEHL_NR gibt den Zähler an, an dem abgelesen wurde, und ist somit direkt passend für zaehler_nr.",
+   "begruendung": "Das Feld ablesungen.ZAEHL_NR gibt direkt den Zähler an, an dem abgelesen wurde, und ist somit passend für zaehler_nr.",
    "konfidenz": 0.95,
    "rag_quellen": [
     {
@@ -880,16 +881,16 @@
    "tokens_ein": 336,
    "tokens_aus": 76,
    "kosten_usd": 0.000256,
-   "latenz_s": 2.28,
-   "quelle_im_katalog": true
+   "latenz_s": 1.6
   },
   {
    "entitaet": "zaehlerstand",
    "feld": "ablesedatum",
    "quelle": "ablesungen.ABL_DAT",
-   "transformation": "keine, direkt übernehmen",
-   "begruendung": "Das Feld ablesungen.ABL_DAT beschreibt genau das Datum der Ablesung, somit passt es direkt zum Zielfeld ablesedatum.",
-   "konfidenz": 1.0,
+   "quelle_im_katalog": true,
+   "transformation": "keine",
+   "begruendung": "Das Feld ablesungen.ABL_DAT beschreibt genau das Datum der Ablesung, welches dem Zielfeld ablesedatum entspricht.",
+   "konfidenz": 1,
    "rag_quellen": [
     {
      "id": "ablesungen.ABL_DAT",
@@ -914,15 +915,15 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 350,
-   "tokens_aus": 73,
-   "kosten_usd": 0.000257,
-   "latenz_s": 1.55,
-   "quelle_im_katalog": true
+   "tokens_aus": 66,
+   "kosten_usd": 0.000246,
+   "latenz_s": 1.34
   },
   {
    "entitaet": "zaehlerstand",
    "feld": "stand",
    "quelle": "ablesungen.ZSTAND",
+   "quelle_im_katalog": true,
    "transformation": "keine",
    "begruendung": "Das Feld ZSTAND enthält den abgelesenen Zählerstand in der passenden Einheit und entspricht direkt dem Zielfeld stand.",
    "konfidenz": 1,
@@ -952,15 +953,15 @@
    "tokens_ein": 341,
    "tokens_aus": 65,
    "kosten_usd": 0.00024,
-   "latenz_s": 1.54,
-   "quelle_im_katalog": true
+   "latenz_s": 1.49
   },
   {
    "entitaet": "zaehlerstand",
    "feld": "ablesegrund",
    "quelle": "ablesungen.ABL_GRUND",
-   "transformation": "Keine, Werte können direkt übernommen werden",
-   "begruendung": "Das Feld ablesungen.ABL_GRUND beschreibt genau den Anlass der Ablesung und entspricht somit dem Zielfeld ablesegrund.",
+   "quelle_im_katalog": true,
+   "transformation": "keine, Werte direkt übernehmen",
+   "begruendung": "Das Feld ablesungen.ABL_GRUND beschreibt genau den Anlass der Ablesung und passt somit direkt zum Zielfeld ablesegrund.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -988,13 +989,13 @@
    "tokens_ein": 350,
    "tokens_aus": 73,
    "kosten_usd": 0.000257,
-   "latenz_s": 1.95,
-   "quelle_im_katalog": true
+   "latenz_s": 1.68
   },
   {
    "entitaet": "abschlag",
    "feld": "vk_nr",
    "quelle": "abschlaege.VK_NR",
+   "quelle_im_katalog": true,
    "transformation": "keine",
    "begruendung": "Das Feld abschlaege.VK_NR entspricht genau dem Zielfeld vk_nr, da es das Vertragskonto angibt, zu dem der Abschlag gehört.",
    "konfidenz": 1,
@@ -1024,16 +1025,16 @@
    "tokens_ein": 344,
    "tokens_aus": 69,
    "kosten_usd": 0.000248,
-   "latenz_s": 1.67,
-   "quelle_im_katalog": true
+   "latenz_s": 1.74
   },
   {
    "entitaet": "abschlag",
    "feld": "betrag_eur",
    "quelle": "abschlaege.ABSCHL_BTR",
-   "transformation": "Keine, Wert kann direkt übernommen werden",
-   "begruendung": "Das Feld ABSCHL_BTR enthält den monatlichen Abschlagsbetrag in Euro brutto, was genau der monatlichen Vorauszahlung entspricht.",
-   "konfidenz": 1,
+   "quelle_im_katalog": true,
+   "transformation": "Dezimalkomma in Dezimalpunkt umwandeln",
+   "begruendung": "Das Feld ABSCHL_BTR enthält den monatlichen Abschlagsbetrag in Euro brutto, passend zum Zielfeld betrag_eur.",
+   "konfidenz": 0.95,
    "rag_quellen": [
     {
      "id": "abschlaege.ABSCHL_BTR",
@@ -1058,17 +1059,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 354,
-   "tokens_aus": 76,
-   "kosten_usd": 0.000263,
-   "latenz_s": 1.68,
-   "quelle_im_katalog": true
+   "tokens_aus": 83,
+   "kosten_usd": 0.000274,
+   "latenz_s": 1.81
   },
   {
    "entitaet": "abschlag",
    "feld": "faellig_am",
    "quelle": "abschlaege.FAELLIG",
-   "transformation": "keine",
-   "begruendung": "Das Feld 'abschlaege.FAELLIG' enthält das Fälligkeitsdatum des Abschlags, was genau dem Zielfeld 'faellig_am' entspricht.",
+   "quelle_im_katalog": true,
+   "transformation": "keine, Datum direkt übernehmen",
+   "begruendung": "Das Feld abschlaege.FAELLIG beschreibt genau das Fälligkeitsdatum des Abschlags, was dem Zielfeld faellig_am entspricht.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -1096,15 +1097,15 @@
    "tokens_ein": 354,
    "tokens_aus": 74,
    "kosten_usd": 0.00026,
-   "latenz_s": 1.72,
-   "quelle_im_katalog": true
+   "latenz_s": 1.6
   },
   {
    "entitaet": "kunde",
    "feld": "email",
    "quelle": null,
+   "quelle_im_katalog": true,
    "transformation": null,
-   "begruendung": "Im Altsystem sind keine Spalten vorhanden, die eine E-Mail-Adresse des Kunden enthalten.",
+   "begruendung": "Keine der angegebenen Spalten enthält eine E-Mail-Adresse oder eine vergleichbare Kontaktinformation.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -1130,17 +1131,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 357,
-   "tokens_aus": 45,
-   "kosten_usd": 0.000215,
-   "latenz_s": 1.27,
-   "quelle_im_katalog": true
+   "tokens_aus": 44,
+   "kosten_usd": 0.000213,
+   "latenz_s": 1.18
   },
   {
    "entitaet": "kunde",
    "feld": "geburtsdatum",
    "quelle": null,
+   "quelle_im_katalog": true,
    "transformation": null,
-   "begruendung": "Keiner der gelieferten Katalogeinträge enthält ein Geburtsdatum oder ein vergleichbares Datumsfeld.",
+   "begruendung": "Im Altsystem sind keine Spalten vorhanden, die das Geburtsdatum des Kunden enthalten.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -1166,17 +1167,17 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 359,
-   "tokens_aus": 54,
-   "kosten_usd": 0.00023,
-   "latenz_s": 1.51,
-   "quelle_im_katalog": true
+   "tokens_aus": 51,
+   "kosten_usd": 0.000225,
+   "latenz_s": 1.22
   },
   {
    "entitaet": "zaehler",
    "feld": "messstellenbetreiber",
    "quelle": null,
+   "quelle_im_katalog": true,
    "transformation": null,
-   "begruendung": "Im Altsystem gibt es keine Spalte, die das Unternehmen des Messstellenbetreibers beschreibt. Die vorhandenen Spalten beziehen sich auf Zählernummer, Einbaudatum, Anlage und Messgröße, aber nicht auf Betreiberinformationen.",
+   "begruendung": "Im Altsystem sind keine Spalten vorhanden, die das Unternehmen des Messstellenbetreibers beschreiben. Die vorhandenen Felder beziehen sich auf Zählernummer, Einbaudatum, Anlage und Messgröße, aber nicht auf Betreiberinformationen.",
    "konfidenz": 1,
    "rag_quellen": [
     {
@@ -1202,10 +1203,9 @@
    ],
    "modell": "gpt-4.1-mini",
    "tokens_ein": 376,
-   "tokens_aus": 80,
-   "kosten_usd": 0.000278,
-   "latenz_s": 1.99,
-   "quelle_im_katalog": true
+   "tokens_aus": 81,
+   "kosten_usd": 0.00028,
+   "latenz_s": 1.86
   }
  ]
 }

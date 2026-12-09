@@ -1,6 +1,6 @@
 [
  {
-  "modell": "gpt-4o-mini",
+  "modell": "gpt-5.6-luna",
   "felder": 33,
   "accuracy": 1.0,
   "precision": 1.0,
@@ -10,11 +10,29 @@
   "retrieval_recall_at_k": 1.0,
   "k": 5,
   "retrieval_platz_1": 0.9,
-  "konfidenz_richtig": 0.91,
+  "konfidenz_richtig": 1.0,
   "konfidenz_falsch": null,
-  "kosten_usd": 0.0033,
-  "latenz_mittel_s": 1.75,
-  "latenz_p95_s": 2.26,
+  "kosten_usd": 0.0054,
+  "latenz_mittel_s": 2.69,
+  "latenz_p95_s": 2.51,
+  "tabellenhinweis": true
+ },
+ {
+  "modell": "gpt-5.6-terra",
+  "felder": 33,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "erfunden_bei_feld_ohne_quelle": 0,
+  "felder_ohne_quelle": 3,
+  "quelle_nicht_im_katalog": 0,
+  "retrieval_recall_at_k": 1.0,
+  "k": 5,
+  "retrieval_platz_1": 0.9,
+  "konfidenz_richtig": 0.99,
+  "konfidenz_falsch": null,
+  "kosten_usd": 0.0554,
+  "latenz_mittel_s": 1.9,
+  "latenz_p95_s": 2.3,
   "tabellenhinweis": true
  },
  {
@@ -31,8 +49,26 @@
   "konfidenz_richtig": 0.99,
   "konfidenz_falsch": null,
   "kosten_usd": 0.0086,
-  "latenz_mittel_s": 1.92,
-  "latenz_p95_s": 2.3,
+  "latenz_mittel_s": 1.61,
+  "latenz_p95_s": 1.86,
+  "tabellenhinweis": true
+ },
+ {
+  "modell": "gpt-4o-mini",
+  "felder": 33,
+  "accuracy": 0.97,
+  "precision": 0.967,
+  "erfunden_bei_feld_ohne_quelle": 0,
+  "felder_ohne_quelle": 3,
+  "quelle_nicht_im_katalog": 1,
+  "retrieval_recall_at_k": 1.0,
+  "k": 5,
+  "retrieval_platz_1": 0.9,
+  "konfidenz_richtig": 0.9,
+  "konfidenz_falsch": 1,
+  "kosten_usd": 0.0033,
+  "latenz_mittel_s": 1.55,
+  "latenz_p95_s": 1.86,
   "tabellenhinweis": true
  }
 ]

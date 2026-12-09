@@ -3,9 +3,10 @@ import json
 import os
 import time
 
-# USD per 1M tokens (input, output), OpenAI list prices for these models
-PRICES = {"gpt-4o-mini": (0.15, 0.60), "gpt-4.1-mini": (0.40, 1.60)}
-DEFAULT_MODEL = "gpt-4o-mini"
+# USD per 1M tokens (input, output), OpenAI standard list prices, checked 9 Dec 2026
+PRICES = {"gpt-5.6-luna": (0.20, 1.20), "gpt-5.6-terra": (2.00, 12.00),
+          "gpt-4.1-mini": (0.40, 1.60), "gpt-4o-mini": (0.15, 0.60)}
+DEFAULT_MODEL = "gpt-5.6-luna"
 
 
 def has_key() -> bool:
@@ -16,8 +17,10 @@ def chat_json(model: str, system: str, user: str) -> tuple[dict, dict]:
     from openai import OpenAI
 
     t0 = time.time()
+    # GPT-5.x models accept only the default temperature
+    extra = {} if model.startswith("gpt-5") else {"temperature": 0}
     resp = OpenAI().chat.completions.create(
-        model=model, temperature=0, response_format={"type": "json_object"},
+        model=model, response_format={"type": "json_object"}, **extra,
         messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
     latency = time.time() - t0
     u = resp.usage

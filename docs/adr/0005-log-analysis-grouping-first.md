@@ -16,9 +16,10 @@ have to count, which it does badly.
    leaves out are listed as not assigned.
 
 ## Results
-gpt-4.1-mini is the default for this step: on PL-001, gpt-4o-mini merged rejected TT.MM.JJ dates (ERROR) with
-automatically converted ISO dates (INFO) into one cause and left two groups unassigned; gpt-4.1-mini kept them apart and
-assigned every group. One analysis costs about 0.003 USD.
+gpt-5.6-luna is the default for this step since 9 Dec 2026. It assigned every group in PL-001 (9 causes) and PL-002
+(10 causes) and kept ERROR, WARNING and INFO groups apart. Earlier, gpt-4o-mini merged rejected TT.MM.JJ dates (ERROR)
+with automatically converted ISO dates (INFO) into one cause and left two groups unassigned; gpt-4.1-mini kept them
+apart. One analysis with gpt-5.6-luna costs about 0.003 USD.
 
 ## Consequences
 The quality of the summary depends on the grouping keys. A new kind of log line needs a sensible grouping key, not a

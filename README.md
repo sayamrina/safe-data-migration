@@ -64,16 +64,22 @@ invents one):
 
 | Case | Model | Accuracy | Invented source | Misspelled table name | Cost | Mean latency |
 |---|---|---:|---:|---:|---:|---:|
-| with table hint | gpt-4o-mini | 100 % | 0 of 3 | 0 | $0.0033 | 1.75 s |
-| with table hint | gpt-4.1-mini | 100 % | 0 of 3 | 0 | $0.0086 | 1.92 s |
-| without table hint | gpt-4o-mini | 87.9 % | 0 of 3 | 3 | $0.0033 | 1.75 s |
-| without table hint | gpt-4.1-mini | 93.9 % | 0 of 3 | 0 | $0.0087 | 2.01 s |
+| with table hint | gpt-5.6-luna | 100 % | 0 of 3 | 0 | $0.0054 | 2.69 s |
+| with table hint | gpt-5.6-terra | 100 % | 0 of 3 | 0 | $0.0554 | 1.90 s |
+| with table hint | gpt-4.1-mini | 100 % | 0 of 3 | 0 | $0.0086 | 1.61 s |
+| with table hint | gpt-4o-mini | 97.0 % | 0 of 3 | 1 | $0.0033 | 1.55 s |
+| without table hint | gpt-5.6-luna | 100 % | 0 of 3 | 0 | $0.0056 | 1.79 s |
+| without table hint | gpt-5.6-terra | 100 % | 0 of 3 | 0 | $0.0556 | 1.87 s |
+| without table hint | gpt-4.1-mini | 97.0 % | 0 of 3 | 0 | $0.0086 | 1.53 s |
+| without table hint | gpt-4o-mini | 81.8 % | 0 of 3 | 5 | $0.0033 | 1.55 s |
 
-Without the hint, gpt-4o-mini wrote "anlangen" instead of "anlagen" three times and was more confident on wrong answers
-(0.97) than on right ones (0.88). That is why every suggestion is checked against the retrieved catalogue entries and a
+gpt-5.6-luna is the default: it solves every field at a tenth of the cost of gpt-5.6-terra. Without the hint,
+gpt-4o-mini wrote "anlangen" instead of "anlagen" five times and was more confident on wrong answers (0.98) than on
+right ones (0.88). An earlier run of the same comparison gave gpt-4o-mini 87.9 % and gpt-4.1-mini 93.9 %, so the
+older models also vary from run to run. That is why every suggestion is checked against the retrieved catalogue entries and a
 person approves the mapping. Retrieval (BM25) had the gold column in the top 5 for 30 of 30 fields.
 
-Total API spend for all stored results: under 0.05 USD.
+Total API spend for all stored results: under 0.20 USD.
 
 ## Run it
 
@@ -91,7 +97,7 @@ sdm diff 1 2                                            # run-to-run comparison
 export OPENAI_API_KEY=...                               # only for the two AI steps
 sdm suggest-mapping                                     # both models, with table hint
 sdm suggest-mapping --ohne-tabellenhinweis              # harder case
-sdm analyze-logs --probelauf 2                          # default model gpt-4.1-mini
+sdm analyze-logs --probelauf 2                          # default model gpt-5.6-luna
 
 pytest -q                                               # 30 tests, no API key needed
 streamlit run app/streamlit_app.py

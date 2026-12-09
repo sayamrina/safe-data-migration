@@ -1,0 +1,1211 @@
+{
+ "metriken": {
+  "modell": "gpt-5.6-terra",
+  "felder": 33,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "erfunden_bei_feld_ohne_quelle": 0,
+  "felder_ohne_quelle": 3,
+  "quelle_nicht_im_katalog": 0,
+  "retrieval_recall_at_k": 1.0,
+  "k": 5,
+  "retrieval_platz_1": 0.9,
+  "konfidenz_richtig": 0.99,
+  "konfidenz_falsch": null,
+  "kosten_usd": 0.0556,
+  "latenz_mittel_s": 1.87,
+  "latenz_p95_s": 2.33,
+  "fehler": [],
+  "tabellenhinweis": false
+ },
+ "vorschlaege": [
+  {
+   "entitaet": "kunde",
+   "feld": "kunden_nr",
+   "quelle": "geschaeftspartner.GP_NR",
+   "quelle_im_katalog": true,
+   "transformation": "Keine inhaltliche Umwandlung; die 7-stellige Nummer als Kundennummer übernehmen (gegebenenfalls als String speichern, um führende Nullen zu erhalten).",
+   "begruendung": "GP_NR ist ausdrücklich als eindeutige Kundennummer der Person im Altsystem und als Primärschlüssel beschrieben. Die übrigen Spalten enthalten Zahlungs-, Zähler- oder Namensdaten.",
+   "konfidenz": 1.0,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 9.02
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 4.93
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 3.75
+    },
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 3.51
+    },
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 2.51
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 379,
+   "tokens_aus": 110,
+   "kosten_usd": 0.002078,
+   "latenz_s": 2.09
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "nachname",
+   "quelle": "geschaeftspartner.NAME1",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; Wert übernehmen, optional führende und nachgestellte Leerzeichen bereinigen.",
+   "begruendung": "NAME1 ist für Personen ausdrücklich als Familienname (Nachname) beschrieben und ein Pflichtfeld.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 6.1
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.54
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 1.88
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 1.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 1.24
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 403,
+   "tokens_aus": 74,
+   "kosten_usd": 0.001694,
+   "latenz_s": 2.04
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "vorname",
+   "quelle": "geschaeftspartner.NAME2",
+   "quelle_im_katalog": true,
+   "transformation": "Direkte Übernahme; führende und nachgestellte Leerzeichen entfernen.",
+   "begruendung": "NAME2 ist für Personen ausdrücklich als Vorname beschrieben und kann auch Doppelnamen mit Bindestrich enthalten.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 6.95
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.54
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 1.88
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 1.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 1.24
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 401,
+   "tokens_aus": 70,
+   "kosten_usd": 0.001642,
+   "latenz_s": 1.87
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "strasse",
+   "quelle": "geschaeftspartner.STRAS",
+   "quelle_im_katalog": true,
+   "transformation": "Keine; Straßenname direkt übernehmen.",
+   "begruendung": "STRAS ist ausdrücklich als Straße der Postanschrift ohne Hausnummer beschrieben und entspricht damit dem Zielfeld strasse.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.STRAS",
+     "score": 6.97
+    },
+    {
+     "id": "geschaeftspartner.ORT01",
+     "score": 2.93
+    },
+    {
+     "id": "geschaeftspartner.HSNR",
+     "score": 2.77
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 2.16
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 337,
+   "tokens_aus": 63,
+   "kosten_usd": 0.00143,
+   "latenz_s": 1.7
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "hausnummer",
+   "quelle": "geschaeftspartner.HSNR",
+   "quelle_im_katalog": true,
+   "transformation": "Keine; Hausnummer inklusive vorhandenem Zusatz übernehmen.",
+   "begruendung": "Die Spalte enthält ausdrücklich die Hausnummer der Postanschrift einschließlich eines möglichen Zusatzes wie „12a“.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.HSNR",
+     "score": 10.23
+    },
+    {
+     "id": "geschaeftspartner.STRAS",
+     "score": 6.74
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 2.16
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 348,
+   "tokens_aus": 66,
+   "kosten_usd": 0.001488,
+   "latenz_s": 1.49
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "plz",
+   "quelle": "geschaeftspartner.PSTLZ",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; als fünfstellige Zeichenfolge übernehmen und führende Nullen erhalten.",
+   "begruendung": "PSTLZ ist ausdrücklich als Postleitzahl der Anschrift beschrieben und entspricht damit dem Zielfeld plz.",
+   "konfidenz": 1.0,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.PSTLZ",
+     "score": 3.84
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 2.16
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 356,
+   "tokens_aus": 79,
+   "kosten_usd": 0.00166,
+   "latenz_s": 1.92
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "ort",
+   "quelle": "geschaeftspartner.ORT01",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; gegebenenfalls führende und nachgestellte Leerzeichen entfernen.",
+   "begruendung": "ORT01 ist ausdrücklich als Ort beziehungsweise Wohnort der Postanschrift beschrieben und entspricht damit dem Zielfeld Wohnort.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.ORT01",
+     "score": 8.09
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 2.16
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 347,
+   "tokens_aus": 76,
+   "kosten_usd": 0.001606,
+   "latenz_s": 1.7
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "land",
+   "quelle": "geschaeftspartner.LAND1",
+   "quelle_im_katalog": true,
+   "transformation": "ISO-3166-Ländercode unverändert übernehmen; optional normalisieren (Großschreibung/Whitespace entfernen).",
+   "begruendung": "LAND1 ist ausdrücklich als Länderschlüssel der Anschrift nach ISO 3166 beschrieben und entspricht damit direkt dem Zielfeld land.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "geschaeftspartner.LAND1",
+     "score": 5.79
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.96
+    },
+    {
+     "id": "geschaeftspartner.PSTLZ",
+     "score": 3.2
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 352,
+   "tokens_aus": 85,
+   "kosten_usd": 0.001724,
+   "latenz_s": 1.98
+  },
+  {
+   "entitaet": "vertragskonto",
+   "feld": "vk_nr",
+   "quelle": "vertragskonten.VK_NR",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; Übernahme der 9-stelligen Vertragskontonummer.",
+   "begruendung": "Die Spalte ist als Primärschlüssel des Vertragskontos beschrieben und entspricht direkt der Nummer des Kontos für Abrechnung und Zahlungen. Die gleichnamigen Spalten in anlagen und abschlaege sind nur Fremdschlüssel.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "anlagen.VK_NR",
+     "score": 7.32
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 7.32
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 6.64
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 6.06
+    },
+    {
+     "id": "vertragskonten.GP_NR",
+     "score": 3.84
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 339,
+   "tokens_aus": 98,
+   "kosten_usd": 0.001854,
+   "latenz_s": 2.09
+  },
+  {
+   "entitaet": "vertragskonto",
+   "feld": "kunden_nr",
+   "quelle": "vertragskonten.GP_NR",
+   "quelle_im_katalog": true,
+   "transformation": "Direkte Übernahme; ggf. Umbenennung von GP_NR nach kunden_nr.",
+   "begruendung": "GP_NR verweist auf den Geschäftspartner beziehungsweise Kontoinhaber, dem das Vertragskonto gehört. Damit entspricht es dem Kundenbezug des Zielfelds.",
+   "konfidenz": 0.98,
+   "rag_quellen": [
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 6.72
+    },
+    {
+     "id": "vertragskonten.GP_NR",
+     "score": 6.28
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 4.48
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 4.07
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 3.76
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 360,
+   "tokens_aus": 81,
+   "kosten_usd": 0.001692,
+   "latenz_s": 2.08
+  },
+  {
+   "entitaet": "vertragskonto",
+   "feld": "iban",
+   "quelle": "vertragskonten.IBAN",
+   "quelle_im_katalog": true,
+   "transformation": "IBAN unverändert übernehmen; optional Leerzeichen entfernen und ISO-13616-Prüfung validieren.",
+   "begruendung": "Die Spalte enthält ausdrücklich die internationale Bankkontonummer für das SEPA-Lastschriftmandat des Kunden und gehört direkt zum Vertragskonto.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 6.1
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 3.71
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 2.26
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 1.95
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 1.95
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 357,
+   "tokens_aus": 82,
+   "kosten_usd": 0.001698,
+   "latenz_s": 1.59
+  },
+  {
+   "entitaet": "vertragskonto",
+   "feld": "zahlungsart",
+   "quelle": "vertragskonten.ZAHLWEG",
+   "quelle_im_katalog": true,
+   "transformation": "Codewerte abbilden: E = SEPA-Lastschrift, U = Überweisung.",
+   "begruendung": "ZAHLWEG beschreibt direkt die Zahlungsart des Vertragskontos. Die IBAN ist nur ein Merkmal für das Lastschriftmandat und keine Zahlungsart.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 3.71
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.1
+    },
+    {
+     "id": "abschlaege.FAELLIG",
+     "score": 3.04
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 2.26
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 1.95
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 355,
+   "tokens_aus": 87,
+   "kosten_usd": 0.001754,
+   "latenz_s": 1.7
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "anlage_nr",
+   "quelle": "anlagen.ANLAGE",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; als Zeichenkette übernehmen und führende Nullen erhalten.",
+   "begruendung": "anlagen.ANLAGE ist ausdrücklich als eindeutige Nummer des Lieferverhältnisses im Altsystem beschrieben. Die MaLo-ID und die Zählernummer identifizieren dagegen Marktlokation beziehungsweise Messgerät.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "anlagen.ANLAGE",
+     "score": 6.7
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 6.42
+    },
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 3.83
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 3.69
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 3.51
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 377,
+   "tokens_aus": 91,
+   "kosten_usd": 0.001846,
+   "latenz_s": 2.0
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "malo_id",
+   "quelle": "anlagen.MALO_ID",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; als 11-stellige Zeichenfolge übernehmen und Prüfziffer beibehalten.",
+   "begruendung": "Die Spalte ist ausdrücklich als Marktlokations-ID nach BDEW beschrieben und identifiziert die Entnahmestelle dauerhaft. Sie entspricht damit direkt dem Zielfeld malo_id.",
+   "konfidenz": 1.0,
+   "rag_quellen": [
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 14.04
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 4.88
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    },
+    {
+     "id": "geschaeftspartner.NAME2",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 383,
+   "tokens_aus": 89,
+   "kosten_usd": 0.001834,
+   "latenz_s": 1.84
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "vk_nr",
+   "quelle": "anlagen.VK_NR",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; Vertragskontonummer übernehmen, ggf. als String mit 9 Stellen validieren.",
+   "begruendung": "Die Spalte bezeichnet ausdrücklich das Vertragskonto, über das die Versorgung einer Anlage bzw. Marktlokation abgerechnet wird. Damit entspricht sie direkt dem Zielfeld für das abrechnende Konto der Marktlokation.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "anlagen.VK_NR",
+     "score": 8.56
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 5.38
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 5.15
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 3.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 2.85
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 364,
+   "tokens_aus": 97,
+   "kosten_usd": 0.001892,
+   "latenz_s": 2.6
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "sparte",
+   "quelle": "anlagen.SPARTE",
+   "quelle_im_katalog": true,
+   "transformation": "Code 01 in Strom und 02 in Gas überführen.",
+   "begruendung": "Die Spalte enthält ausdrücklich die Energieart der Versorgung und deren Codierung für Strom und Gas. Sie ist damit die direkte Quelle für die Sparte der Marktlokation.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "anlagen.SPARTE",
+     "score": 12.48
+    },
+    {
+     "id": "ablesungen.ZSTAND",
+     "score": 3.7
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 2.64
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 2.44
+    },
+    {
+     "id": "anlagen.JVERBR",
+     "score": 2.04
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 383,
+   "tokens_aus": 78,
+   "kosten_usd": 0.001702,
+   "latenz_s": 1.53
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "lieferbeginn",
+   "quelle": "anlagen.LIEFBEG",
+   "quelle_im_katalog": true,
+   "transformation": "Datumswert als erster Liefertag übernehmen; ggf. in das Zielformat konvertieren.",
+   "begruendung": "Die Spalte ist ausdrücklich als Lieferbeginn bzw. erster Tag der Belieferung der Marktlokation beschrieben. Sie entspricht damit direkt dem Zielfeld lieferbeginn.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 10.8
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 4.09
+    },
+    {
+     "id": "anlagen.ANLAGE",
+     "score": 3.91
+    },
+    {
+     "id": "anlagen.LIEFEND",
+     "score": 3.48
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 386,
+   "tokens_aus": 86,
+   "kosten_usd": 0.001804,
+   "latenz_s": 1.92
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "lieferende",
+   "quelle": "anlagen.LIEFEND",
+   "quelle_im_katalog": true,
+   "transformation": "Datum übernehmen; bei 31.12.9999 Zielfeld leer/null setzen.",
+   "begruendung": "LIEFEND ist ausdrücklich der letzte Tag der Belieferung. Der Sentinelwert 31.12.9999 kennzeichnet eine unbefristete, noch laufende Belieferung.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "anlagen.LIEFEND",
+     "score": 8.45
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 7.87
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 5.7
+    },
+    {
+     "id": "anlagen.ANLAGE",
+     "score": 3.91
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 394,
+   "tokens_aus": 85,
+   "kosten_usd": 0.001808,
+   "latenz_s": 1.93
+  },
+  {
+   "entitaet": "marktlokation",
+   "feld": "jahresverbrauch_kwh",
+   "quelle": "anlagen.JVERBR",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umrechnung erforderlich; Wert als kWh/Jahr übernehmen.",
+   "begruendung": "JVERBR ist ausdrücklich als Jahresverbrauchsprognose in kWh pro Jahr beschrieben und dient als erwarteter Jahresverbrauch. Damit entspricht es direkt dem Zielfeld.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "anlagen.JVERBR",
+     "score": 12.32
+    },
+    {
+     "id": "ablesungen.ZSTAND",
+     "score": 3.92
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 2.8
+    },
+    {
+     "id": "ablesungen.ABL_GRUND",
+     "score": 2.54
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 2.44
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 402,
+   "tokens_aus": 79,
+   "kosten_usd": 0.001752,
+   "latenz_s": 1.63
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "zaehler_nr",
+   "quelle": "zaehler.ZAEHL_NR",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; gegebenenfalls als Zeichenkette mit führenden Nullen erhalten.",
+   "begruendung": "Die Spalte ist ausdrücklich als Zählernummer bzw. Gerätenummer des Messgeräts beschrieben und eindeutig.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 10.61
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 5.79
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 4.93
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 4.0
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 2.23
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 361,
+   "tokens_aus": 74,
+   "kosten_usd": 0.00161,
+   "latenz_s": 1.63
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "anlage_nr",
+   "quelle": "zaehler.ANLAGE",
+   "quelle_im_katalog": true,
+   "transformation": "Keine; Fremdschlüsselwert als anlage_nr übernehmen.",
+   "begruendung": "Das Feld zaehler.ANLAGE bezeichnet ausdrücklich die Anlage, in der der Zähler eingebaut ist, und referenziert die Anlagennummer des Lieferverhältnisses.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 8.03
+    },
+    {
+     "id": "anlagen.ANLAGE",
+     "score": 4.16
+    },
+    {
+     "id": "anlagen.LIEFBEG",
+     "score": 3.98
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 3.96
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 3.51
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 339,
+   "tokens_aus": 82,
+   "kosten_usd": 0.001662,
+   "latenz_s": 1.99
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "obis",
+   "quelle": "zaehler.OBIS",
+   "quelle_im_katalog": true,
+   "transformation": "Keine; OBIS-Kennzahl direkt übernehmen.",
+   "begruendung": "Die Quellspalte ist ausdrücklich als OBIS-Kennzahl der Messgröße beschrieben und enthält die relevanten Kennzahlen für Strom und Gas.",
+   "konfidenz": 1.0,
+   "rag_quellen": [
+    {
+     "id": "zaehler.OBIS",
+     "score": 5.3
+    },
+    {
+     "id": "ablesungen.ZSTAND",
+     "score": 4.52
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 1.83
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 368,
+   "tokens_aus": 71,
+   "kosten_usd": 0.001588,
+   "latenz_s": 1.59
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "einbaudatum",
+   "quelle": "zaehler.EINBAU",
+   "quelle_im_katalog": true,
+   "transformation": "Keine; Datum direkt übernehmen.",
+   "begruendung": "Das Feld ist explizit als Einbaudatum des Zählers beschrieben und entspricht damit dem Zielfeld einbaudatum.",
+   "konfidenz": 1,
+   "rag_quellen": [
+    {
+     "id": "zaehler.EINBAU",
+     "score": 7.95
+    },
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 4.61
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 1.83
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 1.11
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 360,
+   "tokens_aus": 62,
+   "kosten_usd": 0.001464,
+   "latenz_s": 1.61
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "feld": "zaehler_nr",
+   "quelle": "ablesungen.ZAEHL_NR",
+   "quelle_im_katalog": true,
+   "transformation": "Keine; Wert als Zählernummer übernehmen.",
+   "begruendung": "Das Zielfeld beschreibt das Messgerät, an dem der konkrete Zählerstand abgelesen wurde. Die Spalte ablesungen.ZAEHL_NR ist genau diesem Ablesedatensatz zugeordnet und referenziert die Zählernummer.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 10.38
+    },
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 7.69
+    },
+    {
+     "id": "ablesungen.ABL_DAT",
+     "score": 5.03
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 4.93
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 4.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 322,
+   "tokens_aus": 91,
+   "kosten_usd": 0.001736,
+   "latenz_s": 2.04
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "feld": "ablesedatum",
+   "quelle": "ablesungen.ABL_DAT",
+   "quelle_im_katalog": true,
+   "transformation": "Keine; Datum direkt übernehmen.",
+   "begruendung": "Die Spalte ist ausdrücklich als Ablesedatum, also Tag der Zählerstandablesung, beschrieben.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "ablesungen.ABL_DAT",
+     "score": 7.13
+    },
+    {
+     "id": "ablesungen.ABL_GRUND",
+     "score": 4.49
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 3.87
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "abschlaege.FAELLIG",
+     "score": 2.1
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 315,
+   "tokens_aus": 59,
+   "kosten_usd": 0.001338,
+   "latenz_s": 1.29
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "feld": "stand",
+   "quelle": "ablesungen.ZSTAND",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; Wert gegebenenfalls in das numerische Zielformat übernehmen.",
+   "begruendung": "ZSTAND ist ausdrücklich als abgelesener Zählerstand beziehungsweise Zählwerksstand beschrieben und entspricht damit direkt dem Zielfeld stand.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "ablesungen.ZSTAND",
+     "score": 4.68
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 4.13
+    },
+    {
+     "id": "ablesungen.ABL_DAT",
+     "score": 2.51
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 327,
+   "tokens_aus": 79,
+   "kosten_usd": 0.001602,
+   "latenz_s": 2.0
+  },
+  {
+   "entitaet": "zaehlerstand",
+   "feld": "ablesegrund",
+   "quelle": "ablesungen.ABL_GRUND",
+   "quelle_im_katalog": true,
+   "transformation": "Codewert 01/02/03 gemäß Zielwerteliste für den Ablesegrund übernehmen bzw. auf entsprechende Zielcodes mappen.",
+   "begruendung": "Die Spalte ist ausdrücklich als Ablesegrund beschrieben und enthält Anlasscodes für Turnusablesung, Einzug und Auszug.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "ablesungen.ABL_DAT",
+     "score": 5.13
+    },
+    {
+     "id": "ablesungen.ABL_GRUND",
+     "score": 4.49
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 3.87
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 318,
+   "tokens_aus": 88,
+   "kosten_usd": 0.001692,
+   "latenz_s": 2.4
+  },
+  {
+   "entitaet": "abschlag",
+   "feld": "vk_nr",
+   "quelle": "abschlaege.VK_NR",
+   "quelle_im_katalog": true,
+   "transformation": "Keine fachliche Umwandlung; Vertragskontonummer übernehmen und Zielformat validieren.",
+   "begruendung": "Die Spalte ist ausdrücklich das Vertragskonto, zu dem der Abschlag gehört. Sie entspricht damit direkt dem Zielfeld vk_nr der Entität abschlag.",
+   "konfidenz": 1.0,
+   "rag_quellen": [
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 10.9
+    },
+    {
+     "id": "anlagen.VK_NR",
+     "score": 5.38
+    },
+    {
+     "id": "vertragskonten.GP_NR",
+     "score": 4.45
+    },
+    {
+     "id": "vertragskonten.VK_NR",
+     "score": 3.81
+    },
+    {
+     "id": "abschlaege.ABSCHL_BTR",
+     "score": 3.34
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 336,
+   "tokens_aus": 81,
+   "kosten_usd": 0.001644,
+   "latenz_s": 1.8
+  },
+  {
+   "entitaet": "abschlag",
+   "feld": "betrag_eur",
+   "quelle": "abschlaege.ABSCHL_BTR",
+   "quelle_im_katalog": true,
+   "transformation": "Dezimalkomma in numerischen Euro-Dezimalwert umwandeln, z. B. „128,00“ zu 128.00.",
+   "begruendung": "Die Spalte enthält ausdrücklich den monatlichen Abschlagsbetrag in Euro brutto und entspricht damit direkt dem Zielfeld für die monatliche Vorauszahlung.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "abschlaege.ABSCHL_BTR",
+     "score": 9.7
+    },
+    {
+     "id": "abschlaege.FAELLIG",
+     "score": 3.17
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 2.88
+    },
+    {
+     "id": "anlagen.JVERBR",
+     "score": 2.04
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 340,
+   "tokens_aus": 96,
+   "kosten_usd": 0.001832,
+   "latenz_s": 2.33
+  },
+  {
+   "entitaet": "abschlag",
+   "feld": "faellig_am",
+   "quelle": "abschlaege.FAELLIG",
+   "quelle_im_katalog": true,
+   "transformation": "Datumswert in das Zielformat für faellig_am übernehmen.",
+   "begruendung": "Die Spalte ist ausdrücklich als Fälligkeitsdatum des Abschlags beschrieben und entspricht damit direkt dem Fälligkeitstag der Vorauszahlung.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "abschlaege.FAELLIG",
+     "score": 11.75
+    },
+    {
+     "id": "abschlaege.ABSCHL_BTR",
+     "score": 3.34
+    },
+    {
+     "id": "abschlaege.VK_NR",
+     "score": 2.88
+    },
+    {
+     "id": "anlagen.JVERBR",
+     "score": 2.04
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 340,
+   "tokens_aus": 74,
+   "kosten_usd": 0.001568,
+   "latenz_s": 1.86
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "email",
+   "quelle": null,
+   "quelle_im_katalog": true,
+   "transformation": "Keine",
+   "begruendung": "In den gelieferten Katalogeinträgen ist keine Spalte für eine E-Mail-Adresse enthalten. Die vorhandenen Felder beschreiben Zahlungsdaten, Identifikatoren oder den Nachnamen.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 4.8
+    },
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.54
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 1.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 1.24
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 403,
+   "tokens_aus": 67,
+   "kosten_usd": 0.00161,
+   "latenz_s": 1.9
+  },
+  {
+   "entitaet": "kunde",
+   "feld": "geburtsdatum",
+   "quelle": null,
+   "quelle_im_katalog": true,
+   "transformation": "Keine möglich",
+   "begruendung": "Keiner der gelieferten Katalogeinträge enthält ein Geburtsdatum oder ein daraus zuverlässig ableitbares Datum. Eine Ableitung aus Kundennummer, Name, Zahlungsdaten oder MaLo-ID wäre fachlich nicht zulässig.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "vertragskonten.IBAN",
+     "score": 3.54
+    },
+    {
+     "id": "vertragskonten.ZAHLWEG",
+     "score": 1.88
+    },
+    {
+     "id": "geschaeftspartner.GP_NR",
+     "score": 1.81
+    },
+    {
+     "id": "anlagen.MALO_ID",
+     "score": 1.24
+    },
+    {
+     "id": "geschaeftspartner.NAME1",
+     "score": 0.0
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 405,
+   "tokens_aus": 76,
+   "kosten_usd": 0.001722,
+   "latenz_s": 1.97
+  },
+  {
+   "entitaet": "zaehler",
+   "feld": "messstellenbetreiber",
+   "quelle": null,
+   "quelle_im_katalog": true,
+   "transformation": "Keine",
+   "begruendung": "Keiner der gelieferten Katalogeinträge enthält Angaben zum Unternehmen, das das Messgerät betreibt. Zählernummer, Einbaudatum, Anlage und OBIS-Kennzahl sind dafür keine belastbare Quelle.",
+   "konfidenz": 0.99,
+   "rag_quellen": [
+    {
+     "id": "zaehler.ZAEHL_NR",
+     "score": 4.61
+    },
+    {
+     "id": "zaehler.EINBAU",
+     "score": 2.46
+    },
+    {
+     "id": "zaehler.ANLAGE",
+     "score": 2.0
+    },
+    {
+     "id": "ablesungen.ZAEHL_NR",
+     "score": 1.83
+    },
+    {
+     "id": "zaehler.OBIS",
+     "score": 1.11
+    }
+   ],
+   "modell": "gpt-5.6-terra",
+   "tokens_ein": 362,
+   "tokens_aus": 72,
+   "kosten_usd": 0.001588,
+   "latenz_s": 1.46
+  }
+ ]
+}

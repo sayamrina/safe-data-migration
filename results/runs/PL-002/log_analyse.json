@@ -332,156 +332,120 @@
  ],
  "ursachen": [
   {
-   "titel": "Datumsformat TT.MM.JJ in ABL_DAT automatisch umgewandelt",
+   "titel": "[ERROR] Pflichtfelder PSTLZ, NAME1, OBIS und ABSCHL_BTR sind leer",
    "gruppen": [
-    "G01"
+    "G02",
+    "G03",
+    "G10",
+    "G18"
    ],
-   "erklaerung": "Datum im Format TT.MM.JJ in Spalte ABL_DAT der Tabelle ablesungen erkannt und automatisch in ISO-Format JJJJ-MM-TT umgewandelt.",
-   "empfehlung": "Mapping-Modell behält automatische Umwandlung von TT.MM.JJ nach JJJJ-MM-TT bei.",
+   "erklaerung": "30 Datensätze wurden wegen leerer Pflichtfelder abgelehnt. Dadurch entstanden 497 Folgefehler: PSTLZ 243, NAME1 221 und OBIS 33.",
+   "empfehlung": "Die Datenverantwortlichen des Altsystems müssen PSTLZ, NAME1, OBIS und ABSCHL_BTR vollständig befüllen und vor der Migration validieren.",
+   "prioritaet": "hoch",
+   "anzahl": 527
+  },
+  {
+   "titel": "[INFO] Datumsformate in ABL_DAT und LIEFBEG automatisch umgewandelt",
+   "gruppen": [
+    "G01",
+    "G05",
+    "G09"
+   ],
+   "erklaerung": "440 Datumswerte wurden vom Mapping-Modell automatisch normalisiert: ABL_DAT aus TT.MM.JJ und JJJJ-MM-TT sowie LIEFBEG aus JJJJ-MM-TT. Es entstanden keine Folgefehler.",
+   "empfehlung": "Keine Korrektur erforderlich. Das Mapping-Modell soll die Umwandlung in das Zielformat JJJJ-MM-TT beibehalten; das Altsystem sollte langfristig einheitliche ISO-Daten liefern.",
    "prioritaet": "niedrig",
-   "anzahl": 300
+   "anzahl": 460
   },
   {
-   "titel": "Pflichtfeld PLZ in geschaeftspartner fehlt",
-   "gruppen": [
-    "G02"
-   ],
-   "erklaerung": "Das Pflichtfeld PSTLZ (Postleitzahl) ist leer, daher wurden 300 Datensätze und 243 Folgefehler abgelehnt.",
-   "empfehlung": "Altsystem: PLZ für alle Geschäftspartner pflegen; Datenqualität verbessern. Alternativ Mapping-Regel prüfen, ob Standardwert zulässig ist.",
-   "prioritaet": "hoch",
-   "anzahl": 253
-  },
-  {
-   "titel": "Pflichtfeld NAME1 (Nachname) in geschaeftspartner fehlt",
-   "gruppen": [
-    "G03"
-   ],
-   "erklaerung": "Das Pflichtfeld NAME1 ist leer, 10 Datensätze mit 221 Folgefehlern wurden abgelehnt.",
-   "empfehlung": "Altsystem: Nachnamen für alle Geschäftspartner erfassen und korrigieren.",
-   "prioritaet": "hoch",
-   "anzahl": 231
-  },
-  {
-   "titel": "MaLo-ID in anlagen hat falsche Prüfziffer oder Aufbau",
+   "titel": "[ERROR] Ungültiger Aufbau oder Prüfziffer in MALO_ID",
    "gruppen": [
     "G04"
    ],
-   "erklaerung": "25 Datensätze mit fehlerhafter MaLo-ID wurden abgelehnt, 164 Folgefehler.",
-   "empfehlung": "Altsystem: MaLo-IDs prüfen und korrigieren, Prüfziffernvalidierung sicherstellen.",
+   "erklaerung": "25 MaLo-IDs entsprechen nicht dem erforderlichen Aufbau oder haben eine falsche Prüfziffer; 164 abhängige Datensätze wurden ebenfalls abgelehnt.",
+   "empfehlung": "Die Marktstammdatenverantwortlichen müssen die MALO_ID im Altsystem anhand des gültigen Formats und der Prüfziffer korrigieren. Keine automatische Ersetzung im Mapping-Modell.",
    "prioritaet": "hoch",
    "anzahl": 189
   },
   {
-   "titel": "Datumsformat JJJJ-MM-TT in ABL_DAT automatisch umgewandelt",
-   "gruppen": [
-    "G05",
-    "G09"
-   ],
-   "erklaerung": "Datum im Format JJJJ-MM-TT in Spalten ABL_DAT (ablesungen) und LIEFBEG (anlagen) erkannt und bestätigt, keine Fehler.",
-   "empfehlung": "Mapping-Modell behält automatische Umwandlung bei, keine Änderung nötig.",
-   "prioritaet": "niedrig",
-   "anzahl": 160
-  },
-  {
-   "titel": "Lieferzeitraum in anlagen überschneidet sich",
+   "titel": "[ERROR] Überlappende Lieferzeiträume in LIEFBEG",
    "gruppen": [
     "G06"
    ],
-   "erklaerung": "Lieferbeginn liegt vor Lieferende einer anderen Anlage, 15 Datensätze mit 104 Folgefehlern abgelehnt.",
-   "empfehlung": "Altsystem: Lieferzeiträume bereinigen, Überschneidungen vermeiden.",
-   "prioritaet": "mittel",
+   "erklaerung": "Bei 25 Anlagen liegt der Lieferbeginn vor dem Lieferende eines bereits vorhandenen Zeitraums; 104 Folgefehler traten auf.",
+   "empfehlung": "Die Anlagen- und Vertragsdaten im Altsystem müssen fachlich bereinigt werden, sodass Lieferbeginn und Lieferende je MaLo chronologisch und nicht überlappend sind.",
+   "prioritaet": "hoch",
    "anzahl": 119
   },
   {
-   "titel": "Umlaute in STRAS und NAME1 automatisch repariert",
+   "titel": "[INFO] Fehlerhafte Zeichencodierung in STRAS und NAME1 automatisch repariert",
    "gruppen": [
     "G07",
     "G14"
    ],
-   "erklaerung": "Umlaute in Adress- und Namensfeldern wurden korrigiert (z.B. 'BrÃ¼ckenstraÃe' → 'Brückenstraße').",
-   "empfehlung": "Mapping-Modell behält automatische Umlautkorrektur bei.",
+   "erklaerung": "60 Texte mit fehlerhaft dargestellten Umlauten wurden automatisch korrigiert; es entstanden keine Folgefehler.",
+   "empfehlung": "Keine Korrektur erforderlich. Die UTF-8-Reparaturregel im Mapping-Modell soll beibehalten werden. Zusätzlich sollte das Altsystem auf konsistente UTF-8-Codierung umgestellt werden.",
    "prioritaet": "niedrig",
    "anzahl": 60
   },
   {
-   "titel": "Dublette in geschaeftspartner erkannt",
+   "titel": "[ERROR] Dublette in NAME1",
    "gruppen": [
     "G08"
    ],
-   "erklaerung": "40 Datensätze mit 100% Ähnlichkeit wurden als Dubletten markiert und abgelehnt.",
-   "empfehlung": "Altsystem: Dubletten bereinigen, Dublettenprüfung vor Migration verbessern.",
-   "prioritaet": "mittel",
+   "erklaerung": "40 Geschäftspartner wurden wegen eines 100-prozentigen Dublettenverdachts nicht übernommen.",
+   "empfehlung": "Die Fachverantwortlichen müssen die Dubletten im Altsystem zusammenführen oder fachlich als getrennte Geschäftspartner kennzeichnen; anschließend ist die Zuordnung im Mapping zu prüfen.",
+   "prioritaet": "hoch",
    "anzahl": 40
   },
   {
-   "titel": "Pflichtfeld OBIS in zaehler fehlt",
-   "gruppen": [
-    "G10"
-   ],
-   "erklaerung": "OBIS-Code ist Pflichtfeld, 5 Datensätze mit 33 Folgefehlern wurden abgelehnt.",
-   "empfehlung": "Altsystem: OBIS-Codes für alle Zähler ergänzen.",
-   "prioritaet": "hoch",
-   "anzahl": 38
-  },
-  {
-   "titel": "Warnung: Rückläufiger Zählerstand in ablesungen",
+   "titel": "[WARNING] Rückläufiger Zählerstand in ZSTAND",
    "gruppen": [
     "G11"
    ],
-   "erklaerung": "Zählerstand ist kleiner als vorheriger, 29 Datensätze übernommen und markiert.",
-   "empfehlung": "Altsystem: Zählerstände prüfen, fehlerhafte Werte korrigieren oder im Mapping Regeln für Plausibilitätsprüfung anpassen.",
+   "erklaerung": "29 Ablesungen wurden übernommen, aber wegen eines gegenüber der vorherigen Ablesung kleineren Zählerstands markiert.",
+   "empfehlung": "Die Ablesedaten im Altsystem müssen fachlich geprüft und falsche ZSTAND-Werte korrigiert werden. Nur bei bestätigten Zählerwechseln sollte das Mapping eine Wechselregel berücksichtigen.",
    "prioritaet": "mittel",
    "anzahl": 29
   },
   {
-   "titel": "Warnung: IBAN-Prüfsumme falsch in vertragskonten",
+   "titel": "[WARNING] Ungültige IBAN-Prüfsumme in IBAN",
    "gruppen": [
     "G12"
    ],
-   "erklaerung": "25 IBANs mit falscher Prüfsumme übernommen und markiert.",
-   "empfehlung": "Altsystem: IBANs validieren und korrigieren.",
+   "erklaerung": "25 Vertragskonten wurden trotz fehlerhafter IBAN-Prüfsumme übernommen und markiert.",
+   "empfehlung": "Die IBAN muss durch die Finanzdatenverantwortlichen im Altsystem anhand der Bankverbindung korrigiert und vor der Migration validiert werden.",
    "prioritaet": "mittel",
    "anzahl": 25
   },
   {
-   "titel": "Warnung: Unplausibler Abschlagsbetrag in abschlaege",
+   "titel": "[WARNING] Unplausibler Abschlagsbetrag in ABSCHL_BTR",
    "gruppen": [
     "G13"
    ],
-   "erklaerung": "Abschläge weichen stark vom erwarteten Wert ab, 25 Datensätze übernommen und markiert.",
-   "empfehlung": "Altsystem: Abschlagsbeträge prüfen und ggf. korrigieren.",
+   "erklaerung": "25 Abschlagsbeträge wurden übernommen, liegen aber deutlich außerhalb des erwarteten Jahresbetrags.",
+   "empfehlung": "Die Fachabteilung muss ABSCHL_BTR und die zugrunde liegenden Verbrauchs- oder Tarifdaten im Altsystem prüfen und korrigieren; die Plausibilitätsregel im Mapping bleibt bestehen.",
    "prioritaet": "mittel",
    "anzahl": 25
   },
   {
-   "titel": "Referenz fehlt in vertragskonten, zaehler oder ablesungen",
+   "titel": "[ERROR] Fehlende Referenzen in GP_NR, ANLAGE und ZAEHL_NR",
    "gruppen": [
     "G15",
     "G16",
     "G17"
    ],
-   "erklaerung": "Verweise auf Kunden, Anlagen oder Zähler fehlen, 24 Datensätze abgelehnt.",
-   "empfehlung": "Altsystem: Referenzen prüfen und vervollständigen, Datenintegrität sicherstellen.",
+   "erklaerung": "Je 8 Datensätze verweisen auf nicht vorhandene Geschäftspartner, Anlagen oder Zähler. Es entstanden keine zusätzlichen Folgefehler.",
+   "empfehlung": "Die Datenverantwortlichen des Altsystems müssen die referenzierten Stammdatensätze anlegen oder die Fremdschlüssel GP_NR, ANLAGE und ZAEHL_NR auf gültige Zielobjekte korrigieren.",
    "prioritaet": "hoch",
    "anzahl": 24
-  },
-  {
-   "titel": "Pflichtfeld ABSCHL_BTR in abschlaege fehlt",
-   "gruppen": [
-    "G18"
-   ],
-   "erklaerung": "Betrag der Abschläge fehlt, 5 Datensätze wurden abgelehnt.",
-   "empfehlung": "Altsystem: Abschlagsbeträge pflegen.",
-   "prioritaet": "hoch",
-   "anzahl": 5
   }
  ],
  "nicht_zugeordnet": [],
  "llm": {
-  "modell": "gpt-4.1-mini",
-  "tokens_ein": 1280,
-  "tokens_aus": 1427,
-  "kosten_usd": 0.002795,
-  "latenz_s": 19.52
+  "modell": "gpt-5.6-luna",
+  "tokens_ein": 1279,
+  "tokens_aus": 1971,
+  "kosten_usd": 0.002621,
+  "latenz_s": 20.6
  }
 }
