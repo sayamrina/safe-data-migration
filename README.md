@@ -1,6 +1,7 @@
 # SDM – Safe Data Migration
 
-**Live app:** https://safe-data-migration.streamlit.app
+**Live app:** https://safe-data-migration.streamlit.app\
+**Project page:** https://sayamrina.github.io/safe-data-migration/
 
 The interface switches between German and English (`?lang=en`).
 

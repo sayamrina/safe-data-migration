@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Safe Data Migration</title>
+<meta name="description" content="A test bench for migrating a utility's master data: profile the legacy export, map it with a declarative model, check every record with fixed rules, reconcile each trial run and use AI only for mapping suggestions and log summaries.">
+<link rel="canonical" href="https://sayamrina.github.io/safe-data-migration/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Safe Data Migration (SDM)">
+<meta property="og:description" content="Trial runs on 47,509 synthetic utility records: 733 of 734 planted errors found, every rejected record listed with a reason, source and target reconciled.">
+<meta property="og:url" content="https://sayamrina.github.io/safe-data-migration/">
+<meta property="og:image" content="https://sayamrina.github.io/safe-data-migration/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f3538">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SDM – Safe Data Migration",
+  "alternateName": "Safe Data Migration",
+  "url": "https://sayamrina.github.io/safe-data-migration/",
+  "sameAs": ["https://safe-data-migration.streamlit.app", "https://github.com/sayamrina/safe-data-migration"],
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "description": "A migration test bench for utility master data with a declarative mapping model, rule-based checks, reconciliation, test protocols, AI mapping suggestions with BM25 retrieval and AI log analysis. All data is synthetic.",
+  "image": "https://sayamrina.github.io/safe-data-migration/img/og.jpg",
+  "programmingLanguage": "Python",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "author": { "@type": "Person", "@id": "https://sayamrina.github.io/#person", "name": "Amrina", "url": "https://sayamrina.github.io/" }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light dark;
+  --plate: #2f3538;
+  --plate-2: #3a4145;
+  --plate-line: #4b5458;
+  --on: #eef0ee;
+  --on-muted: #aeb7b9;
+  --drum: #151718;
+  --digit: #f4f3ee;
+  --page: #f3f4f2;
+  --sheet: #ffffff;
+  --cabinet: #e3e6e4;
+  --rule: #cbd1ce;
+  --ink: #1e2427;
+  --muted: #5b6569;
+  --red: #b3261e;
+  --red-text: #b3261e;
+  --red-tint: #f7e4e2;
+  --ok: #2c7548;
+  --warn: #9a6a00;
+  --link: #1f5f86;
+  --ai: #6a4c93;
+  --ai-tint: #efeaf6;
+  --sans: "Barlow", system-ui, sans-serif;
+  --cond: "Barlow Semi Condensed", "Barlow", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #1b1f21;
+    --sheet: #232a2d;
+    --cabinet: #2c3336;
+    --rule: #3c4549;
+    --ink: #e7eae8;
+    --muted: #a3adb0;
+    --red-text: #f08a82;
+    --red-tint: #3d2422;
+    --ok: #7cc597;
+    --warn: #e2b34a;
+    --link: #8cc6ea;
+    --ai: #c3a8ec;
+    --ai-tint: #2d2738;
+    --plate: #2a3033;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 64px; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); font-size-adjust: from-font; }
+h1, h2, h3, h4 { font-family: var(--cond); font-weight: 600; line-height: 1.12; margin: 0; text-wrap: balance; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--link); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.prose { max-width: 42rem; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; background: var(--cabinet); padding: 1px 5px; border-radius: 3px; }
+
+/* top bar and banner */
+.top { background: var(--plate); color: var(--on); position: sticky; top: 0; z-index: 10; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; }
+.top .name { font: 700 1.15rem/1 var(--cond); color: var(--on); text-decoration: none; white-space: nowrap; }
+.top nav { display: flex; gap: 18px; flex-wrap: wrap; justify-content: flex-end; }
+.top nav a { color: var(--on-muted); text-decoration: none; font: 500 .98rem/1 var(--cond); padding: 6px 0; }
+.top nav a:hover { color: var(--on); }
+.banner { background: var(--plate-2); color: var(--on-muted); font-size: .88rem; line-height: 1.4; border-bottom: 1px solid var(--plate-line); }
+.banner .wrap { padding-top: 8px; padding-bottom: 8px; }
+.banner a { color: var(--on); }
+
+/* hero: the meter plate */
+.hero { background: var(--plate); color: var(--on); padding: 44px 0 40px; position: relative; }
+.hero .wrap { position: relative; }
+.hero .wrap::before, .hero .wrap::after { content: ""; position: absolute; top: -26px; width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #7d878b, #3a4145); }
+.hero .wrap::before { left: 8px; } .hero .wrap::after { right: 8px; }
+.hero .tag { font: 600 1.05rem/1 var(--cond); color: var(--on-muted); margin: 0 0 10px; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 4.4rem); font-weight: 700; letter-spacing: -.01em; margin-bottom: 16px; }
+.hero .lead { font-size: 1.2rem; line-height: 1.5; max-width: 40rem; margin-bottom: 10px; }
+.hero .syn { color: var(--on-muted); max-width: 40rem; font-size: .98rem; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 34px; }
+.btn { display: inline-block; font: 600 1rem/1 var(--cond); padding: 12px 18px; border-radius: 4px; text-decoration: none; border: 1px solid var(--plate-line); color: var(--on); }
+.btn.solid { background: var(--on); color: var(--plate); border-color: var(--on); }
+.btn:hover { border-color: var(--on); }
+.registers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; border-top: 1px solid var(--plate-line); padding-top: 22px; }
+.reg .label { font-size: .9rem; color: var(--on-muted); line-height: 1.3; min-height: 2.4em; margin-bottom: 8px; }
+.reg .unit { font-size: .85rem; color: var(--on-muted); margin-top: 7px; }
+.drums { display: inline-flex; gap: 2px; padding: 4px; background: #0c0d0e; border-radius: 4px; box-shadow: inset 0 1px 3px rgba(0,0,0,.6); }
+.drums i { font-style: normal; font: 600 1.7rem/1 var(--cond); width: 1.05em; padding: 7px 0 6px; text-align: center; color: var(--digit); font-variant-numeric: tabular-nums;
+  background: linear-gradient(#2b2e30 0%, var(--drum) 22%, var(--drum) 78%, #2b2e30 100%); border-radius: 2px; }
+.drums i.z { color: #6f7578; }
+.drums.red i { background: linear-gradient(#d24b42 0%, #b3261e 22%, #b3261e 78%, #8a1c16 100%); color: #fff; }
+.drums.red i.z { color: #f1b3ae; }
+@media (prefers-reduced-motion: no-preference) {
+  .drums i { animation: roll .7s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--d) * 70ms); }
+  @keyframes roll { from { transform: translateY(-40%); opacity: 0; } to { transform: none; opacity: 1; } }
+}
+
+/* sections */
+main section { padding: 64px 0 8px; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.5rem); margin-bottom: 18px; }
+h3 { font-size: 1.45rem; margin-bottom: 8px; }
+.sub { color: var(--muted); }
+
+/* pipeline diagram */
+.diagram { background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; padding: 20px; margin: 26px 0 10px; }
+.diagram svg { display: block; width: 100%; height: auto; }
+.diagram .narrow { display: none; }
+@media (max-width: 720px) { .diagram .wide { display: none; } .diagram .narrow { display: block; } .diagram { padding: 12px 6px; } }
+.d-box { fill: var(--sheet); stroke: var(--ink); stroke-width: 1.5; }
+.d-ai { fill: var(--ai-tint); stroke: var(--ai); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.d-red { fill: var(--red-tint); stroke: var(--red-text); stroke-width: 1.5; }
+.d-person { fill: var(--cabinet); stroke: var(--muted); stroke-width: 1.2; }
+.d-line { stroke: var(--ink); stroke-width: 1.5; fill: none; }
+.d-line-ai { stroke: var(--ai); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+.d-line-red { stroke: var(--red-text); stroke-width: 1.5; fill: none; }
+.d-head { fill: var(--ink); } .d-head-ai { fill: var(--ai); } .d-head-red { fill: var(--red-text); }
+.d-num { fill: var(--ink); } .d-num-t { fill: var(--page); font: 600 14px var(--cond); }
+.d-t { fill: var(--ink); font: 600 16px var(--cond); }
+.d-s { fill: var(--muted); font: 400 13px var(--sans); }
+.d-t-ai { fill: var(--ai); font: 600 16px var(--cond); }
+.d-t-red { fill: var(--red-text); font: 600 16px var(--cond); }
+.d-tag { fill: var(--ai); font: 600 12px var(--cond); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .9rem; color: var(--muted); margin: 4px 0 0; padding: 0; list-style: none; }
+.legend span { display: inline-block; width: 22px; height: 12px; vertical-align: -1px; margin-right: 7px; border-radius: 2px; }
+.legend .k-code { border: 1.5px solid var(--ink); background: var(--sheet); }
+.legend .k-ai { border: 1.5px dashed var(--ai); background: var(--ai-tint); }
+.legend .k-red { border: 1.5px solid var(--red-text); background: var(--red-tint); }
+.legend .k-person { border: 1.2px solid var(--muted); background: var(--cabinet); }
+
+/* tab walkthrough */
+.tabs-list { list-style: none; margin: 30px 0 0; padding: 0; counter-reset: tab; }
+.tab { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px; padding: 34px 0; border-top: 2px solid var(--ink); }
+.tab h3 { display: flex; align-items: baseline; gap: 12px; }
+.tab h3 .tn { font: 700 1rem/1 var(--cond); color: var(--page); background: var(--ink); border-radius: 3px; padding: 4px 8px; }
+.tab dl { margin: 14px 0 0; }
+.tab dt { font: 600 1.02rem/1.3 var(--cond); color: var(--muted); margin-top: 12px; }
+.tab dd { margin: 2px 0 0; }
+.tab figure { margin: 0; }
+.tab img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 4px; background: #f3f4f2; }
+.tab figcaption { font-size: .88rem; color: var(--muted); margin-top: 8px; }
+@media (max-width: 860px) { .tab { grid-template-columns: minmax(0, 1fr); gap: 18px; } }
+
+/* AI or rules */
+.split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin-top: 20px; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--sheet); }
+.split > div { padding: 22px 24px; }
+.split > div + div { border-left: 1px solid var(--rule); }
+.split h3 { font-size: 1.3rem; }
+.split .ai-h { color: var(--ai); }
+.split ul { margin: 8px 0 0; padding-left: 1.1em; }
+.split li { margin-bottom: 6px; }
+@media (max-width: 720px) { .split { grid-template-columns: minmax(0, 1fr); } .split > div + div { border-left: 0; border-top: 1px solid var(--rule); } }
+
+/* tables */
+.tbl { overflow-x: auto; max-width: 100%; margin: 14px 0 26px; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; font-variant-numeric: tabular-nums; }
+caption { text-align: left; font: 600 1.1rem/1.3 var(--cond); padding: 12px 12px 8px; caption-side: top; }
+th, td { padding: 7px 12px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+thead th { font: 600 .95rem/1.25 var(--cond); color: var(--muted); background: var(--cabinet); white-space: nowrap; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+tbody tr:last-child td, tbody tr:last-child th { border-bottom: 0; }
+tr.total td, tr.total th { font-weight: 600; border-top: 2px solid var(--ink); }
+.low { color: var(--red-text); font-weight: 600; }
+.okc { color: var(--ok); font-weight: 600; }
+tbody th { font-weight: 400; min-width: 9.5rem; }
+
+/* reconciliation */
+.recon { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 18px 0 26px; }
+.run { background: var(--sheet); border: 1px solid var(--rule); border-left: 5px solid var(--ok); padding: 16px 18px; border-radius: 0 4px 4px 0; }
+.run.bad { border-left-color: var(--red); }
+.run h4 { font-size: 1.2rem; margin-bottom: 6px; }
+.run p { margin: 0 0 6px; }
+.run .eq { font: 500 1.05rem/1.4 var(--cond); font-variant-numeric: tabular-nums; }
+@media (max-width: 720px) { .recon { grid-template-columns: minmax(0, 1fr); } }
+
+/* causes */
+.causes { list-style: none; margin: 14px 0 0; padding: 0; max-width: 46rem; }
+.causes li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: 14px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.causes b { font: 600 1.6rem/1 var(--cond); text-align: right; font-variant-numeric: tabular-nums; }
+.causes .lvl { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+.lvl.e { background: var(--red); } .lvl.w { background: var(--warn); } .lvl.i { background: var(--ok); }
+
+/* decisions, limits */
+.adr { list-style: none; padding: 0; margin: 10px 0 0; max-width: 46rem; }
+.adr li { padding: 12px 0; border-top: 1px solid var(--rule); }
+.adr a { font: 600 1.15rem/1.3 var(--cond); }
+.adr p { margin: 4px 0 0; color: var(--muted); }
+.limits { max-width: 46rem; padding-left: 1.1em; }
+.limits li { margin-bottom: 10px; }
+pre { background: var(--plate); color: var(--on); padding: 18px 20px; border-radius: 6px; overflow-x: auto; font: 400 .9rem/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; margin: 16px 0; max-width: 100%; }
+pre .c { color: var(--on-muted); }
+
+footer { margin-top: 80px; background: var(--plate); color: var(--on-muted); padding: 34px 0 40px; font-size: .92rem; }
+footer p { max-width: 46rem; }
+footer a { color: var(--on); }
+
+@media (max-width: 720px) {
+  .wrap { padding: 0 16px; }
+  .top nav .hide-s { display: none; }
+  .top nav { gap: 14px; }
+  .hero { padding: 36px 0 30px; }
+  .hero .lead { font-size: 1.08rem; }
+  .registers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+  .drums i { font-size: 1.3rem; }
+  main section { padding-top: 48px; }
+  th, td { padding: 6px 9px; }
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a class="name" href="#top">SDM</a>
+    <nav aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#results">Results</a>
+      <a href="#decisions" class="hide-s">Decisions</a>
+      <a href="https://github.com/sayamrina/safe-data-migration" class="hide-s">Code</a>
+    </nav>
+  </div>
+</div>
+<div class="banner"><div class="wrap">This website was developed by Amrina as part of a portfolio. <a href="https://sayamrina.github.io/" target="_blank" rel="noopener">View the portfolio</a></div></div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Safe Data Migration</h1>
+    <p class="lead">A test bench for moving an energy utility's customer and meter data into a new system: it checks every record with fixed rules, lists each rejected record with a reason, and proves after each trial run that nothing went missing.</p>
+    <p class="syn">All data is synthetic and belongs to Stadtwerke Musterstadt, a utility that does not exist. I planted 734 errors on purpose and logged each one, so every run can be scored against a known answer.</p>
+    <div class="btns">
+      <a class="btn solid" href="https://safe-data-migration.streamlit.app" target="_blank" rel="noopener">Live app</a>
+      <a class="btn" href="https://safe-data-migration.streamlit.app/?lang=en" target="_blank" rel="noopener">Live app in English</a>
+      <a class="btn" href="https://github.com/sayamrina/safe-data-migration">Code</a>
+    </div>
+    <div class="registers">
+      <div class="reg"><div class="label">Records in the legacy export</div><span class="drums" role="img" aria-label="47,509"><i class="z" style="--d:0">0</i><i style="--d:1">4</i><i style="--d:2">7</i><i style="--d:3">5</i><i style="--d:4">0</i><i style="--d:5">9</i></span><div class="unit">6 tables</div></div>
+      <div class="reg"><div class="label">Migrated in trial run 2</div><span class="drums" role="img" aria-label="46,610"><i class="z" style="--d:0">0</i><i style="--d:1">4</i><i style="--d:2">6</i><i style="--d:3">6</i><i style="--d:4">1</i><i style="--d:5">0</i></span><div class="unit">Model 2.0</div></div>
+      <div class="reg"><div class="label">Rejected, each with a reason</div><span class="drums red" role="img" aria-label="899"><i class="z" style="--d:0">0</i><i class="z" style="--d:1">0</i><i class="z" style="--d:2">0</i><i style="--d:3">8</i><i style="--d:4">9</i><i style="--d:5">9</i></span><div class="unit">in the error list</div></div>
+      <div class="reg"><div class="label">Planted errors detected</div><span class="drums" role="img" aria-label="733"><i class="z" style="--d:0">0</i><i style="--d:1">7</i><i style="--d:2">3</i><i style="--d:3">3</i></span><div class="unit">of 734</div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="problem">
+  <div class="wrap"><div class="prose">
+    <h2>The problem</h2>
+    <p>When a municipal utility switches its billing software, it has to carry over years of master data: customers, contract accounts, market locations, meters, meter readings and monthly instalments. The old system exports this data with short legacy column names like <code>GP_NR</code>, <code>STRAS</code> or <code>ZSTAND</code>, and the data is dirty. Dates come in three formats, umlauts arrive broken, the same customer exists twice with a different spelling, and some meter readings go backwards.</p>
+    <p>If wrong data reaches the new system, customers get wrong bills. If a record drops out on the way, nobody notices until a bill is missing. So a migration has two jobs: catch the bad records, and show for every run that the numbers on both sides add up.</p>
+  </div></div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How this app works</h2>
+    <div class="prose">
+      <p>One trial run takes the legacy export through seven steps. Code does the checking and counting. A language model helps in two places where the problem is language: reading column descriptions to suggest a mapping, and turning 1,512 log lines into a short list of causes. A person approves the mapping before the pipeline uses it.</p>
+    </div>
+
+    <figure class="diagram" aria-labelledby="dcap">
+      <svg class="wide" viewBox="0 0 1000 720" role="img" aria-labelledby="dtitle ddesc">
+        <title id="dtitle">The SDM pipeline</title>
+        <desc id="ddesc">Seven steps from top to bottom: legacy export, profiling, mapping model, rule checks, load into SQLite, reconciliation, test protocol. AI mapping suggestions feed the mapping model after a person approves them. Rejected records go to an error list. The run log goes to an AI log analysis.</desc>
+        <defs>
+          <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="d-head"/></marker>
+          <marker id="ah-ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="d-head-ai"/></marker>
+          <marker id="ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="d-head-red"/></marker>
+        </defs>
+        <!-- spine connectors -->
+        <path class="d-line" d="M270 84 V114" marker-end="url(#ah)"/>
+        <path class="d-line" d="M270 180 V210" marker-end="url(#ah)"/>
+        <path class="d-line" d="M270 276 V306" marker-end="url(#ah)"/>
+        <path class="d-line" d="M270 372 V402" marker-end="url(#ah)"/>
+        <path class="d-line" d="M270 468 V498" marker-end="url(#ah)"/>
+        <path class="d-line" d="M270 564 V594" marker-end="url(#ah)"/>
+        <!-- spine boxes -->
+        <g>
+          <rect class="d-box" x="60" y="20" width="420" height="64" rx="4"/><circle class="d-num" cx="30" cy="52" r="14"/><text class="d-num-t" x="30" y="57" text-anchor="middle">1</text>
+          <text class="d-t" x="78" y="46">Legacy export</text><text class="d-s" x="78" y="68">6 CSV tables, 47,509 rows, legacy column names</text>
+        </g>
+        <g>
+          <rect class="d-box" x="60" y="116" width="420" height="64" rx="4"/><circle class="d-num" cx="30" cy="148" r="14"/><text class="d-num-t" x="30" y="153" text-anchor="middle">2</text>
+          <text class="d-t" x="78" y="142">Profiling</text><text class="d-s" x="78" y="164">empty values, value shapes, broken umlauts per column</text>
+        </g>
+        <g>
+          <rect class="d-box" x="60" y="212" width="420" height="64" rx="4"/><circle class="d-num" cx="30" cy="244" r="14"/><text class="d-num-t" x="30" y="249" text-anchor="middle">3</text>
+          <text class="d-t" x="78" y="238">Mapping model (YAML)</text><text class="d-s" x="78" y="260">target fields, conversions, rules; the pipeline reads only this</text>
+        </g>
+        <g>
+          <rect class="d-box" x="60" y="308" width="420" height="64" rx="4"/><circle class="d-num" cx="30" cy="340" r="14"/><text class="d-num-t" x="30" y="345" text-anchor="middle">4</text>
+          <text class="d-t" x="78" y="334">Rule checks</text><text class="d-s" x="78" y="356">MaLo check digit, IBAN, references, readings, duplicates</text>
+        </g>
+        <g>
+          <rect class="d-box" x="60" y="404" width="420" height="64" rx="4"/><circle class="d-num" cx="30" cy="436" r="14"/><text class="d-num-t" x="30" y="441" text-anchor="middle">5</text>
+          <text class="d-t" x="78" y="430">Load into the target database</text><text class="d-s" x="78" y="452">46,610 records loaded into SQLite</text>
+        </g>
+        <g>
+          <rect class="d-box" x="60" y="500" width="420" height="64" rx="4"/><circle class="d-num" cx="30" cy="532" r="14"/><text class="d-num-t" x="30" y="537" text-anchor="middle">6</text>
+          <text class="d-t" x="78" y="526">Reconciliation</text><text class="d-s" x="78" y="548">source = loaded + rejected, for counts and sums</text>
+        </g>
+        <g>
+          <rect class="d-box" x="60" y="596" width="420" height="64" rx="4"/><circle class="d-num" cx="30" cy="628" r="14"/><text class="d-num-t" x="30" y="633" text-anchor="middle">7</text>
+          <text class="d-t" x="78" y="622">Test protocol and quality report</text><text class="d-s" x="78" y="644">acceptance criteria, sign-off fields, HTML and PDF</text>
+        </g>
+        <!-- AI mapping suggestions -->
+        <rect class="d-ai" x="640" y="196" width="340" height="96" rx="4"/>
+        <text class="d-t-ai" x="656" y="222">AI mapping suggestions</text><text class="d-tag" x="964" y="222" text-anchor="end">AI</text>
+        <text class="d-s" x="656" y="246">BM25 finds 5 catalogue entries per field;</text>
+        <text class="d-s" x="656" y="266">the model picks a source column, gives a</text>
+        <text class="d-s" x="656" y="284">reason and a confidence</text>
+        <path class="d-line-ai" d="M640 244 H590" marker-end="url(#ah-ai)"/>
+        <rect class="d-person" x="494" y="222" width="94" height="44" rx="22"/>
+        <text class="d-t" x="541" y="242" text-anchor="middle" style="font-size:14px">a person</text>
+        <text class="d-s" x="541" y="258" text-anchor="middle" style="font-size:12px">approves</text>
+        <path class="d-line" d="M494 244 H484" marker-end="url(#ah)"/>
+        <!-- error list -->
+        <rect class="d-red" x="640" y="404" width="340" height="64" rx="4"/>
+        <text class="d-t-red" x="656" y="430">Error list: 899 rejected</text>
+        <text class="d-s" x="656" y="452">each record with rule, column, value, reason</text>
+        <path class="d-line-red" d="M480 372 C560 372 560 436 636 436" marker-end="url(#ah-red)"/>
+        <!-- log analysis -->
+        <rect class="d-ai" x="640" y="548" width="340" height="112" rx="4"/>
+        <text class="d-t-ai" x="656" y="574">AI log analysis</text><text class="d-tag" x="964" y="574" text-anchor="end">AI</text>
+        <text class="d-s" x="656" y="598">1,512 JSON log lines from the run;</text>
+        <text class="d-s" x="656" y="618">code groups them first (18 groups),</text>
+        <text class="d-s" x="656" y="638">then the model names 10 causes with advice</text>
+        <path class="d-line-ai" d="M480 330 H520 V604 H636" marker-end="url(#ah-ai)"/>
+        <text class="d-s" x="528" y="590" style="font-size:12px">run log</text>
+        <text class="d-s" x="60" y="700" style="font-size:12px">The red arrow leaves at step 4: a record that fails a rule never reaches the target. Reconciliation counts both sides.</text>
+      </svg>
+
+      <svg class="narrow" viewBox="0 0 360 868" role="img" aria-labelledby="ntitle ndesc">
+        <title id="ntitle">The SDM pipeline</title>
+        <desc id="ndesc">Seven steps from top to bottom: legacy export, profiling, mapping model, rule checks, load, reconciliation, test protocol. AI mapping suggestions are approved by a person before they reach the mapping model. Rejected records go to an error list. The run log goes to an AI log analysis.</desc>
+        <defs>
+          <marker id="nh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="d-head"/></marker>
+          <marker id="nh-ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="d-head-ai"/></marker>
+          <marker id="nh-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="d-head-red"/></marker>
+        </defs>
+        <!-- 1 -->
+        <rect class="d-box" x="34" y="8" width="320" height="58" rx="4"/><circle class="d-num" cx="16" cy="37" r="12"/><text class="d-num-t" x="16" y="42" text-anchor="middle">1</text>
+        <text class="d-t" x="46" y="31">Legacy export</text><text class="d-s" x="46" y="53">6 CSV tables, 47,509 rows</text>
+        <path class="d-line" d="M194 66 V88" marker-end="url(#nh)"/>
+        <!-- 2 -->
+        <rect class="d-box" x="34" y="90" width="320" height="58" rx="4"/><circle class="d-num" cx="16" cy="119" r="12"/><text class="d-num-t" x="16" y="124" text-anchor="middle">2</text>
+        <text class="d-t" x="46" y="113">Profiling</text><text class="d-s" x="46" y="135">empty values, value shapes, umlauts</text>
+        <!-- AI suggestions -->
+        <rect class="d-ai" x="34" y="172" width="320" height="78" rx="4"/>
+        <text class="d-t-ai" x="46" y="195">AI mapping suggestions</text><text class="d-tag" x="342" y="195" text-anchor="end">AI</text>
+        <text class="d-s" x="46" y="216">BM25 finds 5 catalogue entries per field;</text>
+        <text class="d-s" x="46" y="236">the model proposes a source column</text>
+        <path class="d-line-ai" d="M194 250 V268" marker-end="url(#nh-ai)"/>
+        <rect class="d-person" x="124" y="270" width="140" height="34" rx="17"/>
+        <text class="d-t" x="194" y="292" text-anchor="middle" style="font-size:14px">a person approves</text>
+        <path class="d-line" d="M194 304 V324" marker-end="url(#nh)"/>
+        <path class="d-line" d="M24 148 V340 H32" marker-end="url(#nh)"/>
+        <!-- 3 -->
+        <rect class="d-box" x="34" y="326" width="320" height="58" rx="4"/><circle class="d-num" cx="16" cy="355" r="12"/><text class="d-num-t" x="16" y="360" text-anchor="middle">3</text>
+        <text class="d-t" x="46" y="349">Mapping model (YAML)</text><text class="d-s" x="46" y="371">the pipeline reads only this model</text>
+        <path class="d-line" d="M194 384 V406" marker-end="url(#nh)"/>
+        <!-- 4 -->
+        <rect class="d-box" x="34" y="408" width="320" height="58" rx="4"/><circle class="d-num" cx="16" cy="437" r="12"/><text class="d-num-t" x="16" y="442" text-anchor="middle">4</text>
+        <text class="d-t" x="46" y="431">Rule checks</text><text class="d-s" x="46" y="453">MaLo, IBAN, references, readings</text>
+        <!-- error list -->
+        <path class="d-line-red" d="M300 466 V486" marker-end="url(#nh-red)"/>
+        <rect class="d-red" x="200" y="488" width="154" height="58" rx="4"/>
+        <text class="d-t-red" x="210" y="511">899 rejected</text><text class="d-s" x="210" y="533">error list, with reason</text>
+        <path class="d-line" d="M110 466 V486" marker-end="url(#nh)"/>
+        <!-- 5 -->
+        <rect class="d-box" x="34" y="488" width="156" height="58" rx="4"/><circle class="d-num" cx="16" cy="517" r="12"/><text class="d-num-t" x="16" y="522" text-anchor="middle">5</text>
+        <text class="d-t" x="46" y="511">Load</text><text class="d-s" x="46" y="533">46,610 records</text>
+        <path class="d-line" d="M110 546 V568" marker-end="url(#nh)"/>
+        <path class="d-line-red" d="M277 546 V560 H200 V568" marker-end="url(#nh-red)"/>
+        <!-- 6 -->
+        <rect class="d-box" x="34" y="570" width="320" height="58" rx="4"/><circle class="d-num" cx="16" cy="599" r="12"/><text class="d-num-t" x="16" y="604" text-anchor="middle">6</text>
+        <text class="d-t" x="46" y="593">Reconciliation</text><text class="d-s" x="46" y="615">source = loaded + rejected</text>
+        <path class="d-line" d="M194 628 V650" marker-end="url(#nh)"/>
+        <!-- 7 -->
+        <rect class="d-box" x="34" y="652" width="320" height="58" rx="4"/><circle class="d-num" cx="16" cy="681" r="12"/><text class="d-num-t" x="16" y="686" text-anchor="middle">7</text>
+        <text class="d-t" x="46" y="675">Test protocol, quality report</text><text class="d-s" x="46" y="697">acceptance criteria, sign-off</text>
+        <!-- log analysis -->
+        <text class="d-s" x="34" y="748" style="font-size:12px">Every run also writes a JSON log:</text>
+        <rect class="d-ai" x="34" y="760" width="320" height="98" rx="4"/>
+        <text class="d-t-ai" x="46" y="784">AI log analysis</text><text class="d-tag" x="342" y="784" text-anchor="end">AI</text>
+        <text class="d-s" x="46" y="806">1,512 lines; code groups them into 18</text>
+        <text class="d-s" x="46" y="826">groups, then the model names 10 causes</text>
+        <text class="d-s" x="46" y="846">with advice. Counts come from code.</text>
+        <!-- legend inside narrow -->
+      </svg>
+      <figcaption id="dcap">
+        <ul class="legend">
+          <li><span class="k-code"></span>code, same result every run</li>
+          <li><span class="k-ai"></span>language model</li>
+          <li><span class="k-person"></span>human decision</li>
+          <li><span class="k-red"></span>rejected records</li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <h3 style="margin-top:46px">The five tabs, in order</h3>
+    <p class="prose sub">Open the <a href="https://safe-data-migration.streamlit.app/?lang=en" target="_blank" rel="noopener">English version of the app</a> and go through the tabs from left to right. The app works without an API key and shows stored results; data, catalogue and reports stay in German, as they would for a German utility.</p>
+
+    <ol class="tabs-list">
+      <li class="tab">
+        <div>
+          <h3><span class="tn">1</span>Data</h3>
+          <dl>
+            <dt>You see</dt><dd>The legacy export as the old system delivers it: six CSV tables, here the business partners with 2,040 rows and 9 columns. Below it, a profile of each column.</dd>
+            <dt>Try</dt><dd>Switch the table in the drop-down, then open the data catalogue and the error catalogue at the bottom.</dd>
+            <dt>It shows</dt><dd>Problems become visible before any mapping exists. The profile counts 10 broken umlauts in <code>NAME1</code> and 50 in <code>STRAS</code>, and lists the value shapes, so <code>99.99.9999</code> stands next to the rarer <code>99.99.99</code> date.</dd>
+          </dl>
+        </div>
+        <figure>
+          <a href="img/tab-data.webp" title="Open full size"><img src="img/tab-data.webp" width="1400" height="1388" alt="Data tab: the business partners table with legacy columns GP_NR, NAME1, STRAS and others, and below it the column profile with empty values, formats, broken umlauts and most frequent values" loading="lazy"></a>
+          <figcaption>Data tab, business partners table and column profile.</figcaption>
+        </figure>
+      </li>
+      <li class="tab">
+        <div>
+          <h3><span class="tn">2</span>Mapping</h3>
+          <dl>
+            <dt>You see</dt><dd>The mapping model as a table: target field, source column, conversion and rules. Switch between model 1.0 (first draft) and model 2.0 (after trial run 1). Further down: AI suggestions for all 33 target fields and the model comparison.</dd>
+            <dt>Try</dt><dd>Change the language model and the case "without table hint". Pick a field under "Show retrieved catalogue entries" to see the five BM25 hits the model chose from. Tick suggestions and write them into a model draft.</dd>
+            <dt>It shows</dt><dd>The AI only proposes. It never sees the "correct" column, three fields have no source on purpose, and a person decides what goes into the YAML model.</dd>
+          </dl>
+        </div>
+        <figure>
+          <a href="img/tab-mapping.webp" title="Open full size"><img src="img/tab-mapping.webp" width="1400" height="1373" alt="Mapping tab: AI suggestions table with target field, suggested source column, correct tick, confidence bar and reason, followed by the five catalogue entries BM25 retrieved for kunde.kunden_nr with their scores" loading="lazy"></a>
+          <figcaption>Mapping tab, AI suggestions and the retrieved catalogue entries for one field.</figcaption>
+        </figure>
+      </li>
+      <li class="tab">
+        <div>
+          <h3><span class="tn">3</span>Trial run</h3>
+          <dl>
+            <dt>You see</dt><dd>Six acceptance criteria (K1 to K6), the reconciliation per entity and for sums, detection per error type, the full error list and a comparison of both runs.</dd>
+            <dt>Try</dt><dd>Switch between PL-001 and PL-002. Filter the error list by severity or error type and download it as CSV. Start a trial run yourself at the bottom; it takes about two seconds.</dd>
+            <dt>It shows</dt><dd>PL-001 fails three criteria. PL-002 meets all six: every entity balances, and 733 of 734 planted errors are found and handled as expected.</dd>
+          </dl>
+        </div>
+        <figure>
+          <a href="img/tab-trial-run.webp" title="Open full size"><img src="img/tab-trial-run.webp" width="1400" height="1402" alt="Trial run tab for PL-002: all acceptance criteria met, the reconciliation table per entity with source, loaded, rejected and follow-on errors, and the sums for instalments and consumption" loading="lazy"></a>
+          <figcaption>Trial run tab, PL-002 with acceptance criteria and reconciliation.</figcaption>
+        </figure>
+      </li>
+      <li class="tab">
+        <div>
+          <h3><span class="tn">4</span>Logs</h3>
+          <dl>
+            <dt>You see</dt><dd>The log of a run reduced to ten causes, each with the number of log lines, an explanation, a recommendation and a priority. Red means not migrated, yellow migrated and flagged, green corrected automatically.</dd>
+            <dt>Try</dt><dd>Open "Deterministic groups" to see what the model received, and "Excerpt from the raw log" to see where it came from.</dd>
+            <dt>It shows</dt><dd>1,512 log lines become 18 groups in code, and the model writes the explanation. The counts come from the groups, so the model never has to count.</dd>
+          </dl>
+        </div>
+        <figure>
+          <a href="img/tab-logs.webp" title="Open full size"><img src="img/tab-logs.webp" width="1400" height="1348" alt="Logs tab: 1,512 log lines and 1,498 findings in 18 groups, summarised into causes such as empty mandatory fields with 527 lines and converted date formats with 460 lines" loading="lazy"></a>
+          <figcaption>Logs tab, causes ranked by the number of log lines.</figcaption>
+        </figure>
+      </li>
+      <li class="tab">
+        <div>
+          <h3><span class="tn">5</span>Reports</h3>
+          <dl>
+            <dt>You see</dt><dd>Downloads per run: the test protocol and the data quality report as PDF and HTML, the mapping documentation for both model versions and the data profile. A preview shows the report in the page.</dd>
+            <dt>Try</dt><dd>Switch the preview between the data quality report and the test protocol.</dd>
+            <dt>It shows</dt><dd>Each run ends in documents people can sign or act on. The quality report tells the business side in plain German that 213 records need a decision, sorted by how often each problem occurs.</dd>
+          </dl>
+        </div>
+        <figure>
+          <a href="img/tab-reports.webp" title="Open full size"><img src="img/tab-reports.webp" width="1400" height="1536" alt="Reports tab: download buttons for test protocol, data quality report and mapping documentation, and a preview of the German data quality report listing possible duplicate customers, missing mandatory values and decreasing meter readings" loading="lazy"></a>
+          <figcaption>Reports tab, downloads and the data quality report preview.</figcaption>
+        </figure>
+      </li>
+    </ol>
+
+    <h3 style="margin-top:40px">Where AI helps, and where rules decide</h3>
+    <div class="split">
+      <div>
+        <h3 class="ai-h">The language model</h3>
+        <ul>
+          <li>suggests a source column for each target field, from the five catalogue entries BM25 retrieved</li>
+          <li>explains grouped log lines as causes with a recommendation</li>
+        </ul>
+        <p class="sub" style="margin:12px 0 0">Both outputs go to a person. Code checks that a suggested column exists in the retrieved entries.</p>
+      </div>
+      <div>
+        <h3>Code with fixed rules</h3>
+        <ul>
+          <li>decides for every record: load, load with a flag, correct, or reject</li>
+          <li>counts, reconciles and scores each run against the error ledger</li>
+        </ul>
+        <p class="sub" style="margin:12px 0 0">Same input and same model give the same error list, and the checks run on 47,509 records in under two seconds without an API call. Reasons in <a href="https://github.com/sayamrina/safe-data-migration/blob/master/docs/adr/0001-rules-not-llm-for-checks.md">ADR 0001</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <h2>Results</h2>
+    <p class="prose">Two trial runs on the same export. Model 1.0 is a first draft from the legacy specification. Model 2.0 adds the date format DD.MM.YY, umlaut repair, fuzzy duplicate matching at a threshold of 90 and a check that the monthly instalment fits the expected annual consumption.</p>
+
+    <div class="tbl" tabindex="0" role="region" aria-labelledby="cap-runs">
+      <table>
+        <caption id="cap-runs">Planted errors detected, and handled as the ledger expects</caption>
+        <thead><tr><th>Error type</th><th class="n">planted</th><th class="n">run 1 detected</th><th class="n">run 1 handled</th><th class="n">run 2 detected</th><th class="n">run 2 handled</th></tr></thead>
+        <tbody>
+          <tr><th>mixed date formats</th><td class="n">460</td><td class="n">460</td><td class="n low">160</td><td class="n">460</td><td class="n">460</td></tr>
+          <tr><th>broken umlauts</th><td class="n">60</td><td class="n low">0</td><td class="n low">0</td><td class="n">60</td><td class="n">60</td></tr>
+          <tr><th>duplicates (spelling variants)</th><td class="n">40</td><td class="n low">32</td><td class="n low">32</td><td class="n">40</td><td class="n">40</td></tr>
+          <tr><th>empty mandatory fields</th><td class="n">30</td><td class="n">30</td><td class="n">30</td><td class="n">30</td><td class="n">30</td></tr>
+          <tr><th>decreasing meter readings</th><td class="n">30</td><td class="n low">28</td><td class="n low">28</td><td class="n">29</td><td class="n">29</td></tr>
+          <tr><th>wrong MaLo check digit</th><td class="n">25</td><td class="n">25</td><td class="n">25</td><td class="n">25</td><td class="n">25</td></tr>
+          <tr><th>invalid IBAN</th><td class="n">25</td><td class="n">25</td><td class="n">25</td><td class="n">25</td><td class="n">25</td></tr>
+          <tr><th>implausible instalment</th><td class="n">25</td><td class="n low">0</td><td class="n low">0</td><td class="n">25</td><td class="n">25</td></tr>
+          <tr><th>orphan keys</th><td class="n">24</td><td class="n">24</td><td class="n">24</td><td class="n">24</td><td class="n">24</td></tr>
+          <tr><th>overlapping supply periods</th><td class="n">15</td><td class="n">15</td><td class="n">15</td><td class="n">15</td><td class="n">15</td></tr>
+          <tr class="total"><th>total</th><td class="n">734</td><td class="n">639 (87.1 %)</td><td class="n">339</td><td class="n">733 (99.9 %)</td><td class="n">733</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="prose">False alarms: 0 in both runs. The one reading PL-002 misses belongs to a meter whose parent record was rejected for another reason, so the app counts it as a follow-on error. In run 1, 300 date errors were detected but rejected instead of converted, which is why "handled" drops to 160.</p>
+
+    <h3 style="margin-top:34px">Reconciliation</h3>
+    <div class="recon">
+      <div class="run bad">
+        <h4>Run 1, model 1.0: consumption does not balance</h4>
+        <p>Readings with DD.MM.YY dates were rejected inside meters that were loaded. The consumption per meter (last minus first reading) shrank without any rejected meter to explain it.</p>
+        <p class="eq">26,263,907 kWh source<br>= 25,261,396 loaded + 805,971 rejected<br><span class="low">+ 196,540 kWh missing</span></p>
+      </div>
+      <div class="run">
+        <h4>Run 2, model 2.0: everything balances</h4>
+        <p>47,509 source rows = 46,610 loaded + 899 rejected, and each of the six entities balances on its own.</p>
+        <p class="eq">Instalments: 4,223,604 € source<br>= 4,186,692 € loaded + 36,912 € rejected</p>
+      </div>
+    </div>
+
+    <h3>AI mapping suggestions, 33 target fields</h3>
+    <p class="prose">Three of the 33 fields have no source in the legacy system, to test whether a model invents one. None did. "Table hint" means the prompt names the legacy table that probably holds the field.</p>
+    <div class="tbl" tabindex="0" role="region" aria-labelledby="cap-models">
+      <table>
+        <caption id="cap-models">Accuracy against a hand-checked gold mapping</caption>
+        <thead><tr><th>Model</th><th class="n">with hint</th><th class="n">without hint</th><th class="n">misspelled table (without hint)</th><th class="n">cost per run</th></tr></thead>
+        <tbody>
+          <tr><th>gpt-5.6-luna (default)</th><td class="n">100 %</td><td class="n">100 %</td><td class="n">0</td><td class="n">$0.0056</td></tr>
+          <tr><th>gpt-5.6-terra</th><td class="n">100 %</td><td class="n">100 %</td><td class="n">0</td><td class="n">$0.0556</td></tr>
+          <tr><th>gpt-4.1-mini</th><td class="n">100 %</td><td class="n">97.0 %</td><td class="n">0</td><td class="n">$0.0086</td></tr>
+          <tr><th>gpt-4o-mini</th><td class="n">97.0 %</td><td class="n low">81.8 %</td><td class="n low">5</td><td class="n">$0.0033</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="prose">gpt-5.6-luna gets every field right at about half a cent per run, a tenth of what gpt-5.6-terra costs. Without the hint, gpt-4o-mini wrote "anlangen" instead of "anlagen" five times, and it was more confident on its wrong answers (0.98) than on its right ones (0.88). Confidence scores therefore do not replace a review. BM25 put the right column in the top 5 for all 30 fields that have a source, and on rank 1 for 27 of them.</p>
+
+    <h3 style="margin-top:34px">Log analysis, trial run 2</h3>
+    <p class="prose">1,512 log lines, 1,498 of them findings, grouped by code into 18 groups. gpt-5.6-luna turned the groups into ten causes for 0.0026 USD. The counts below come from the groups; follow-on errors count toward the record that caused them.</p>
+    <ul class="causes">
+      <li><b>527</b><div><span class="lvl e"></span>Empty mandatory fields (postcode, surname, OBIS code, instalment amount): 30 records rejected, 497 follow-on errors</div></li>
+      <li><b>460</b><div><span class="lvl i"></span>Date formats in reading dates and supply start converted automatically</div></li>
+      <li><b>189</b><div><span class="lvl e"></span>Invalid MaLo-ID structure or check digit: 25 market locations, 164 dependent records</div></li>
+      <li><b>119</b><div><span class="lvl e"></span>Overlapping supply periods on the same market location</div></li>
+      <li><b>60</b><div><span class="lvl i"></span>Broken umlauts in street and name repaired</div></li>
+      <li><b>40</b><div><span class="lvl e"></span>Duplicate business partners</div></li>
+      <li><b>29</b><div><span class="lvl w"></span>Decreasing meter readings, migrated and flagged</div></li>
+      <li><b>25</b><div><span class="lvl w"></span>Invalid IBAN checksum, migrated and flagged</div></li>
+      <li><b>25</b><div><span class="lvl w"></span>Implausible instalment amount, migrated and flagged</div></li>
+      <li><b>24</b><div><span class="lvl e"></span>Missing references to business partner, installation or meter</div></li>
+    </ul>
+    <p class="prose sub" style="margin-top:12px">The model wrote its causes in German, like the logs. The short English versions above are mine.</p>
+  </div>
+</section>
+
+<section id="decisions">
+  <div class="wrap">
+    <h2>Design decisions</h2>
+    <ul class="adr">
+      <li><a href="https://github.com/sayamrina/safe-data-migration/blob/master/docs/adr/0001-rules-not-llm-for-checks.md">ADR 0001: checks are rules, not an LLM</a><p>A signed test protocol needs reproducible decisions and an exact detection rate.</p></li>
+      <li><a href="https://github.com/sayamrina/safe-data-migration/blob/master/docs/adr/0002-declarative-mapping-model.md">ADR 0002: the mapping is a declarative YAML model</a><p>Mappings change after every trial run. The pipeline and the documentation both read the same file.</p></li>
+      <li><a href="https://github.com/sayamrina/safe-data-migration/blob/master/docs/adr/0003-retrieval-bm25.md">ADR 0003: BM25 for retrieval</a><p>31 catalogue entries in controlled German vocabulary. BM25 reaches 30 of 30 in the top 5, offline and free.</p></li>
+      <li><a href="https://github.com/sayamrina/safe-data-migration/blob/master/docs/adr/0004-sqlite-as-target.md">ADR 0004: SQLite as a stand-in target</a><p>A generic target schema; every row keeps its source line number for tracing.</p></li>
+      <li><a href="https://github.com/sayamrina/safe-data-migration/blob/master/docs/adr/0005-log-analysis-grouping-first.md">ADR 0005: log analysis groups first</a><p>Code groups and counts the log lines; the model only explains the groups.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <h2>Limits</h2>
+    <ul class="limits">
+      <li>The data is synthetic, and I wrote the error ledger myself. The checks never read the ledger, but I chose the error types with the checks in mind. Real legacy data holds problems nobody planned for; the profiling step exists to find those.</li>
+      <li>The target schema is generic. It does not follow the import format of any real billing system.</li>
+      <li>SQLite stands in for the target system. A real migration loads through the target system's import interfaces.</li>
+      <li>The model maps one legacy table to one target entity. It does not join legacy tables.</li>
+      <li>Duplicate detection compares people at the same postcode and house number only.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="run">
+  <div class="wrap">
+    <h2>Run it yourself</h2>
+    <p class="prose">Python 3.11 or newer. The tests and every step except the two AI steps run without an API key.</p>
+<pre><code>python -m venv .venv &amp;&amp; . .venv/bin/activate
+pip install -r requirements.txt &amp;&amp; pip install -e .
+
+sdm generate                                          <span class="c"># synthetic export + error ledger (seed 42)</span>
+sdm profile                                           <span class="c"># results/profil.md</span>
+sdm run --probelauf 1 --modell mapping/model_v1.yaml  <span class="c"># first draft model</span>
+sdm run --probelauf 2                                 <span class="c"># mapping/model.yaml</span>
+sdm report --probelauf 2                              <span class="c"># test protocol + quality report</span>
+sdm diff 1 2                                          <span class="c"># compare the two runs</span>
+
+export OPENAI_API_KEY=...                             <span class="c"># only for the AI steps</span>
+sdm suggest-mapping
+sdm analyze-logs --probelauf 2
+
+pytest -q                                             <span class="c"># 30 tests</span>
+streamlit run app/streamlit_app.py</code></pre>
+    <p class="prose">Docker: <code>docker build -t sdm . &amp;&amp; docker run -p 8501:8501 sdm</code>. GitHub Actions runs the tests on every push.</p>
+    <p class="prose">Stack: Python, pandas, RapidFuzz, PyYAML, BM25, OpenAI API, SQLite, Streamlit, pytest, Docker, GitHub Actions.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>This project was built by Amrina, with AI as a supporting tool for coding.</p>
+    <p>All data is synthetic and belongs to Stadtwerke Musterstadt, a utility that does not exist. Names, addresses, IBANs and MaLo-IDs are generated; IBAN and MaLo check digits are valid but belong to no one.</p>
+    <p><a href="https://sayamrina.github.io/">Portfolio</a> &nbsp; <a href="https://github.com/sayamrina/safe-data-migration">Code on GitHub</a> &nbsp; <a href="https://safe-data-migration.streamlit.app">Live app</a></p>
+  </div>
+</footer>
+</body>
+</html>
